@@ -1,0 +1,487 @@
+{
+  "session_id": "719d6129-e41b-4cc7-9f42-21a11491fcc2",
+  "saved_at": "2026-10-30T12:45:28.533500+00:00",
+  "metrics_schema_version": "4.0",
+  "collection_config": {
+    "chat_model": "gpt-4o",
+    "system_prompt_sha256": "380c05a2285d",
+    "retrieval": {
+      "retrieval_relevance_judge_model": "gpt-4o",
+      "embedding_model": "text-embedding-3-large",
+      "dense_top_k": 10,
+      "bm25_top_k": 10,
+      "candidate_pool": 8,
+      "max_results": 4,
+      "context_text": "full_chunk",
+      "snippet_chars": 600
+    }
+  },
+  "evaluation": {
+    "status": "not_run",
+    "evaluated_at": null,
+    "config": null,
+    "turns_evaluated": 0,
+    "artifact_source": null
+  },
+  "evaluation_config": null,
+  "conversation_history": [
+    {
+      "message_id": "269b53e7-5fb4-49e6-b4ec-569d69393cf0",
+      "role": "assistant",
+      "content": "Hi there! I'm your Daily Report Assistant. I'll help you put together today's daily activity report through a quick conversation.\n\nLet's get started. What task or activity did you work on today?",
+      "timestamp": "2026-10-30T12:45:14.275689+00:00",
+      "turn_index": 0,
+      "phase": "initial_prompt"
+    },
+    {
+      "message_id": "556f48a0-7f76-4ea9-8d3d-cbcda535e2e9",
+      "role": "user",
+      "content": "We got the form line checked, tightened the bracing, and finished the key setup before the pour window.",
+      "timestamp": "2026-10-30T12:45:14.275689+00:00",
+      "turn_index": 1,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "ef958b66-ab8d-4c30-8012-bb6b57950f76",
+      "role": "assistant",
+      "content": "Great job on the form line and bracing! It sounds like you were quite productive. Let's move on to the workforce. How many people were involved today, and what roles did they have? Also, were there any absences?",
+      "timestamp": "2026-10-30T12:45:16.768388+00:00",
+      "turn_index": 1,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "82e9ce4d-602a-4393-8ba7-c03c61902a19",
+      "role": "user",
+      "content": "We got the form line checked, tightened the bracing, and finished the key setup before the pour window.",
+      "timestamp": "2026-10-30T12:45:17.665299+00:00",
+      "turn_index": 2,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "d06dbbfb-ff24-4e5e-92ab-fad2fd6ab05e",
+      "role": "assistant",
+      "content": "It looks like you've provided the task details, which we have recorded. Let's focus on the workforce today. How many people were involved, and what roles did they have? Were there any absences?",
+      "timestamp": "2026-10-30T12:45:20.666782+00:00",
+      "turn_index": 2,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "cf5cc162-d5f5-4d93-bcec-d8418c663aef",
+      "role": "user",
+      "content": "Crew Size: 5; Roles: two students, two workers, site lead. We used drills, impact drivers.",
+      "timestamp": "2026-10-30T12:45:21.460679+00:00",
+      "turn_index": 3,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "f20fc761-9b54-4800-8b3b-93e564be0de7",
+      "role": "assistant",
+      "content": "Thanks for that information! So, you had a team of five, including two students, two workers, and a site lead. And you used drills and impact drivers. \n\nNow, let's talk about the materials. What materials were used for the tasks today?",
+      "timestamp": "2026-10-30T12:45:24.088779+00:00",
+      "turn_index": 3,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "72908e67-09f2-48de-9843-5bf902e03a26",
+      "role": "user",
+      "content": "We used plywood bracing pieces for the setup. We made sure to keep the area clear of scattered lumber to avoid trip hazards.",
+      "timestamp": "2026-10-30T12:45:25.278753+00:00",
+      "turn_index": 4,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "aabfcf40-5c88-4abf-89e2-01f3736a1681",
+      "role": "assistant",
+      "content": "Got it, you used plywood bracing pieces for the setup and took care to keep the area clear of scattered lumber. \n\nLastly, did you notice any safety hazards, risks, or incidents today? And how was the PPE usage?",
+      "timestamp": "2026-10-30T12:45:27.449830+00:00",
+      "turn_index": 4,
+      "phase": "assistant_response",
+      "source_count": 0
+    }
+  ],
+  "turn_records": [
+    {
+      "round_id": "719d6129-e41b-4cc7-9f42-21a11491fcc2-turn-0001",
+      "turn_index": 1,
+      "user_message": "We got the form line checked, tightened the bracing, and finished the key setup before the pour window.",
+      "user_timestamp": "2026-10-30T12:45:14.275689+00:00",
+      "assistant_response": "Great job on the form line and bracing! It sounds like you were quite productive. Let's move on to the workforce. How many people were involved today, and what roles did they have? Also, were there any absences?",
+      "assistant_timestamp": "2026-10-30T12:45:16.768388+00:00",
+      "retrieval": {
+        "query": "We got the form line checked, tightened the bracing, and finished the key setup before the pour window.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "40",
+              "score": 0.3029,
+              "text": "6.1\nBRACED PANELS ALLOWED UP TO\n4\u2032 OFFSET FROM BRACED WALL LINE\nCONTINUOUS FOUNDATION AND\nBRACED CRIPPLE WALL RECOMMENDED\nUNDER LOWER STORY BRACED WALL\nPANELS\nMAX DISTANCE OF BWP EXTENDING OVER\nOPENING BELOW IN SEISMIC DESIGN\nCATEGORIES D AND E IN ACCORDANCE\nWITH SECTION 2308.6.8.1\nBRACED PANELS ALLOWED\nUP TO 4\u2032 OFFSET FROM\nBRACED WALL LINE\nMAX DISTANCE FROM END\nOF BWL TO BRACED PANEL\nPER TABLE 2308.6.1\nEXAMPLES OF THE\nSUM OF BRACING PER BWL\nBWL 1 = BWP 1A + BWP 1B + BWP 1C\nBWL 3 = BWP 3A +3B\nEXAMPLES OF THE\nSUM OF BRACING PER BWL\nBWL 1 = BWP 1A + BWP 1B + BWP1C\nBOX 1\nFor SI: 1 foot = 304.8 mm..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "46",
+              "score": 0.2894,
+              "text": "WOOD\n528 2018 INTERNATIONAL BUILDING CODE \u00ae\nbar top and bottom. This reinforcement shall be lapped\nnot less than 15 inches (381 mm) with the reinforce-\nment required in the continuous foundation located\ndirectly under the braced wall line.\nWhere a PFH is installed at the first story of two-\nstory buildings, each panel shall have a length of not\nless than 24 inches (610 mm).\n2308.6.6 Cripple wall bracing.  Cripple walls shall be\nbraced in accordance with Section 2308.6.6.1 or\n2308.6.6.2.\n2308.6.6.1 Cripple wall bracing in Seismic Design\nCategories A, B and C.  For the purposes of this sec-\ntion..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "48",
+              "score": 0.2829,
+              "text": "2308.6.8.3 Stepped footings in Seismic Design Cate-\ngories B, C, D and E. In Seismic Design Categories B,\nC, D and E, where the height of a required braced wall\npanel extending from foundation to floor above varies\nmore than 4 feet (1219 mm), the following construction\nshall be used:\n1. Where the bottom of the footing is stepped and\nthe lowest floor framing rests directly on a sill\nbolted to the footings, the sill shall be anchored\nas required in Section 2308.3. \n2. Where the lowest floor framing rests directly on a\nsill bolted to a footing not less than 8 feet (2438\nmm) in length along a line..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:28",
+              "score": 0.3295,
+              "text": "2\u0018\nAMERICAN WOOD COUNCIL\nCHeCKList\n110 MPH eXP osure  B W ind  Z one\n110\nBracing Gable End Walls\n WSP Attic Floor Length ................................................. (Figure 11) ............................... ___ ft.  \u2265 W/3 ____\n Gypsum Ceiling Length ................................................. (Figure 11) ............................. ___ ft.  \u2265 0.9W  ____\n Double Top Plate\n Splice Length ................................................................ (Figure 13) ...........................................___ ft.  ____\n Splice Connection (no. of 16d common nails) .............. (..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:25",
+              "score": null,
+              "text": "AMERICAN FOREST & PAPER ASSOCIATION\n25\n110\nGuide to Wood Constru Ction in Hi GH Wind Are As\n110 MPH eXP osure  B W ind  Z one\nGLossArY\nRafter Overhang (Eave). The horizontal projection of a rafter measured from the outside face of the wall to \nthe outside edge of the rafter.\nRafter Tie. A structural framing member located in the lower third of the attic space that ties rafters together to \nresist thrust from gravity loads on the roof.\nRake Overhang. The horizontal projection of the roof measured from the outside face of the gable endwall to \nthe outside edge of the roof (See Figure 16).\nRidge...."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "42",
+              "score": 0.3149,
+              "text": "This foundation shall be reinforced with not less than\none No. 4 bar top and bottom. Where the continuous\nfoundation is required to have a depth greater than 12\ninches (305 mm), a minimum 12-inch by 12-inch (305\nmm by 305 mm) continuous footing or turned-down\nslab edge is permitted at door openings in the braced\nwall line. This continuous footing or turned-down slab\nedge shall be reinforced with not less than one No. 4\nTABLE 2308.6.3(1)\nBRACING METHODS\n(continued)\nMETHODS,\nMATERIAL MINIMUM THICKNESS FIGURE\nCONNECTION CRITERIAa\nFasteners Spacing\nLIBa Let-in-bracing\n1\u2033 \u00d7 4\u2033 wood or approved \nmet..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:27",
+              "score": 0.3038,
+              "text": "AMERICAN FOREST & PAPER ASSOCIATION\n2\u0018\n110\nGuide to Wood Constru Ction in Hi GH Wind Are As\n110 MPH eXP osure  B W ind  Z one\nCHeCKList\nChecklist  \n1.1  sCoPe\n Wind Speed (3-second gust) .........................................................................................................110 mph ____\n Wind Exposure Category ......................................................................................................................... B ____\n1.2  APPL iCABiLitY\n Number of Stories  .............................................................. (Figure 2) ..............._____ stories..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": null,
+              "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 0.2
+    },
+    {
+      "round_id": "719d6129-e41b-4cc7-9f42-21a11491fcc2-turn-0002",
+      "turn_index": 2,
+      "user_message": "We got the form line checked, tightened the bracing, and finished the key setup before the pour window.",
+      "user_timestamp": "2026-10-30T12:45:17.665299+00:00",
+      "assistant_response": "It looks like you've provided the task details, which we have recorded. Let's focus on the workforce today. How many people were involved, and what roles did they have? Were there any absences?",
+      "assistant_timestamp": "2026-10-30T12:45:20.666782+00:00",
+      "retrieval": {
+        "query": "We got the form line checked, tightened the bracing, and finished the key setup before the pour window.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "40",
+              "score": 0.3028,
+              "text": "6.1\nBRACED PANELS ALLOWED UP TO\n4\u2032 OFFSET FROM BRACED WALL LINE\nCONTINUOUS FOUNDATION AND\nBRACED CRIPPLE WALL RECOMMENDED\nUNDER LOWER STORY BRACED WALL\nPANELS\nMAX DISTANCE OF BWP EXTENDING OVER\nOPENING BELOW IN SEISMIC DESIGN\nCATEGORIES D AND E IN ACCORDANCE\nWITH SECTION 2308.6.8.1\nBRACED PANELS ALLOWED\nUP TO 4\u2032 OFFSET FROM\nBRACED WALL LINE\nMAX DISTANCE FROM END\nOF BWL TO BRACED PANEL\nPER TABLE 2308.6.1\nEXAMPLES OF THE\nSUM OF BRACING PER BWL\nBWL 1 = BWP 1A + BWP 1B + BWP 1C\nBWL 3 = BWP 3A +3B\nEXAMPLES OF THE\nSUM OF BRACING PER BWL\nBWL 1 = BWP 1A + BWP 1B + BWP1C\nBOX 1\nFor SI: 1 foot = 304.8 mm..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "46",
+              "score": 0.2894,
+              "text": "WOOD\n528 2018 INTERNATIONAL BUILDING CODE \u00ae\nbar top and bottom. This reinforcement shall be lapped\nnot less than 15 inches (381 mm) with the reinforce-\nment required in the continuous foundation located\ndirectly under the braced wall line.\nWhere a PFH is installed at the first story of two-\nstory buildings, each panel shall have a length of not\nless than 24 inches (610 mm).\n2308.6.6 Cripple wall bracing.  Cripple walls shall be\nbraced in accordance with Section 2308.6.6.1 or\n2308.6.6.2.\n2308.6.6.1 Cripple wall bracing in Seismic Design\nCategories A, B and C.  For the purposes of this sec-\ntion..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "48",
+              "score": 0.2829,
+              "text": "2308.6.8.3 Stepped footings in Seismic Design Cate-\ngories B, C, D and E. In Seismic Design Categories B,\nC, D and E, where the height of a required braced wall\npanel extending from foundation to floor above varies\nmore than 4 feet (1219 mm), the following construction\nshall be used:\n1. Where the bottom of the footing is stepped and\nthe lowest floor framing rests directly on a sill\nbolted to the footings, the sill shall be anchored\nas required in Section 2308.3. \n2. Where the lowest floor framing rests directly on a\nsill bolted to a footing not less than 8 feet (2438\nmm) in length along a line..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:28",
+              "score": 0.3296,
+              "text": "2\u0018\nAMERICAN WOOD COUNCIL\nCHeCKList\n110 MPH eXP osure  B W ind  Z one\n110\nBracing Gable End Walls\n WSP Attic Floor Length ................................................. (Figure 11) ............................... ___ ft.  \u2265 W/3 ____\n Gypsum Ceiling Length ................................................. (Figure 11) ............................. ___ ft.  \u2265 0.9W  ____\n Double Top Plate\n Splice Length ................................................................ (Figure 13) ...........................................___ ft.  ____\n Splice Connection (no. of 16d common nails) .............. (..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:25",
+              "score": null,
+              "text": "AMERICAN FOREST & PAPER ASSOCIATION\n25\n110\nGuide to Wood Constru Ction in Hi GH Wind Are As\n110 MPH eXP osure  B W ind  Z one\nGLossArY\nRafter Overhang (Eave). The horizontal projection of a rafter measured from the outside face of the wall to \nthe outside edge of the rafter.\nRafter Tie. A structural framing member located in the lower third of the attic space that ties rafters together to \nresist thrust from gravity loads on the roof.\nRake Overhang. The horizontal projection of the roof measured from the outside face of the gable endwall to \nthe outside edge of the roof (See Figure 16).\nRidge...."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "42",
+              "score": 0.3149,
+              "text": "This foundation shall be reinforced with not less than\none No. 4 bar top and bottom. Where the continuous\nfoundation is required to have a depth greater than 12\ninches (305 mm), a minimum 12-inch by 12-inch (305\nmm by 305 mm) continuous footing or turned-down\nslab edge is permitted at door openings in the braced\nwall line. This continuous footing or turned-down slab\nedge shall be reinforced with not less than one No. 4\nTABLE 2308.6.3(1)\nBRACING METHODS\n(continued)\nMETHODS,\nMATERIAL MINIMUM THICKNESS FIGURE\nCONNECTION CRITERIAa\nFasteners Spacing\nLIBa Let-in-bracing\n1\u2033 \u00d7 4\u2033 wood or approved \nmet..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:27",
+              "score": 0.3038,
+              "text": "AMERICAN FOREST & PAPER ASSOCIATION\n2\u0018\n110\nGuide to Wood Constru Ction in Hi GH Wind Are As\n110 MPH eXP osure  B W ind  Z one\nCHeCKList\nChecklist  \n1.1  sCoPe\n Wind Speed (3-second gust) .........................................................................................................110 mph ____\n Wind Exposure Category ......................................................................................................................... B ____\n1.2  APPL iCABiLitY\n Number of Stories  .............................................................. (Figure 2) ..............._____ stories..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": null,
+              "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 0.2
+    },
+    {
+      "round_id": "719d6129-e41b-4cc7-9f42-21a11491fcc2-turn-0003",
+      "turn_index": 3,
+      "user_message": "Crew Size: 5; Roles: two students, two workers, site lead. We used drills, impact drivers.",
+      "user_timestamp": "2026-10-30T12:45:21.460679+00:00",
+      "assistant_response": "Thanks for that information! So, you had a team of five, including two students, two workers, and a site lead. And you used drills and impact drivers. \n\nNow, let's talk about the materials. What materials were used for the tasks today?",
+      "assistant_timestamp": "2026-10-30T12:45:24.088779+00:00",
+      "retrieval": {
+        "query": "Crew Size: 5; Roles: two students, two workers, site lead. We used drills, impact drivers.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": 0.3208,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "14",
+              "score": 0.3403,
+              "text": "1/2\u2033 or less\n6d corrosion-resistant siding \n(17/8\u2033 \u00d7 0.106\u2033); or\n6d corrosion-resistant casing (2\u2033 \u00d7 0.099\u2033)\n61 2\n39. 5/8\u2033\n8d corrosion-resistant siding \n(2\n3/8\u2033 \u00d7 0.128\u2033); or\n8d corrosion-resistant casing \n(2\n1/2\u2033 \u00d7 0.113\u2033)\n61 2\nCopyright \u00a9 2017 ICC.  ALL RIGHTS RESERVED.  Accessed by Eric Fitch on Mar 21, 2018 8:11:26 AM  pursuant to License Agreement with ICC.  No further reproduction or\ndistribution authorized.  ANY UNAUTHORIZED REPRODUCTION OR DISTRIBUTION IS A VIOLATION OF THE FEDERAL COPYRIGHT ACT AND THE LICENSE\nAGREEMENT, AND SUBJECT TO CIVIL AND CRIMINAL PENALTIES THEREUNDER."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": null,
+              "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "29",
+              "score": 0.3326,
+              "text": "ceiling and \ntwo center-bearing \nfloors\n1-2 \u00d7 6 2-8 2 2-1 2 1-10 2 2-7 2 2-0 2 1-9 2 2-5 2 1-11 2 1-8 2\n1-2 \u00d7 8 3-5 2 2-8 2 2-4 3 3-3 2 2-7 2 2-2 3 3-1 2 2-5 3 2-1 3\n1-2 \u00d7 10 4-0 2 3-2 3 2-9 3 3-10 2 3-1 3 2-7 3 3-8 2 2-11 3 2-5 3\n1-2 \u00d7 12 4-9 3 3-9 3 3-2 4 4-6 3 3-7 3 3-1 4 4-3 3 3-5 3 2-11 4\n2-2 \u00d7 4 2-8 1 2-1 1 1-9 1 2-6 1 2-0 1 1-8 1 2-5 1 1-11 1 1-7 1\n2-2 \u00d7 6 4-0 1 3-2 2 2-8 2 3-9 1 3-0 2 2-7 2 3-7 1 2-10 2 2-5 2\n2-2 \u00d7 8 5-0 2 4-0 2 3-5 2 4-10 2 3-10 2 3-3 2 4-7 2 3-7 2 3-1 2\n2-2 \u00d7 10 6-0 2 4-9 2 4-0 2 5-8 2 4-6 2 3-10 3 5-5 2 4-3 2 3-8 3\n2-2 \u00d7 12 7-0 2 5-7 2 4-9 3 6-8 2 5-4 3 4-6 3 6-4 2 ..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:7",
+              "score": 0.3264,
+              "text": "AMERICAN FOREST & PAPER ASSOCIATION\n\u0018\n110\nGuide to Wood Constru C tion in Hi GH  Wind Are A s\n110 MPH \ne\nXP\nosure\n B W\nind\n Z\none\n1GenerAL P ro V isions\nJoint Description Number of \nCommon Nails\nNumber of \nBox Nails Nail Spacing\nRoof Framing\nBlocking to Rafter (Toe-nailed)\nRim Board to Rafter (End-nailed)\n2- 8d\n2-16d\n2-10d\n3-16d\neach end\neach end\nWall Framing\nTop Plates at Intersections  (Face-nailed)\nStud to Stud  (Face-nailed)\nHeader to Header (Face-nailed)\n4-16d\n2-16d\n16d\n5-16d\n2-16d\n16d\nat joints  \n24\" o.c.\n16\" o.c. along edges\nFloor Framing\nJoist to Sill, Top Plate or Girder (Toe-nailed) ..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": null,
+              "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "28",
+              "score": 0.3263,
+              "text": "2\n4-2 \u00d7 12 15-3 1 11-8 1 9-10 2 13-0 1 10-0 2 8-5 2 11-7 1 8-11 2 7-6 2\nRoof, ceiling and \none center-bearing \nfloor\n1-2 \u00d7 6 3-3 1 2-7 2 2-2 2 3-0 2 2-4 2 2-0 2 2-9 2 2-2 2 1-10 2\n1-2 \u00d7 8 4-1 2 3-3 2 2-9 2 3-9 2 3-0 2 2-6 3 3-6 2 2-9 2 2-4 3\n1-2 \u00d7 10 4-11 2 3-10 2 3-3 3 4-6 2 3-6 3 3-0 3 4-1 2 3-3 3 2-9 3\n1-2 \u00d7 12 5-9 2 4-6 3 3-10 3 5-3 2 4-2 3 3-6 3 4-10 3 3-10 3 3-3 4\n2-2 \u00d7 4 3-3 1 2-6 1 2-2 1 3-0 1 2-4 1 2-0 1 2-8 1 2-2 1 1-10 1\n2-2 \u00d7 6 4-10 1 3-9 1 3-3 2 4-5 1 3-6 2 3-0 2 4-1 1 3-3 2 2-9 2\n2-2 \u00d7 8 6-1 1 4-10 2 4-1 2 5-7 2 4-5 2 3-9 2 5-2 2 4-1 2 3-6 2\n2-2 \u00d7 10 7-3 2 5-8 2 4-10 2 6-8 2 5-3 ..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": null,
+              "text": "A \nfall restraint system is comprised of a body belt or \nbody harness, an anchorage, connectors, and other \nnecessary equipment. Other components typically \ninclude a lanyard, and may also include a lifeline \nand other devices. Note: A self-retracting lanyard \nis not appropriate for a fall restraint system unless \nthe worker cannot reach the fall hazard when the \nlanyard is fully extended.\nAlways follow the manufacturer\u2019s instructions \nor consult a qualified person to ensure proper \ninstallation of anchor points. OSHA recommends \nthat fall restraint systems have the capacity to \nwithstand 3,00..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 0.6
+    },
+    {
+      "round_id": "719d6129-e41b-4cc7-9f42-21a11491fcc2-turn-0004",
+      "turn_index": 4,
+      "user_message": "We used plywood bracing pieces for the setup. We made sure to keep the area clear of scattered lumber to avoid trip hazards.",
+      "user_timestamp": "2026-10-30T12:45:25.278753+00:00",
+      "assistant_response": "Got it, you used plywood bracing pieces for the setup and took care to keep the area clear of scattered lumber. \n\nLastly, did you notice any safety hazards, risks, or incidents today? And how was the PPE usage?",
+      "assistant_timestamp": "2026-10-30T12:45:27.449830+00:00",
+      "retrieval": {
+        "query": "We used plywood bracing pieces for the setup. We made sure to keep the area clear of scattered lumber to avoid trip hazards.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": 0.3641,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": 0.4008,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n2018 INTERNATIONAL BUILDING CODE \u00ae 609\ndesigns, the roof and supporting structure of a covered\nwalkway are permitted to be constructed as follows:\n1. Footings shall be continuous 2-inch by 6-inch (51\nmm by 152 mm) members.\n2. Posts not less than 4 inches by 6 inches (102 mm by\n152 mm) shall be provided on both sides of the roof\nand spaced not more than 12 feet (3658 mm) on cen-\nter.\n3. Stringers not less than 4 inches by 12 inches (102\nmm by 305 mm) shall be placed on edge upon the\nposts.\n4. Joists resting on the stringers shall be not less than 2\ninches by 8 inc..."
+            },
+            {
+              "file_name": "6-1992BuildingRegulations-New Zealand_ClauseF5.pdf",
+              "page_label": "1",
+              "score": null,
+              "text": "Clause F5\u2014Construction and demolition hazards\nProvisions Limits on application\nObjective\nF5.1 The objective of this provision is to\nsafeguard people from injury, and\nother property from damage, caused\nby construction or demolition site\nhazards.\nFunctional requirement\nF5.2 Construction and demolition work on\nbuildings shall be performed in a\nmanner that avoids the likelihood of:\n(a) objects falling onto people on\nor off the site,\n(b) objects falling on property off\nthe site,\n(c) other hazards arising on the\nsite affecting people off the\nsite and other property, and\n(d) unauthorised entry of chi..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "74",
+              "score": 0.3845,
+              "text": "3. Wood structural use panels shall be bonded with an\nadhesive identical to that for exterior wood structural\nuse panels.\n4. Wood structural use panels \n1/4 inch (6.4 mm) or 5/16 inch\n(23.8 mm) in thickness shall have studs spaced not\nmore than 2 feet (610 mm) on center.\n5. Wood structural use panels \n3/8 inch (9.5 mm) or 1/2 inch\n(12.7 mm) in thickness shall have studs spaced not\nmore than 4 feet (1219 mm) on center provided that a\n2-inch by 4-inch (51 mm by 102 mm) stiffener is\nplaced horizontally at mid-height where the stud spac-\ning is greater than 2 feet (610 mm) on center.\n6. Wood struc..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "6",
+              "score": null,
+              "text": "WOOD\n488 2018 INTERNATIONAL BUILDING CODE \u00ae\n2304.8 Floor and roof sheathing.  Structural floor sheathing\nand structural roof sheathing  shall comply with Sections\n2304.8.1 and 2304.8.2, respectively.\n2304.8.1 Structural floor sheathing.  Structural floor\nsheathing shall be designed in accordance with the general\nprovisions of this code.\nFloor sheathing conforming to the provisions of Table\n2304.8(1), 2304.8(2), 2304.8(3) or 2304.8(4) shall be\ndeemed to meet the requirements of this section.\n2304.8.2 Structural roof sheathing. Structural roof\nsheathing shall be designed in accordance with the g..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:11",
+              "score": 0.3844,
+              "text": "Figure 9. Floor Bracing\nAMERICAN FOREST & PAPER ASSOCIATION\n11\n110\nGuide to Wood Constru Ction in Hi GH Wind Are As\n110 MPH eXP osure  B W ind  Z one\n3FLoors \nn Cantilevered Floor Joists that Support \nLoadbearing or Shear Wall. Overhang lengths of \ncantilevered floor joists supporting a loadbearing or \nshear wall at the end of the cantilever \nshall be limited to the depth, d, of \nthe joists (See Figure 8). \n \n \n3.3 W ood i-Joist \nFLoor sYsteMs\nWood I-joist floor systems shall \ncomply with requirements set \nforth in the manufacturer\u2019s code \nevaluation report.\n3.4 W ood FLoor truss  sYsteMs\nWood..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "5",
+              "score": null,
+              "text": "Computations to deter-\nmine the required sizes of members shall be based on the net\ndimensions (actual sizes) and not nominal sizes.\n2304.3 Wall framing.  The framing of exterior and interior\nwalls shall be in accordance with  the provisions specified in\nSection 2308 unless a specific design is furnished.\n2304.3.1 Bottom plates. Studs shall have full bearing on a\n2-inch-thick (actual 1\n1/2-inch, 38 mm) or larger plate or sill\nhaving a width not less than equal to the width of the\nstuds.\n2304.3.2 Framing over openings. Headers, double joists,\ntrusses or other approved assemblies that are of ade..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "39",
+              "score": 0.3835,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 521\n2308.6.2 Braced wall panels. Braced wall panels shall be\nplaced along braced wall lines  in accordance with Table\n2308.6.1 and Figure 2308.6.1 and as specified in Table\n2308.6.3(1). A braced wall panel  shall be located at each\nend of the braced wall line and at the corners of intersect-\ning braced wall lines  or shall begin within the maximum\ndistance from the end of the braced wall line  in accor-\ndance with Table 2308.6.1. Braced wall panels in a braced\nwall line shall not be offset from each other by more than\n4 feet (1219 mm). Braced wall panels..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 1.0
+    }
+  ],
+  "report_data": {
+    "activity": {
+      "task_type": {
+        "label": "Task Type",
+        "value": "We got the form line checked, tightened the bracing, and finished the key setup before the pour window.",
+        "filled": true
+      },
+      "workforce": {
+        "label": "Workforce",
+        "value": "Crew Size: 5; Roles: two students, two workers, site lead.",
+        "filled": true
+      },
+      "materials": {
+        "label": "Materials",
+        "value": "Plywood bracing pieces",
+        "filled": true
+      },
+      "equipment_and_tools": {
+        "label": "Equipment & Tools",
+        "value": "Drills, impact drivers",
+        "filled": true
+      }
+    },
+    "safety": {
+      "hazard": {
+        "label": "Hazard",
+        "value": "Kept the area clear of scattered lumber to avoid trip hazards.",
+        "filled": true
+      }
+    }
+  },
+  "completion": 1.0,
+  "metrics_history": [],
+  "aggregated_metrics": {},
+  "replay": {
+    "source_file": "2026-08-10_15-42-00_719d6129.json",
+    "source_dir": "C:\\dev\\auto-report\\worker_report_generation\\backend\\session_exports",
+    "source_saved_at": "2026-08-11T09:58:43.210271+00:00",
+    "replayed_at": "2026-10-30T12:45:28.533500+00:00",
+    "misaligned_turns": [
+      {
+        "turn_index": 2,
+        "old_asked": "task_progress",
+        "new_asked": "workforce",
+        "user_message": "We got the form line checked, tightened the bracing, and finished the key setup before the pour window."
+      }
+    ]
+  }
+}

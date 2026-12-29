@@ -1,0 +1,1612 @@
+{
+  "session_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c",
+  "saved_at": "2026-10-30T10:52:32.032574+00:00",
+  "metrics_schema_version": "4.0",
+  "collection_config": {
+    "chat_model": "gpt-4o",
+    "system_prompt_sha256": "380c05a2285d",
+    "retrieval": {
+      "retrieval_relevance_judge_model": "gpt-4o",
+      "embedding_model": "text-embedding-3-large",
+      "dense_top_k": 10,
+      "bm25_top_k": 10,
+      "candidate_pool": 8,
+      "max_results": 4,
+      "context_text": "full_chunk",
+      "snippet_chars": 600
+    }
+  },
+  "evaluation": {
+    "status": "complete",
+    "evaluated_at": "2026-10-30T12:07:00.856974+00:00",
+    "config": {
+      "claim_decomposition_model": "openai/gpt-4.1-mini",
+      "claim_extraction_mode": "response_only",
+      "judge_models": [
+        "openai/gpt-4.1-mini",
+        "openai/gpt-5.6-luna",
+        "google/gemini-2.5-flash",
+        "google/gemini-3.8-flash",
+        "anthropic/claude-haiku-5.5",
+        "anthropic/claude-sonnet-5.5"
+      ],
+      "judge_call_overrides": {
+        "openai/gpt-5.6-luna": {
+          "extra_body": {
+            "reasoning": {
+              "effort": "none"
+            }
+          }
+        },
+        "google/gemini-3.8-flash": {
+          "max_tokens": 1000,
+          "extra_body": {
+            "reasoning": {
+              "effort": "low"
+            }
+          }
+        },
+        "anthropic/claude-haiku-5.5": {
+          "extra_body": {
+            "reasoning": {
+              "effort": "none"
+            }
+          }
+        },
+        "anthropic/claude-sonnet-5.5": {
+          "max_tokens": 1000,
+          "extra_body": {
+            "reasoning": {
+              "effort": "low"
+            }
+          }
+        }
+      },
+      "majority_rule": "strict_majority_ties_negative",
+      "openrouter_base_url": "https://openrouter.ai/api/v1",
+      "retrieval_precision_k": 4,
+      "executor_max_workers": 4,
+      "verify_pool_max_workers": 6
+    },
+    "turns_evaluated": 4,
+    "artifact_source": "saved_turn_snapshot"
+  },
+  "evaluation_config": {
+    "claim_decomposition_model": "openai/gpt-4.1-mini",
+    "claim_extraction_mode": "response_only",
+    "judge_models": [
+      "openai/gpt-4.1-mini",
+      "openai/gpt-5.6-luna",
+      "google/gemini-2.5-flash",
+      "google/gemini-3.8-flash",
+      "anthropic/claude-haiku-5.5",
+      "anthropic/claude-sonnet-5.5"
+    ],
+    "judge_call_overrides": {
+      "openai/gpt-5.6-luna": {
+        "extra_body": {
+          "reasoning": {
+            "effort": "none"
+          }
+        }
+      },
+      "google/gemini-3.8-flash": {
+        "max_tokens": 1000,
+        "extra_body": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "anthropic/claude-haiku-5.5": {
+        "extra_body": {
+          "reasoning": {
+            "effort": "none"
+          }
+        }
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "max_tokens": 1000,
+        "extra_body": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      }
+    },
+    "majority_rule": "strict_majority_ties_negative",
+    "openrouter_base_url": "https://openrouter.ai/api/v1",
+    "retrieval_precision_k": 4,
+    "executor_max_workers": 4,
+    "verify_pool_max_workers": 6
+  },
+  "conversation_history": [
+    {
+      "message_id": "b8eaff78-335c-4e46-b969-fcb375c20a61",
+      "role": "assistant",
+      "content": "Hi there! I'm your Daily Report Assistant. I'll help you put together today's daily activity report through a quick conversation.\n\nLet's get started. What task or activity did you work on today?",
+      "timestamp": "2026-10-30T10:52:13.446516+00:00",
+      "turn_index": 0,
+      "phase": "initial_prompt"
+    },
+    {
+      "message_id": "79556f1a-abe2-4245-a162-2a602b07d0a1",
+      "role": "user",
+      "content": "We got the layout checked, set the panels in place, and fastened the main edges before wrap-up.",
+      "timestamp": "2026-10-30T10:52:13.446516+00:00",
+      "turn_index": 1,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "9e16a308-ec4d-4ba2-804c-09acb6f4f167",
+      "role": "assistant",
+      "content": "Great, it sounds like you made good progress on setting up the panels today. Was this task started today or was it already in progress?",
+      "timestamp": "2026-10-30T10:52:15.564787+00:00",
+      "turn_index": 1,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "82e640cf-8861-4d2a-a302-d7141510f4f4",
+      "role": "user",
+      "content": "We got the layout checked, set the panels in place, and fastened the main edges before wrap-up.",
+      "timestamp": "2026-10-30T10:52:16.573939+00:00",
+      "turn_index": 2,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "36248a15-9b88-4f1a-9775-afffbc69b5da",
+      "role": "assistant",
+      "content": "Thank you for confirming the task details. Let's move on to the workforce. How many people were involved today, and what roles did they have? Were there any absences?",
+      "timestamp": "2026-10-30T10:52:20.365594+00:00",
+      "turn_index": 2,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "cfdcc56e-2d26-4348-a7c4-1b9b9dfd06f5",
+      "role": "user",
+      "content": "Crew Size: 4; Roles: workers, supervisor. We used ladders, circular saws, nail guns.",
+      "timestamp": "2026-10-30T10:52:21.218537+00:00",
+      "turn_index": 3,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "abb3545b-0b03-4004-afc3-514e7e2cef8d",
+      "role": "assistant",
+      "content": "Thanks for the details. So, there were four people, including workers and a supervisor, and no absences mentioned. You've also shared the equipment and tools used, which included ladders, circular saws, and nail guns.\n\nLet's talk about materials next. What materials did you use today?",
+      "timestamp": "2026-10-30T10:52:23.605067+00:00",
+      "turn_index": 3,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "86b86989-e9b1-4d12-ad82-273493642581",
+      "role": "user",
+      "content": "We used plywood or OSB sheathing panels and the required fasteners for the wall face. Safety Hazards: fall risk on ladders, slipping while carrying panels, hand placement near the saw; Ppe: eye protection. That came up while we were Installed plywood wall sheathing on the exterior mockup. Check ladder footing before fastening.",
+      "timestamp": "2026-10-30T10:52:24.841089+00:00",
+      "turn_index": 4,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "5dfd7a00-1a22-449d-bd8a-7dcbf2e2ffc2",
+      "role": "assistant",
+      "content": "Thanks for providing the materials used: plywood or OSB sheathing panels and the necessary fasteners. Regarding safety, you identified fall risks on ladders, slipping hazards while carrying panels, and hand placement near the saw. It's great to hear that eye protection was used.\n\nIt's important to note that when framing and erecting walls, fall hazards are a major concern. Effective fall protection can prevent serious falls. This is mentioned in the \"Risks While Erecting Exterior and Interior Walls\" FactSheet.\n\nI have all the information needed for today's report. You can now download the full report. If there's anything else you'd like to add or change, feel free to let me know!",
+      "timestamp": "2026-10-30T10:52:27.559059+00:00",
+      "turn_index": 4,
+      "phase": "assistant_response",
+      "source_count": 3
+    }
+  ],
+  "turn_records": [
+    {
+      "round_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c-turn-0001",
+      "turn_index": 1,
+      "user_message": "We got the layout checked, set the panels in place, and fastened the main edges before wrap-up.",
+      "user_timestamp": "2026-10-30T10:52:13.446516+00:00",
+      "assistant_response": "Great, it sounds like you made good progress on setting up the panels today. Was this task started today or was it already in progress?",
+      "assistant_timestamp": "2026-10-30T10:52:15.564787+00:00",
+      "retrieval": {
+        "query": "We got the layout checked, set the panels in place, and fastened the main edges before wrap-up.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "42",
+              "score": 0.3233,
+              "text": "WOOD\n524 2018 INTERNATIONAL BUILDING CODE \u00ae\nWhere the ABW is installed at the first story of two-\nstory buildings, the wood structural panel sheathing\nshall be provided on both faces, three anchor bolts shall\nbe placed at one-quarter points and tie-down device\nuplift capacity shall be not less than 3,000 pounds (13\n344 N).\n2308.6.5.2 Portal frame with hold-downs (PFH).  A\nPFH shall be constructed in accordance with this sec-\ntion and Figure 2308.6.5.2. The adjacent door or win-\ndow opening shall have a full-length header.\nIn one-story buildings, each panel shall have a\nlength of not less than ..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:28",
+              "score": 0.3703,
+              "text": "2\u0018\nAMERICAN WOOD COUNCIL\nCHeCKList\n110 MPH eXP osure  B W ind  Z one\n110\nBracing Gable End Walls\n WSP Attic Floor Length ................................................. (Figure 11) ............................... ___ ft.  \u2265 W/3 ____\n Gypsum Ceiling Length ................................................. (Figure 11) ............................. ___ ft.  \u2265 0.9W  ____\n Double Top Plate\n Splice Length ................................................................ (Figure 13) ...........................................___ ft.  ____\n Splice Connection (no. of 16d common nails) .............. (..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "18",
+              "score": null,
+              "text": "WOOD\n500 2018 INTERNATIONAL BUILDING CODE \u00ae\n2304.12.4 Termite protection.  In geographical areas\nwhere hazard of termite damage is known to be very\nheavy, wood floor framing in  the locations specified in\nSection 2304.12.1.1 and exposed framing of exterior\ndecks or balconies shall be of naturally durable species\n(termite resistant) or pres ervative treated in accordance\nwith AWPA U1 for the speci es, product preservative and\nend use or provided with approved methods of termite\nprotection.\n2304.12.5 Wood used in retaining walls and cribs.\nWood installed in retaining or crib walls shall be prese..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "45",
+              "score": 0.346,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 527\nFOR PANEL SPLICE (IF NEEDED) ADJOINING PANEL\nEDGES SHALL MEET OVER AND BE FASTENED TO\nCOMMON FRAMING\n8d COMON OR GALVANIZED BOX NAILS AT 6\u2033 O.C.\nAT PANEL EDGES FOR SINGLE STORY AND AT 4\u2033 O.C.\nAT PANEL EDGES FOR THE FIRST OF 2 STORIES\nANCHOR BOLTS PER SECTION 2308.6.5.1\nHOLD-DOWN PER SECTION\n2308.6.5.1\nSTUDS UNDER HEADER AS\nREQUIRED\n10\u2032-0\u2033 MAX HEIGHT\n2\u2032-8\u2033 MIN PANEL\nLENGTH\nMIN. 2x4 FRAMING. MIN. DOUBLE\nSTUDS REQUIRED\nMIN. \n3/8\u2033 THICK WOOD\nSTRUCTURAL PANEL\nSHEATHING ON ONE FACE\nMINIMUM REINFORCING OF FOUNDATION, ONE\n#4 BAR TOP AND BOTTOM OF FOOTING.\nRE..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": null,
+              "text": "A \nfall restraint system is comprised of a body belt or \nbody harness, an anchorage, connectors, and other \nnecessary equipment. Other components typically \ninclude a lanyard, and may also include a lifeline \nand other devices. Note: A self-retracting lanyard \nis not appropriate for a fall restraint system unless \nthe worker cannot reach the fall hazard when the \nlanyard is fully extended.\nAlways follow the manufacturer\u2019s instructions \nor consult a qualified person to ensure proper \ninstallation of anchor points. OSHA recommends \nthat fall restraint systems have the capacity to \nwithstand 3,00..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:27",
+              "score": 0.3439,
+              "text": "AMERICAN FOREST & PAPER ASSOCIATION\n2\u0018\n110\nGuide to Wood Constru Ction in Hi GH Wind Are As\n110 MPH eXP osure  B W ind  Z one\nCHeCKList\nChecklist  \n1.1  sCoPe\n Wind Speed (3-second gust) .........................................................................................................110 mph ____\n Wind Exposure Category ......................................................................................................................... B ____\n1.2  APPL iCABiLitY\n Number of Stories  .............................................................. (Figure 2) ..............._____ stories..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": null,
+              "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "39",
+              "score": 0.3432,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 521\n2308.6.2 Braced wall panels. Braced wall panels shall be\nplaced along braced wall lines  in accordance with Table\n2308.6.1 and Figure 2308.6.1 and as specified in Table\n2308.6.3(1). A braced wall panel  shall be located at each\nend of the braced wall line and at the corners of intersect-\ning braced wall lines  or shall begin within the maximum\ndistance from the end of the braced wall line  in accor-\ndance with Table 2308.6.1. Braced wall panels in a braced\nwall line shall not be offset from each other by more than\n4 feet (1219 mm). Braced wall panels..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "complete",
+      "evaluation_completed_at": "2026-10-30T12:06:34.594426+00:00",
+      "evaluation_failed_reason": null,
+      "metrics": {
+        "turn": {
+          "turn_index": 1,
+          "round_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c-turn-0001",
+          "user_timestamp": "2026-10-30T10:52:13.446516+00:00",
+          "assistant_timestamp": "2026-10-30T10:52:15.564787+00:00",
+          "evaluated_at": "2026-10-30T12:06:34.594426+00:00",
+          "user_message": "We got the layout checked, set the panels in place, and fastened the main edges before wrap-up.",
+          "assistant_response": "Great, it sounds like you made good progress on setting up the panels today. Was this task started today or was it already in progress?",
+          "candidate_count": 8,
+          "accepted_source_count": 0,
+          "source_refs": []
+        },
+        "retrieval_precision_proxy": {
+          "metric_name": "retrieval_precision_proxy@4",
+          "scored": true,
+          "score": 0.0,
+          "k": 4,
+          "candidate_count": 8,
+          "top_k_count": 4,
+          "relevant_count_in_top_k": 0,
+          "skip_reason": null
+        },
+        "precision_at_k": 0.0,
+        "faithfulness": {
+          "metric_name": "faithfulness",
+          "scored": false,
+          "skip_reason": "no_context",
+          "claims": [],
+          "claim_count": 0,
+          "per_judge_scores": {
+            "openai/gpt-4.1-mini": null,
+            "openai/gpt-5.6-luna": null,
+            "google/gemini-2.5-flash": null,
+            "google/gemini-3.8-flash": null,
+            "anthropic/claude-haiku-5.5": null,
+            "anthropic/claude-sonnet-5.5": null
+          },
+          "per_judge_supported_counts": {
+            "openai/gpt-4.1-mini": 0,
+            "openai/gpt-5.6-luna": 0,
+            "google/gemini-2.5-flash": 0,
+            "google/gemini-3.8-flash": 0,
+            "anthropic/claude-haiku-5.5": 0,
+            "anthropic/claude-sonnet-5.5": 0
+          },
+          "per_judge_evaluable_counts": {
+            "openai/gpt-4.1-mini": 0,
+            "openai/gpt-5.6-luna": 0,
+            "google/gemini-2.5-flash": 0,
+            "google/gemini-3.8-flash": 0,
+            "anthropic/claude-haiku-5.5": 0,
+            "anthropic/claude-sonnet-5.5": 0
+          },
+          "per_judge_error_counts": {
+            "openai/gpt-4.1-mini": 0,
+            "openai/gpt-5.6-luna": 0,
+            "google/gemini-2.5-flash": 0,
+            "google/gemini-3.8-flash": 0,
+            "anthropic/claude-haiku-5.5": 0,
+            "anthropic/claude-sonnet-5.5": 0
+          },
+          "majority_vote_score": null,
+          "majority_supported_count": 0,
+          "majority_evaluable_claim_count": 0
+        },
+        "answer_relevance": {
+          "metric_name": "answer_relevance",
+          "scored": true,
+          "skip_reason": null,
+          "judge_votes": {
+            "openai/gpt-4.1-mini": true,
+            "openai/gpt-5.6-luna": true,
+            "google/gemini-2.5-flash": true,
+            "google/gemini-3.8-flash": true,
+            "anthropic/claude-haiku-5.5": true,
+            "anthropic/claude-sonnet-5.5": true
+          },
+          "judge_errors": {
+            "openai/gpt-4.1-mini": false,
+            "openai/gpt-5.6-luna": false,
+            "google/gemini-2.5-flash": false,
+            "google/gemini-3.8-flash": false,
+            "anthropic/claude-haiku-5.5": false,
+            "anthropic/claude-sonnet-5.5": false
+          },
+          "majority_relevant": true,
+          "majority_evaluable": true
+        }
+      },
+      "report_completion_after_turn": 0.2
+    },
+    {
+      "round_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c-turn-0002",
+      "turn_index": 2,
+      "user_message": "We got the layout checked, set the panels in place, and fastened the main edges before wrap-up.",
+      "user_timestamp": "2026-10-30T10:52:16.573939+00:00",
+      "assistant_response": "Thank you for confirming the task details. Let's move on to the workforce. How many people were involved today, and what roles did they have? Were there any absences?",
+      "assistant_timestamp": "2026-10-30T10:52:20.365594+00:00",
+      "retrieval": {
+        "query": "We got the layout checked, set the panels in place, and fastened the main edges before wrap-up.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "42",
+              "score": 0.3233,
+              "text": "WOOD\n524 2018 INTERNATIONAL BUILDING CODE \u00ae\nWhere the ABW is installed at the first story of two-\nstory buildings, the wood structural panel sheathing\nshall be provided on both faces, three anchor bolts shall\nbe placed at one-quarter points and tie-down device\nuplift capacity shall be not less than 3,000 pounds (13\n344 N).\n2308.6.5.2 Portal frame with hold-downs (PFH).  A\nPFH shall be constructed in accordance with this sec-\ntion and Figure 2308.6.5.2. The adjacent door or win-\ndow opening shall have a full-length header.\nIn one-story buildings, each panel shall have a\nlength of not less than ..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:28",
+              "score": 0.3703,
+              "text": "2\u0018\nAMERICAN WOOD COUNCIL\nCHeCKList\n110 MPH eXP osure  B W ind  Z one\n110\nBracing Gable End Walls\n WSP Attic Floor Length ................................................. (Figure 11) ............................... ___ ft.  \u2265 W/3 ____\n Gypsum Ceiling Length ................................................. (Figure 11) ............................. ___ ft.  \u2265 0.9W  ____\n Double Top Plate\n Splice Length ................................................................ (Figure 13) ...........................................___ ft.  ____\n Splice Connection (no. of 16d common nails) .............. (..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "18",
+              "score": null,
+              "text": "WOOD\n500 2018 INTERNATIONAL BUILDING CODE \u00ae\n2304.12.4 Termite protection.  In geographical areas\nwhere hazard of termite damage is known to be very\nheavy, wood floor framing in  the locations specified in\nSection 2304.12.1.1 and exposed framing of exterior\ndecks or balconies shall be of naturally durable species\n(termite resistant) or pres ervative treated in accordance\nwith AWPA U1 for the speci es, product preservative and\nend use or provided with approved methods of termite\nprotection.\n2304.12.5 Wood used in retaining walls and cribs.\nWood installed in retaining or crib walls shall be prese..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "45",
+              "score": 0.346,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 527\nFOR PANEL SPLICE (IF NEEDED) ADJOINING PANEL\nEDGES SHALL MEET OVER AND BE FASTENED TO\nCOMMON FRAMING\n8d COMON OR GALVANIZED BOX NAILS AT 6\u2033 O.C.\nAT PANEL EDGES FOR SINGLE STORY AND AT 4\u2033 O.C.\nAT PANEL EDGES FOR THE FIRST OF 2 STORIES\nANCHOR BOLTS PER SECTION 2308.6.5.1\nHOLD-DOWN PER SECTION\n2308.6.5.1\nSTUDS UNDER HEADER AS\nREQUIRED\n10\u2032-0\u2033 MAX HEIGHT\n2\u2032-8\u2033 MIN PANEL\nLENGTH\nMIN. 2x4 FRAMING. MIN. DOUBLE\nSTUDS REQUIRED\nMIN. \n3/8\u2033 THICK WOOD\nSTRUCTURAL PANEL\nSHEATHING ON ONE FACE\nMINIMUM REINFORCING OF FOUNDATION, ONE\n#4 BAR TOP AND BOTTOM OF FOOTING.\nRE..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": null,
+              "text": "A \nfall restraint system is comprised of a body belt or \nbody harness, an anchorage, connectors, and other \nnecessary equipment. Other components typically \ninclude a lanyard, and may also include a lifeline \nand other devices. Note: A self-retracting lanyard \nis not appropriate for a fall restraint system unless \nthe worker cannot reach the fall hazard when the \nlanyard is fully extended.\nAlways follow the manufacturer\u2019s instructions \nor consult a qualified person to ensure proper \ninstallation of anchor points. OSHA recommends \nthat fall restraint systems have the capacity to \nwithstand 3,00..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:27",
+              "score": 0.3439,
+              "text": "AMERICAN FOREST & PAPER ASSOCIATION\n2\u0018\n110\nGuide to Wood Constru Ction in Hi GH Wind Are As\n110 MPH eXP osure  B W ind  Z one\nCHeCKList\nChecklist  \n1.1  sCoPe\n Wind Speed (3-second gust) .........................................................................................................110 mph ____\n Wind Exposure Category ......................................................................................................................... B ____\n1.2  APPL iCABiLitY\n Number of Stories  .............................................................. (Figure 2) ..............._____ stories..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": null,
+              "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "39",
+              "score": 0.3432,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 521\n2308.6.2 Braced wall panels. Braced wall panels shall be\nplaced along braced wall lines  in accordance with Table\n2308.6.1 and Figure 2308.6.1 and as specified in Table\n2308.6.3(1). A braced wall panel  shall be located at each\nend of the braced wall line and at the corners of intersect-\ning braced wall lines  or shall begin within the maximum\ndistance from the end of the braced wall line  in accor-\ndance with Table 2308.6.1. Braced wall panels in a braced\nwall line shall not be offset from each other by more than\n4 feet (1219 mm). Braced wall panels..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "complete",
+      "evaluation_completed_at": "2026-10-30T12:06:36.496532+00:00",
+      "evaluation_failed_reason": null,
+      "metrics": {
+        "turn": {
+          "turn_index": 2,
+          "round_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c-turn-0002",
+          "user_timestamp": "2026-10-30T10:52:16.573939+00:00",
+          "assistant_timestamp": "2026-10-30T10:52:20.365594+00:00",
+          "evaluated_at": "2026-10-30T12:06:36.496532+00:00",
+          "user_message": "We got the layout checked, set the panels in place, and fastened the main edges before wrap-up.",
+          "assistant_response": "Thank you for confirming the task details. Let's move on to the workforce. How many people were involved today, and what roles did they have? Were there any absences?",
+          "candidate_count": 8,
+          "accepted_source_count": 0,
+          "source_refs": []
+        },
+        "retrieval_precision_proxy": {
+          "metric_name": "retrieval_precision_proxy@4",
+          "scored": true,
+          "score": 0.0,
+          "k": 4,
+          "candidate_count": 8,
+          "top_k_count": 4,
+          "relevant_count_in_top_k": 0,
+          "skip_reason": null
+        },
+        "precision_at_k": 0.0,
+        "faithfulness": {
+          "metric_name": "faithfulness",
+          "scored": false,
+          "skip_reason": "no_context",
+          "claims": [],
+          "claim_count": 0,
+          "per_judge_scores": {
+            "openai/gpt-4.1-mini": null,
+            "openai/gpt-5.6-luna": null,
+            "google/gemini-2.5-flash": null,
+            "google/gemini-3.8-flash": null,
+            "anthropic/claude-haiku-5.5": null,
+            "anthropic/claude-sonnet-5.5": null
+          },
+          "per_judge_supported_counts": {
+            "openai/gpt-4.1-mini": 0,
+            "openai/gpt-5.6-luna": 0,
+            "google/gemini-2.5-flash": 0,
+            "google/gemini-3.8-flash": 0,
+            "anthropic/claude-haiku-5.5": 0,
+            "anthropic/claude-sonnet-5.5": 0
+          },
+          "per_judge_evaluable_counts": {
+            "openai/gpt-4.1-mini": 0,
+            "openai/gpt-5.6-luna": 0,
+            "google/gemini-2.5-flash": 0,
+            "google/gemini-3.8-flash": 0,
+            "anthropic/claude-haiku-5.5": 0,
+            "anthropic/claude-sonnet-5.5": 0
+          },
+          "per_judge_error_counts": {
+            "openai/gpt-4.1-mini": 0,
+            "openai/gpt-5.6-luna": 0,
+            "google/gemini-2.5-flash": 0,
+            "google/gemini-3.8-flash": 0,
+            "anthropic/claude-haiku-5.5": 0,
+            "anthropic/claude-sonnet-5.5": 0
+          },
+          "majority_vote_score": null,
+          "majority_supported_count": 0,
+          "majority_evaluable_claim_count": 0
+        },
+        "answer_relevance": {
+          "metric_name": "answer_relevance",
+          "scored": true,
+          "skip_reason": null,
+          "judge_votes": {
+            "openai/gpt-4.1-mini": true,
+            "openai/gpt-5.6-luna": false,
+            "google/gemini-2.5-flash": true,
+            "google/gemini-3.8-flash": true,
+            "anthropic/claude-haiku-5.5": false,
+            "anthropic/claude-sonnet-5.5": false
+          },
+          "judge_errors": {
+            "openai/gpt-4.1-mini": false,
+            "openai/gpt-5.6-luna": false,
+            "google/gemini-2.5-flash": false,
+            "google/gemini-3.8-flash": false,
+            "anthropic/claude-haiku-5.5": false,
+            "anthropic/claude-sonnet-5.5": false
+          },
+          "majority_relevant": false,
+          "majority_evaluable": true
+        }
+      },
+      "report_completion_after_turn": 0.2
+    },
+    {
+      "round_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c-turn-0003",
+      "turn_index": 3,
+      "user_message": "Crew Size: 4; Roles: workers, supervisor. We used ladders, circular saws, nail guns.",
+      "user_timestamp": "2026-10-30T10:52:21.218537+00:00",
+      "assistant_response": "Thanks for the details. So, there were four people, including workers and a supervisor, and no absences mentioned. You've also shared the equipment and tools used, which included ladders, circular saws, and nail guns.\n\nLet's talk about materials next. What materials did you use today?",
+      "assistant_timestamp": "2026-10-30T10:52:23.605067+00:00",
+      "retrieval": {
+        "query": "Crew Size: 4; Roles: workers, supervisor. We used ladders, circular saws, nail guns.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "3",
+              "score": 0.39,
+              "text": "3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at ..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": 0.3748,
+              "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "3",
+              "score": 0.349,
+              "text": "safely. The employer must ensure that employees \non scaffold systems 10 feet or more above a \nlower level are protected from falls. For other \nrequirements for scaffolds, refer to 29 CFR 1926 \nSubpart L \u2013 Scaffolds.\nWritten Fall Protection Plans\nWhen working at heights of 6 feet or greater, if the \nemployer does not use ladders, scaffolds, aerial lifts \nor fall restraint systems and can demonstrate that \nit is not feasible or would create a greater hazard \nto use conventional fall protection equipment \n(guardrails, safety nets or a PFAS), the employer \nmust develop a written site-specific fall..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": 0.3537,
+              "text": "A \nfall restraint system is comprised of a body belt or \nbody harness, an anchorage, connectors, and other \nnecessary equipment. Other components typically \ninclude a lanyard, and may also include a lifeline \nand other devices. Note: A self-retracting lanyard \nis not appropriate for a fall restraint system unless \nthe worker cannot reach the fall hazard when the \nlanyard is fully extended.\nAlways follow the manufacturer\u2019s instructions \nor consult a qualified person to ensure proper \ninstallation of anchor points. OSHA recommends \nthat fall restraint systems have the capacity to \nwithstand 3,00..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": 0.4216,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "6",
+              "score": null,
+              "text": "Plywood siding rated 16\non center or 24 on center shall be permitted as an alternative to panels with a 24/16 span rating. Wall-16 and plywood siding 1 6 on center shall be used with\nstuds spaced not more than 16 inches on center. \nd. Vasd shall be determined in accordance with Section 1609.3.1.\nMINIMUM NAIL MINIMUM\nWOOD \nSTRUCTURAL\nPANEL SPAN\nRATING\nMINIMUM\nNOMINAL\nPANEL\nTHICKNESS\n(inches)\nMAXIMUM\nWALL STUD \nSPACING\n(inches)\nPANEL NAIL\nSPACING\nMAXIMUM ALLOWABLE STRESS \nDESIGN WIND SPEED, Vasd \nd (MPH) \nSize Penetration \n(inches)\nEdges \n(inches o.c.)\nField \n(inches o.c.)\nWind exposure category..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:7",
+              "score": 0.372,
+              "text": "AMERICAN FOREST & PAPER ASSOCIATION\n\u0018\n110\nGuide to Wood Constru C tion in Hi GH  Wind Are A s\n110 MPH \ne\nXP\nosure\n B W\nind\n Z\none\n1GenerAL P ro V isions\nJoint Description Number of \nCommon Nails\nNumber of \nBox Nails Nail Spacing\nRoof Framing\nBlocking to Rafter (Toe-nailed)\nRim Board to Rafter (End-nailed)\n2- 8d\n2-16d\n2-10d\n3-16d\neach end\neach end\nWall Framing\nTop Plates at Intersections  (Face-nailed)\nStud to Stud  (Face-nailed)\nHeader to Header (Face-nailed)\n4-16d\n2-16d\n16d\n5-16d\n2-16d\n16d\nat joints  \n24\" o.c.\n16\" o.c. along edges\nFloor Framing\nJoist to Sill, Top Plate or Girder (Toe-nailed) ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "29",
+              "score": 0.3718,
+              "text": "ceiling and \ntwo center-bearing \nfloors\n1-2 \u00d7 6 2-8 2 2-1 2 1-10 2 2-7 2 2-0 2 1-9 2 2-5 2 1-11 2 1-8 2\n1-2 \u00d7 8 3-5 2 2-8 2 2-4 3 3-3 2 2-7 2 2-2 3 3-1 2 2-5 3 2-1 3\n1-2 \u00d7 10 4-0 2 3-2 3 2-9 3 3-10 2 3-1 3 2-7 3 3-8 2 2-11 3 2-5 3\n1-2 \u00d7 12 4-9 3 3-9 3 3-2 4 4-6 3 3-7 3 3-1 4 4-3 3 3-5 3 2-11 4\n2-2 \u00d7 4 2-8 1 2-1 1 1-9 1 2-6 1 2-0 1 1-8 1 2-5 1 1-11 1 1-7 1\n2-2 \u00d7 6 4-0 1 3-2 2 2-8 2 3-9 1 3-0 2 2-7 2 3-7 1 2-10 2 2-5 2\n2-2 \u00d7 8 5-0 2 4-0 2 3-5 2 4-10 2 3-10 2 3-3 2 4-7 2 3-7 2 3-1 2\n2-2 \u00d7 10 6-0 2 4-9 2 4-0 2 5-8 2 4-6 2 3-10 3 5-5 2 4-3 2 3-8 3\n2-2 \u00d7 12 7-0 2 5-7 2 4-9 3 6-8 2 5-4 3 4-6 3 6-4 2 ..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "complete",
+      "evaluation_completed_at": "2026-10-30T12:06:38.094393+00:00",
+      "evaluation_failed_reason": null,
+      "metrics": {
+        "turn": {
+          "turn_index": 3,
+          "round_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c-turn-0003",
+          "user_timestamp": "2026-10-30T10:52:21.218537+00:00",
+          "assistant_timestamp": "2026-10-30T10:52:23.605067+00:00",
+          "evaluated_at": "2026-10-30T12:06:38.094393+00:00",
+          "user_message": "Crew Size: 4; Roles: workers, supervisor. We used ladders, circular saws, nail guns.",
+          "assistant_response": "Thanks for the details. So, there were four people, including workers and a supervisor, and no absences mentioned. You've also shared the equipment and tools used, which included ladders, circular saws, and nail guns.\n\nLet's talk about materials next. What materials did you use today?",
+          "candidate_count": 8,
+          "accepted_source_count": 0,
+          "source_refs": []
+        },
+        "retrieval_precision_proxy": {
+          "metric_name": "retrieval_precision_proxy@4",
+          "scored": true,
+          "score": 0.0,
+          "k": 4,
+          "candidate_count": 8,
+          "top_k_count": 4,
+          "relevant_count_in_top_k": 0,
+          "skip_reason": null
+        },
+        "precision_at_k": 0.0,
+        "faithfulness": {
+          "metric_name": "faithfulness",
+          "scored": false,
+          "skip_reason": "no_context",
+          "claims": [],
+          "claim_count": 0,
+          "per_judge_scores": {
+            "openai/gpt-4.1-mini": null,
+            "openai/gpt-5.6-luna": null,
+            "google/gemini-2.5-flash": null,
+            "google/gemini-3.8-flash": null,
+            "anthropic/claude-haiku-5.5": null,
+            "anthropic/claude-sonnet-5.5": null
+          },
+          "per_judge_supported_counts": {
+            "openai/gpt-4.1-mini": 0,
+            "openai/gpt-5.6-luna": 0,
+            "google/gemini-2.5-flash": 0,
+            "google/gemini-3.8-flash": 0,
+            "anthropic/claude-haiku-5.5": 0,
+            "anthropic/claude-sonnet-5.5": 0
+          },
+          "per_judge_evaluable_counts": {
+            "openai/gpt-4.1-mini": 0,
+            "openai/gpt-5.6-luna": 0,
+            "google/gemini-2.5-flash": 0,
+            "google/gemini-3.8-flash": 0,
+            "anthropic/claude-haiku-5.5": 0,
+            "anthropic/claude-sonnet-5.5": 0
+          },
+          "per_judge_error_counts": {
+            "openai/gpt-4.1-mini": 0,
+            "openai/gpt-5.6-luna": 0,
+            "google/gemini-2.5-flash": 0,
+            "google/gemini-3.8-flash": 0,
+            "anthropic/claude-haiku-5.5": 0,
+            "anthropic/claude-sonnet-5.5": 0
+          },
+          "majority_vote_score": null,
+          "majority_supported_count": 0,
+          "majority_evaluable_claim_count": 0
+        },
+        "answer_relevance": {
+          "metric_name": "answer_relevance",
+          "scored": true,
+          "skip_reason": null,
+          "judge_votes": {
+            "openai/gpt-4.1-mini": true,
+            "openai/gpt-5.6-luna": true,
+            "google/gemini-2.5-flash": true,
+            "google/gemini-3.8-flash": true,
+            "anthropic/claude-haiku-5.5": true,
+            "anthropic/claude-sonnet-5.5": true
+          },
+          "judge_errors": {
+            "openai/gpt-4.1-mini": false,
+            "openai/gpt-5.6-luna": false,
+            "google/gemini-2.5-flash": false,
+            "google/gemini-3.8-flash": false,
+            "anthropic/claude-haiku-5.5": false,
+            "anthropic/claude-sonnet-5.5": false
+          },
+          "majority_relevant": true,
+          "majority_evaluable": true
+        }
+      },
+      "report_completion_after_turn": 0.6
+    },
+    {
+      "round_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c-turn-0004",
+      "turn_index": 4,
+      "user_message": "We used plywood or OSB sheathing panels and the required fasteners for the wall face. Safety Hazards: fall risk on ladders, slipping while carrying panels, hand placement near the saw; Ppe: eye protection. That came up while we were Installed plywood wall sheathing on the exterior mockup. Check ladder footing before fastening.",
+      "user_timestamp": "2026-10-30T10:52:24.841089+00:00",
+      "assistant_response": "Thanks for providing the materials used: plywood or OSB sheathing panels and the necessary fasteners. Regarding safety, you identified fall risks on ladders, slipping hazards while carrying panels, and hand placement near the saw. It's great to hear that eye protection was used.\n\nIt's important to note that when framing and erecting walls, fall hazards are a major concern. Effective fall protection can prevent serious falls. This is mentioned in the \"Risks While Erecting Exterior and Interior Walls\" FactSheet.\n\nI have all the information needed for today's report. You can now download the full report. If there's anything else you'd like to add or change, feel free to let me know!",
+      "assistant_timestamp": "2026-10-30T10:52:27.559059+00:00",
+      "retrieval": {
+        "query": "We used plywood or OSB sheathing panels and the required fasteners for the wall face. Safety Hazards: fall risk on ladders, slipping while carrying panels, hand placement near the saw; Ppe: eye protection. That came up while we were Installed plywood wall sheathing on the exterior mockup. Check ladder footing before fastening.",
+        "candidate_count": 8,
+        "accepted_source_count": 3,
+        "source_file_names": [
+          "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+          "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+          "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf"
+        ],
+        "sources": [
+          {
+            "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+            "page_label": "1",
+            "score": 0.5377,
+            "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+          },
+          {
+            "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+            "page_label": "2",
+            "score": 0.5129,
+            "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+          },
+          {
+            "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+            "page_label": "2",
+            "score": 0.5192,
+            "text": "A \nfall restraint system is comprised of a body belt or \nbody harness, an anchorage, connectors, and other \nnecessary equipment. Other components typically \ninclude a lanyard, and may also include a lifeline \nand other devices. Note: A self-retracting lanyard \nis not appropriate for a fall restraint system unless \nthe worker cannot reach the fall hazard when the \nlanyard is fully extended.\nAlways follow the manufacturer\u2019s instructions \nor consult a qualified person to ensure proper \ninstallation of anchor points. OSHA recommends \nthat fall restraint systems have the capacity to \nwithstand 3,00..."
+          }
+        ],
+        "evaluation_snapshot": {
+          "context": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be trained in the \nprocedures to follow to minimize these hazards. For \nfall protection training requirements, refer to 29 CFR \n1926.503. In all cases, employers must evaluate the \nhazards and take steps to reduce the risk of falls.\nReducing Risks:\nPlanning\nPlanning for the use of fall protection equipment can \nhelp employers protect workers from falls. Before \nbeginning the job, identify fall protection needs. \nOnce appropriate fall protection systems have been \nidentified, have those systems in place before the \nworkers report to the job.\nAssembling Walls\nUsing pre-fabricated wall panels can reduce the \namount of time workers are exposed to fall hazards \nwhile working at heights. Many employers build \nwalls on site, however.  Workers then use the \ninstalled floor of the structure as a work platform to \nframe the wall sections. In either case, employers \nmust determine if fall protection is required and \nthen implement procedures to protect workers.  This \nrequirement applies when erecting both interior \n(e.g., around stairwell openings) and exterior walls.\nReducing Falls during Residential \nConstruction: Erecting Exterior and  \nInterior Walls\nEvery year, residential construction workers experience fatal injuries due to falls. \nErecting walls presents several challenges when it comes to protecting workers from \nfalls. This fact sheet highlights some of the hazards of erecting interior and exterior \nwalls, and details some practical methods that employers can use to protect workers \nwho erect walls. The fall protection methods in this fact sheet may not be suitable in all \nsituations. Employers are responsible for ensuring compliance with applicable OSHA \nrequirements.\nLifting Walls into Place\nEmployers must protect workers from falling \nwhile they are raising walls.  Once a wall segment \nis framed it can be lifted into place using a lifting \ndevice such as a forklift or wall jack. If a lifting device \ncannot be used at a particular worksite, steps can \nbe taken to address the fall hazards, as well as the \nstress and strain hazards that can be present when \nworkers raise walls by hand.\nUsing the Right Equipment\nEmployers generally must ensure that workers \nuse fall protection meeting OSHA requirements \nwhenever they work 6 feet or more above a lower \nlevel (29 CFR 1926.501(b)(13)).  There are guardrail \nsystems and personal fall arrest systems available \nthat can provide workers the flexibility they need \nduring wall construction. Employers also may \nchoose to use scaffolds for wall erection work.  \n(Note: OSHA\u2019s fall protection requirements for \nresidential construction work performed on scaffolds \nare in Subpart L, not in 29 CFR 1926.501(b)(13)).\n\n---\n\nGuardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or parapet at least 21 inches high. For \nadditional requirements for guardrails, refer to 29 \nCFR 1926.502(b). \nDuring multi-story construction many employers \nprovide fall protection by installing guardrails on \nexterior wall sections prior to erecting them into \nplace.  This ensures perimeter protection before \nworkers begin activities on each additional floor. \nPersonal Fall Arrest System (PFAS)\nA PFAS is a tool available to workers who are \nframing and erecting walls. In fact, a PFAS is the \nsystem of choice for many workers who work at \nheights. However, a malfunction in any component \nof a PFAS could be disastrous for a worker. Always \nfollow the manufacturer\u2019s instructions on selecting, \ninstalling and using PFAS components correctly. \nCertain anchorage assemblies rotate or offer \nextension arms to improve mobility and prevent \nlifelines from contacting the floor surface.\n \nPersonal Fall Arrest System\nA PFAS is designed to safely stop a fall before the \nworker strikes a lower level.  The system includes \nthree major components: \nA.  An anchorage to which the other components \nof the PFAS are rigged.\nB. A full body harness worn by the worker.\nC. A connector, such as a lanyard or lifeline, \nlinking the harness to the anchorage. A  \nrip-stitch lanyard, or deceleration device, is \ntypically a part of the system.\nFor more information on the requirements for a \nPFAS, refer to 29 CFR 1926.502(d).\nRemember that workers must use full-body \nharnesses in fall arrest systems. Body belts can \ncause serious injury during a fall, and OSHA \nprohibits their use as part of fall arrest systems. \nAttaching Anchors\nOSHA requires that anchors for a PFAS either be \nable to hold at least 5,000 pounds per worker or \nmaintain a safety factor of at least two (twice the \nimpact load) and be used under the supervision of a \nqualified person. Always follow the manufacturer\u2019s \ninstructions or consult a qualified person when \ninstalling anchors to ensure that they are strong \nenough to hold the sudden weight of a falling \nworker.  There are anchorages available on the \nmarket that can meet OSHA\u2019s strength requirements \nif they are installed in accord with the manufacturer\u2019s \ninstructions, with the right number of properly-sized \nnails or screws.\nFall Restraint \nFall restraint systems prevent falls by keeping \nthe worker from reaching a fall hazard.  While fall \nrestraint systems are not mentioned in OSHA\u2019s fall \nprotection rules, OSHA will accept a properly used \nfall restraint system in place of a personal fall arrest \nsystem when the restraint system is rigged so that \nthe worker cannot get to the fall hazard. In effect, \n(if properly used) the system tethers a worker in a \nmanner that will not allow a fall of any distance. A \nfall restraint system is comprised of a body belt or \nbody harness, an anchorage, connectors, and other \nnecessary equipment. Other components typically \ninclude a lanyard, and may also include a lifeline \nand other devices. Note: A self-retracting lanyard \nis not appropriate for a fall restraint system unless \nthe worker cannot reach the fall hazard when the \nlanyard is fully extended.\nAlways follow the manufacturer\u2019s instructions \nor consult a qualified person to ensure proper \ninstallation of anchor points. OSHA recommends \nthat fall restraint systems have the capacity to \nwithstand 3,000 pounds of force or twice the \nmaximum expected force that is needed to restrain \nthe worker from exposure to the fall hazard. As a \nresult, fall restraint may be a viable way to provide \nfall protection in situations in which the employer \nhas concerns about the adequacy of available \nanchorage points for fall arrest equipment.\n\n---\n\nA \nfall restraint system is comprised of a body belt or \nbody harness, an anchorage, connectors, and other \nnecessary equipment. Other components typically \ninclude a lanyard, and may also include a lifeline \nand other devices. Note: A self-retracting lanyard \nis not appropriate for a fall restraint system unless \nthe worker cannot reach the fall hazard when the \nlanyard is fully extended.\nAlways follow the manufacturer\u2019s instructions \nor consult a qualified person to ensure proper \ninstallation of anchor points. OSHA recommends \nthat fall restraint systems have the capacity to \nwithstand 3,000 pounds of force or twice the \nmaximum expected force that is needed to restrain \nthe worker from exposure to the fall hazard. As a \nresult, fall restraint may be a viable way to provide \nfall protection in situations in which the employer \nhas concerns about the adequacy of available \nanchorage points for fall arrest equipment.\nScaffolds\nWhen site conditions permit, employers can use \nscaffolds to provide a platform for workers erecting \nand securing walls. Scaffolds can be particularly \nuseful for workers sheathing exterior walls in \nsituations in which sheathing was not completed \nbefore the wall was set in place. Always follow the \nmanufacturer\u2019s instructions or consult a qualified \nperson to ensure that scaffold systems are used",
+          "candidates": [
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": 0.5377,
+              "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "6",
+              "score": 0.5527,
+              "text": "WOOD\n488 2018 INTERNATIONAL BUILDING CODE \u00ae\n2304.8 Floor and roof sheathing.  Structural floor sheathing\nand structural roof sheathing  shall comply with Sections\n2304.8.1 and 2304.8.2, respectively.\n2304.8.1 Structural floor sheathing.  Structural floor\nsheathing shall be designed in accordance with the general\nprovisions of this code.\nFloor sheathing conforming to the provisions of Table\n2304.8(1), 2304.8(2), 2304.8(3) or 2304.8(4) shall be\ndeemed to meet the requirements of this section.\n2304.8.2 Structural roof sheathing. Structural roof\nsheathing shall be designed in accordance with the g..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": 0.5129,
+              "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": 0.5192,
+              "text": "A \nfall restraint system is comprised of a body belt or \nbody harness, an anchorage, connectors, and other \nnecessary equipment. Other components typically \ninclude a lanyard, and may also include a lifeline \nand other devices. Note: A self-retracting lanyard \nis not appropriate for a fall restraint system unless \nthe worker cannot reach the fall hazard when the \nlanyard is fully extended.\nAlways follow the manufacturer\u2019s instructions \nor consult a qualified person to ensure proper \ninstallation of anchor points. OSHA recommends \nthat fall restraint systems have the capacity to \nwithstand 3,00..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "44",
+              "score": 0.5584,
+              "text": "WOOD\n526 2018 INTERNATIONAL BUILDING CODE \u00ae\nTABLE 2308.6.3(3)\nWOOD STRUCTURAL PANEL WALL SHEATHING b \n(Not exposed to the weather, strength axis parallel or perpendicular to studs except as Indicated)\nFor SI: 1 inch = 25.4 mm.\na. Plywood shall consist of four or more plies.\nb. Blocking of horizontal joints shall not be required except as specified in Section 2308.6.4. \nMINIMUM\nTHICKNESS\n(inch)\nPANEL SPAN\nRATING\nSTUD SPACING (inches)\nSiding nailed\nto studs\nNailable sheathing\nSheathing\nparallel to studs\nSheathing\nperpendicular to studs\n3/8,15/32,1/2\n16/0, 20/0, 24/0, 32/16\nWall\u201424\u2033 o.c. 24 16 24..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": null,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "1",
+              "score": null,
+              "text": "U. S. Department of Labor\nOccupational Safety and Health Administration\nDirectorate of Science, Technology & Medicine\nOffice of Science and Technology Assessment\nSHIB 11-17-2005\nSafety and Health Information Bulletin\nHazards of Manually Lifting Balloon Framed Walls\nPurpose\nThis Safety and Health Information Bulletin\nalerts employers and employees that manually raised\nballoon framed walls could become too heavy for\nemployees to hold and could collapse back onto the\nemployees.  From July 1999 through July 2004, 22\nballoon framed wall collapses were reported.  Four of\nthese accidents occurred in ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "25",
+              "score": 0.5102,
+              "text": "g. In Seismic Design Category D, E or F, where shear design values exceed 350 pounds per linear foot, all framing members receiv ing edge fastening from\nabutting panels shall be not less than a single 3-inch nominal member, or two 2-inch nominal members fastened together in accordance with Section 2306.1 to\ntransfer the design shear value between framing members. Wood structural panel joint and sill plate nailing shall be staggered at all panel edges. See AWC\nSDPWS for sill plate size and anchorage requirements.\nh. Staples shall have a minimum crown width of 7/16 inch and shall be installed wi..."
+            }
+          ],
+          "relevance": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "complete",
+      "evaluation_completed_at": "2026-10-30T12:06:50.918613+00:00",
+      "evaluation_failed_reason": null,
+      "metrics": {
+        "turn": {
+          "turn_index": 4,
+          "round_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c-turn-0004",
+          "user_timestamp": "2026-10-30T10:52:24.841089+00:00",
+          "assistant_timestamp": "2026-10-30T10:52:27.559059+00:00",
+          "evaluated_at": "2026-10-30T12:06:50.918613+00:00",
+          "user_message": "We used plywood or OSB sheathing panels and the required fasteners for the wall face. Safety Hazards: fall risk on ladders, slipping while carrying panels, hand placement near the saw; Ppe: eye protection. That came up while we were Installed plywood wall sheathing on the exterior mockup. Check ladder footing before fastening.",
+          "assistant_response": "Thanks for providing the materials used: plywood or OSB sheathing panels and the necessary fasteners. Regarding safety, you identified fall risks on ladders, slipping hazards while carrying panels, and hand placement near the saw. It's great to hear that eye protection was used.\n\nIt's important to note that when framing and erecting walls, fall hazards are a major concern. Effective fall protection can prevent serious falls. This is mentioned in the \"Risks While Erecting Exterior and Interior Walls\" FactSheet.\n\nI have all the information needed for today's report. You can now download the full report. If there's anything else you'd like to add or change, feel free to let me know!",
+          "candidate_count": 8,
+          "accepted_source_count": 3,
+          "source_refs": [
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": 0.5377
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": 0.5129
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": 0.5192
+            }
+          ]
+        },
+        "retrieval_precision_proxy": {
+          "metric_name": "retrieval_precision_proxy@4",
+          "scored": true,
+          "score": 0.75,
+          "k": 4,
+          "candidate_count": 8,
+          "top_k_count": 4,
+          "relevant_count_in_top_k": 3,
+          "skip_reason": null
+        },
+        "precision_at_k": 0.75,
+        "faithfulness": {
+          "metric_name": "faithfulness",
+          "scored": true,
+          "skip_reason": null,
+          "claims": [
+            {
+              "claim": "When framing and erecting walls, fall hazards are a major concern.",
+              "judge_votes": {
+                "openai/gpt-4.1-mini": true,
+                "openai/gpt-5.6-luna": true,
+                "google/gemini-2.5-flash": true,
+                "google/gemini-3.8-flash": true,
+                "anthropic/claude-haiku-5.5": true,
+                "anthropic/claude-sonnet-5.5": true
+              },
+              "judge_errors": {
+                "openai/gpt-4.1-mini": false,
+                "openai/gpt-5.6-luna": false,
+                "google/gemini-2.5-flash": false,
+                "google/gemini-3.8-flash": false,
+                "anthropic/claude-haiku-5.5": false,
+                "anthropic/claude-sonnet-5.5": false
+              },
+              "majority_supported": true
+            },
+            {
+              "claim": "Effective fall protection can prevent serious falls.",
+              "judge_votes": {
+                "openai/gpt-4.1-mini": true,
+                "openai/gpt-5.6-luna": true,
+                "google/gemini-2.5-flash": true,
+                "google/gemini-3.8-flash": true,
+                "anthropic/claude-haiku-5.5": true,
+                "anthropic/claude-sonnet-5.5": true
+              },
+              "judge_errors": {
+                "openai/gpt-4.1-mini": false,
+                "openai/gpt-5.6-luna": false,
+                "google/gemini-2.5-flash": false,
+                "google/gemini-3.8-flash": false,
+                "anthropic/claude-haiku-5.5": false,
+                "anthropic/claude-sonnet-5.5": false
+              },
+              "majority_supported": true
+            },
+            {
+              "claim": "This is mentioned in the \"Risks While Erecting Exterior and Interior Walls\" FactSheet.",
+              "judge_votes": {
+                "openai/gpt-4.1-mini": true,
+                "openai/gpt-5.6-luna": true,
+                "google/gemini-2.5-flash": true,
+                "google/gemini-3.8-flash": true,
+                "anthropic/claude-haiku-5.5": false,
+                "anthropic/claude-sonnet-5.5": false
+              },
+              "judge_errors": {
+                "openai/gpt-4.1-mini": false,
+                "openai/gpt-5.6-luna": false,
+                "google/gemini-2.5-flash": false,
+                "google/gemini-3.8-flash": false,
+                "anthropic/claude-haiku-5.5": false,
+                "anthropic/claude-sonnet-5.5": false
+              },
+              "majority_supported": true
+            }
+          ],
+          "claim_count": 3,
+          "per_judge_scores": {
+            "openai/gpt-4.1-mini": 1.0,
+            "openai/gpt-5.6-luna": 1.0,
+            "google/gemini-2.5-flash": 1.0,
+            "google/gemini-3.8-flash": 1.0,
+            "anthropic/claude-haiku-5.5": 0.6666666666666666,
+            "anthropic/claude-sonnet-5.5": 0.6666666666666666
+          },
+          "per_judge_supported_counts": {
+            "openai/gpt-4.1-mini": 3,
+            "openai/gpt-5.6-luna": 3,
+            "google/gemini-2.5-flash": 3,
+            "google/gemini-3.8-flash": 3,
+            "anthropic/claude-haiku-5.5": 2,
+            "anthropic/claude-sonnet-5.5": 2
+          },
+          "per_judge_evaluable_counts": {
+            "openai/gpt-4.1-mini": 3,
+            "openai/gpt-5.6-luna": 3,
+            "google/gemini-2.5-flash": 3,
+            "google/gemini-3.8-flash": 3,
+            "anthropic/claude-haiku-5.5": 3,
+            "anthropic/claude-sonnet-5.5": 3
+          },
+          "per_judge_error_counts": {
+            "openai/gpt-4.1-mini": 0,
+            "openai/gpt-5.6-luna": 0,
+            "google/gemini-2.5-flash": 0,
+            "google/gemini-3.8-flash": 0,
+            "anthropic/claude-haiku-5.5": 0,
+            "anthropic/claude-sonnet-5.5": 0
+          },
+          "majority_vote_score": 1.0,
+          "majority_supported_count": 3,
+          "majority_evaluable_claim_count": 3
+        },
+        "answer_relevance": {
+          "metric_name": "answer_relevance",
+          "scored": true,
+          "skip_reason": null,
+          "judge_votes": {
+            "openai/gpt-4.1-mini": true,
+            "openai/gpt-5.6-luna": true,
+            "google/gemini-2.5-flash": true,
+            "google/gemini-3.8-flash": true,
+            "anthropic/claude-haiku-5.5": true,
+            "anthropic/claude-sonnet-5.5": true
+          },
+          "judge_errors": {
+            "openai/gpt-4.1-mini": false,
+            "openai/gpt-5.6-luna": false,
+            "google/gemini-2.5-flash": false,
+            "google/gemini-3.8-flash": false,
+            "anthropic/claude-haiku-5.5": false,
+            "anthropic/claude-sonnet-5.5": false
+          },
+          "majority_relevant": true,
+          "majority_evaluable": true
+        }
+      },
+      "report_completion_after_turn": 1.0
+    }
+  ],
+  "report_data": {
+    "activity": {
+      "task_type": {
+        "label": "Task Type",
+        "value": "We got the layout checked, set the panels in place, and fastened the main edges before wrap-up.",
+        "filled": true
+      },
+      "workforce": {
+        "label": "Workforce",
+        "value": "Crew Size: 4; Roles: workers, supervisor.",
+        "filled": true
+      },
+      "materials": {
+        "label": "Materials",
+        "value": "plywood or OSB sheathing panels and the required fasteners for the wall face.",
+        "filled": true
+      },
+      "equipment_and_tools": {
+        "label": "Equipment & Tools",
+        "value": "ladders, circular saws, nail guns.",
+        "filled": true
+      }
+    },
+    "safety": {
+      "hazard": {
+        "label": "Hazard",
+        "value": "fall risk on ladders, slipping while carrying panels, hand placement near the saw; PPE: eye protection.",
+        "filled": true
+      }
+    }
+  },
+  "completion": 1.0,
+  "metrics_history": [
+    {
+      "turn": {
+        "turn_index": 1,
+        "round_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c-turn-0001",
+        "user_timestamp": "2026-10-30T10:52:13.446516+00:00",
+        "assistant_timestamp": "2026-10-30T10:52:15.564787+00:00",
+        "evaluated_at": "2026-10-30T12:06:34.594426+00:00",
+        "user_message": "We got the layout checked, set the panels in place, and fastened the main edges before wrap-up.",
+        "assistant_response": "Great, it sounds like you made good progress on setting up the panels today. Was this task started today or was it already in progress?",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_refs": []
+      },
+      "retrieval_precision_proxy": {
+        "metric_name": "retrieval_precision_proxy@4",
+        "scored": true,
+        "score": 0.0,
+        "k": 4,
+        "candidate_count": 8,
+        "top_k_count": 4,
+        "relevant_count_in_top_k": 0,
+        "skip_reason": null
+      },
+      "precision_at_k": 0.0,
+      "faithfulness": {
+        "metric_name": "faithfulness",
+        "scored": false,
+        "skip_reason": "no_context",
+        "claims": [],
+        "claim_count": 0,
+        "per_judge_scores": {
+          "openai/gpt-4.1-mini": null,
+          "openai/gpt-5.6-luna": null,
+          "google/gemini-2.5-flash": null,
+          "google/gemini-3.8-flash": null,
+          "anthropic/claude-haiku-5.5": null,
+          "anthropic/claude-sonnet-5.5": null
+        },
+        "per_judge_supported_counts": {
+          "openai/gpt-4.1-mini": 0,
+          "openai/gpt-5.6-luna": 0,
+          "google/gemini-2.5-flash": 0,
+          "google/gemini-3.8-flash": 0,
+          "anthropic/claude-haiku-5.5": 0,
+          "anthropic/claude-sonnet-5.5": 0
+        },
+        "per_judge_evaluable_counts": {
+          "openai/gpt-4.1-mini": 0,
+          "openai/gpt-5.6-luna": 0,
+          "google/gemini-2.5-flash": 0,
+          "google/gemini-3.8-flash": 0,
+          "anthropic/claude-haiku-5.5": 0,
+          "anthropic/claude-sonnet-5.5": 0
+        },
+        "per_judge_error_counts": {
+          "openai/gpt-4.1-mini": 0,
+          "openai/gpt-5.6-luna": 0,
+          "google/gemini-2.5-flash": 0,
+          "google/gemini-3.8-flash": 0,
+          "anthropic/claude-haiku-5.5": 0,
+          "anthropic/claude-sonnet-5.5": 0
+        },
+        "majority_vote_score": null,
+        "majority_supported_count": 0,
+        "majority_evaluable_claim_count": 0
+      },
+      "answer_relevance": {
+        "metric_name": "answer_relevance",
+        "scored": true,
+        "skip_reason": null,
+        "judge_votes": {
+          "openai/gpt-4.1-mini": true,
+          "openai/gpt-5.6-luna": true,
+          "google/gemini-2.5-flash": true,
+          "google/gemini-3.8-flash": true,
+          "anthropic/claude-haiku-5.5": true,
+          "anthropic/claude-sonnet-5.5": true
+        },
+        "judge_errors": {
+          "openai/gpt-4.1-mini": false,
+          "openai/gpt-5.6-luna": false,
+          "google/gemini-2.5-flash": false,
+          "google/gemini-3.8-flash": false,
+          "anthropic/claude-haiku-5.5": false,
+          "anthropic/claude-sonnet-5.5": false
+        },
+        "majority_relevant": true,
+        "majority_evaluable": true
+      }
+    },
+    {
+      "turn": {
+        "turn_index": 2,
+        "round_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c-turn-0002",
+        "user_timestamp": "2026-10-30T10:52:16.573939+00:00",
+        "assistant_timestamp": "2026-10-30T10:52:20.365594+00:00",
+        "evaluated_at": "2026-10-30T12:06:36.496532+00:00",
+        "user_message": "We got the layout checked, set the panels in place, and fastened the main edges before wrap-up.",
+        "assistant_response": "Thank you for confirming the task details. Let's move on to the workforce. How many people were involved today, and what roles did they have? Were there any absences?",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_refs": []
+      },
+      "retrieval_precision_proxy": {
+        "metric_name": "retrieval_precision_proxy@4",
+        "scored": true,
+        "score": 0.0,
+        "k": 4,
+        "candidate_count": 8,
+        "top_k_count": 4,
+        "relevant_count_in_top_k": 0,
+        "skip_reason": null
+      },
+      "precision_at_k": 0.0,
+      "faithfulness": {
+        "metric_name": "faithfulness",
+        "scored": false,
+        "skip_reason": "no_context",
+        "claims": [],
+        "claim_count": 0,
+        "per_judge_scores": {
+          "openai/gpt-4.1-mini": null,
+          "openai/gpt-5.6-luna": null,
+          "google/gemini-2.5-flash": null,
+          "google/gemini-3.8-flash": null,
+          "anthropic/claude-haiku-5.5": null,
+          "anthropic/claude-sonnet-5.5": null
+        },
+        "per_judge_supported_counts": {
+          "openai/gpt-4.1-mini": 0,
+          "openai/gpt-5.6-luna": 0,
+          "google/gemini-2.5-flash": 0,
+          "google/gemini-3.8-flash": 0,
+          "anthropic/claude-haiku-5.5": 0,
+          "anthropic/claude-sonnet-5.5": 0
+        },
+        "per_judge_evaluable_counts": {
+          "openai/gpt-4.1-mini": 0,
+          "openai/gpt-5.6-luna": 0,
+          "google/gemini-2.5-flash": 0,
+          "google/gemini-3.8-flash": 0,
+          "anthropic/claude-haiku-5.5": 0,
+          "anthropic/claude-sonnet-5.5": 0
+        },
+        "per_judge_error_counts": {
+          "openai/gpt-4.1-mini": 0,
+          "openai/gpt-5.6-luna": 0,
+          "google/gemini-2.5-flash": 0,
+          "google/gemini-3.8-flash": 0,
+          "anthropic/claude-haiku-5.5": 0,
+          "anthropic/claude-sonnet-5.5": 0
+        },
+        "majority_vote_score": null,
+        "majority_supported_count": 0,
+        "majority_evaluable_claim_count": 0
+      },
+      "answer_relevance": {
+        "metric_name": "answer_relevance",
+        "scored": true,
+        "skip_reason": null,
+        "judge_votes": {
+          "openai/gpt-4.1-mini": true,
+          "openai/gpt-5.6-luna": false,
+          "google/gemini-2.5-flash": true,
+          "google/gemini-3.8-flash": true,
+          "anthropic/claude-haiku-5.5": false,
+          "anthropic/claude-sonnet-5.5": false
+        },
+        "judge_errors": {
+          "openai/gpt-4.1-mini": false,
+          "openai/gpt-5.6-luna": false,
+          "google/gemini-2.5-flash": false,
+          "google/gemini-3.8-flash": false,
+          "anthropic/claude-haiku-5.5": false,
+          "anthropic/claude-sonnet-5.5": false
+        },
+        "majority_relevant": false,
+        "majority_evaluable": true
+      }
+    },
+    {
+      "turn": {
+        "turn_index": 3,
+        "round_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c-turn-0003",
+        "user_timestamp": "2026-10-30T10:52:21.218537+00:00",
+        "assistant_timestamp": "2026-10-30T10:52:23.605067+00:00",
+        "evaluated_at": "2026-10-30T12:06:38.094393+00:00",
+        "user_message": "Crew Size: 4; Roles: workers, supervisor. We used ladders, circular saws, nail guns.",
+        "assistant_response": "Thanks for the details. So, there were four people, including workers and a supervisor, and no absences mentioned. You've also shared the equipment and tools used, which included ladders, circular saws, and nail guns.\n\nLet's talk about materials next. What materials did you use today?",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_refs": []
+      },
+      "retrieval_precision_proxy": {
+        "metric_name": "retrieval_precision_proxy@4",
+        "scored": true,
+        "score": 0.0,
+        "k": 4,
+        "candidate_count": 8,
+        "top_k_count": 4,
+        "relevant_count_in_top_k": 0,
+        "skip_reason": null
+      },
+      "precision_at_k": 0.0,
+      "faithfulness": {
+        "metric_name": "faithfulness",
+        "scored": false,
+        "skip_reason": "no_context",
+        "claims": [],
+        "claim_count": 0,
+        "per_judge_scores": {
+          "openai/gpt-4.1-mini": null,
+          "openai/gpt-5.6-luna": null,
+          "google/gemini-2.5-flash": null,
+          "google/gemini-3.8-flash": null,
+          "anthropic/claude-haiku-5.5": null,
+          "anthropic/claude-sonnet-5.5": null
+        },
+        "per_judge_supported_counts": {
+          "openai/gpt-4.1-mini": 0,
+          "openai/gpt-5.6-luna": 0,
+          "google/gemini-2.5-flash": 0,
+          "google/gemini-3.8-flash": 0,
+          "anthropic/claude-haiku-5.5": 0,
+          "anthropic/claude-sonnet-5.5": 0
+        },
+        "per_judge_evaluable_counts": {
+          "openai/gpt-4.1-mini": 0,
+          "openai/gpt-5.6-luna": 0,
+          "google/gemini-2.5-flash": 0,
+          "google/gemini-3.8-flash": 0,
+          "anthropic/claude-haiku-5.5": 0,
+          "anthropic/claude-sonnet-5.5": 0
+        },
+        "per_judge_error_counts": {
+          "openai/gpt-4.1-mini": 0,
+          "openai/gpt-5.6-luna": 0,
+          "google/gemini-2.5-flash": 0,
+          "google/gemini-3.8-flash": 0,
+          "anthropic/claude-haiku-5.5": 0,
+          "anthropic/claude-sonnet-5.5": 0
+        },
+        "majority_vote_score": null,
+        "majority_supported_count": 0,
+        "majority_evaluable_claim_count": 0
+      },
+      "answer_relevance": {
+        "metric_name": "answer_relevance",
+        "scored": true,
+        "skip_reason": null,
+        "judge_votes": {
+          "openai/gpt-4.1-mini": true,
+          "openai/gpt-5.6-luna": true,
+          "google/gemini-2.5-flash": true,
+          "google/gemini-3.8-flash": true,
+          "anthropic/claude-haiku-5.5": true,
+          "anthropic/claude-sonnet-5.5": true
+        },
+        "judge_errors": {
+          "openai/gpt-4.1-mini": false,
+          "openai/gpt-5.6-luna": false,
+          "google/gemini-2.5-flash": false,
+          "google/gemini-3.8-flash": false,
+          "anthropic/claude-haiku-5.5": false,
+          "anthropic/claude-sonnet-5.5": false
+        },
+        "majority_relevant": true,
+        "majority_evaluable": true
+      }
+    },
+    {
+      "turn": {
+        "turn_index": 4,
+        "round_id": "e9ac8ebb-7e8a-46cd-ab01-8b9684cc142c-turn-0004",
+        "user_timestamp": "2026-10-30T10:52:24.841089+00:00",
+        "assistant_timestamp": "2026-10-30T10:52:27.559059+00:00",
+        "evaluated_at": "2026-10-30T12:06:50.918613+00:00",
+        "user_message": "We used plywood or OSB sheathing panels and the required fasteners for the wall face. Safety Hazards: fall risk on ladders, slipping while carrying panels, hand placement near the saw; Ppe: eye protection. That came up while we were Installed plywood wall sheathing on the exterior mockup. Check ladder footing before fastening.",
+        "assistant_response": "Thanks for providing the materials used: plywood or OSB sheathing panels and the necessary fasteners. Regarding safety, you identified fall risks on ladders, slipping hazards while carrying panels, and hand placement near the saw. It's great to hear that eye protection was used.\n\nIt's important to note that when framing and erecting walls, fall hazards are a major concern. Effective fall protection can prevent serious falls. This is mentioned in the \"Risks While Erecting Exterior and Interior Walls\" FactSheet.\n\nI have all the information needed for today's report. You can now download the full report. If there's anything else you'd like to add or change, feel free to let me know!",
+        "candidate_count": 8,
+        "accepted_source_count": 3,
+        "source_refs": [
+          {
+            "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+            "page_label": "1",
+            "score": 0.5377
+          },
+          {
+            "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+            "page_label": "2",
+            "score": 0.5129
+          },
+          {
+            "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+            "page_label": "2",
+            "score": 0.5192
+          }
+        ]
+      },
+      "retrieval_precision_proxy": {
+        "metric_name": "retrieval_precision_proxy@4",
+        "scored": true,
+        "score": 0.75,
+        "k": 4,
+        "candidate_count": 8,
+        "top_k_count": 4,
+        "relevant_count_in_top_k": 3,
+        "skip_reason": null
+      },
+      "precision_at_k": 0.75,
+      "faithfulness": {
+        "metric_name": "faithfulness",
+        "scored": true,
+        "skip_reason": null,
+        "claims": [
+          {
+            "claim": "When framing and erecting walls, fall hazards are a major concern.",
+            "judge_votes": {
+              "openai/gpt-4.1-mini": true,
+              "openai/gpt-5.6-luna": true,
+              "google/gemini-2.5-flash": true,
+              "google/gemini-3.8-flash": true,
+              "anthropic/claude-haiku-5.5": true,
+              "anthropic/claude-sonnet-5.5": true
+            },
+            "judge_errors": {
+              "openai/gpt-4.1-mini": false,
+              "openai/gpt-5.6-luna": false,
+              "google/gemini-2.5-flash": false,
+              "google/gemini-3.8-flash": false,
+              "anthropic/claude-haiku-5.5": false,
+              "anthropic/claude-sonnet-5.5": false
+            },
+            "majority_supported": true
+          },
+          {
+            "claim": "Effective fall protection can prevent serious falls.",
+            "judge_votes": {
+              "openai/gpt-4.1-mini": true,
+              "openai/gpt-5.6-luna": true,
+              "google/gemini-2.5-flash": true,
+              "google/gemini-3.8-flash": true,
+              "anthropic/claude-haiku-5.5": true,
+              "anthropic/claude-sonnet-5.5": true
+            },
+            "judge_errors": {
+              "openai/gpt-4.1-mini": false,
+              "openai/gpt-5.6-luna": false,
+              "google/gemini-2.5-flash": false,
+              "google/gemini-3.8-flash": false,
+              "anthropic/claude-haiku-5.5": false,
+              "anthropic/claude-sonnet-5.5": false
+            },
+            "majority_supported": true
+          },
+          {
+            "claim": "This is mentioned in the \"Risks While Erecting Exterior and Interior Walls\" FactSheet.",
+            "judge_votes": {
+              "openai/gpt-4.1-mini": true,
+              "openai/gpt-5.6-luna": true,
+              "google/gemini-2.5-flash": true,
+              "google/gemini-3.8-flash": true,
+              "anthropic/claude-haiku-5.5": false,
+              "anthropic/claude-sonnet-5.5": false
+            },
+            "judge_errors": {
+              "openai/gpt-4.1-mini": false,
+              "openai/gpt-5.6-luna": false,
+              "google/gemini-2.5-flash": false,
+              "google/gemini-3.8-flash": false,
+              "anthropic/claude-haiku-5.5": false,
+              "anthropic/claude-sonnet-5.5": false
+            },
+            "majority_supported": true
+          }
+        ],
+        "claim_count": 3,
+        "per_judge_scores": {
+          "openai/gpt-4.1-mini": 1.0,
+          "openai/gpt-5.6-luna": 1.0,
+          "google/gemini-2.5-flash": 1.0,
+          "google/gemini-3.8-flash": 1.0,
+          "anthropic/claude-haiku-5.5": 0.6666666666666666,
+          "anthropic/claude-sonnet-5.5": 0.6666666666666666
+        },
+        "per_judge_supported_counts": {
+          "openai/gpt-4.1-mini": 3,
+          "openai/gpt-5.6-luna": 3,
+          "google/gemini-2.5-flash": 3,
+          "google/gemini-3.8-flash": 3,
+          "anthropic/claude-haiku-5.5": 2,
+          "anthropic/claude-sonnet-5.5": 2
+        },
+        "per_judge_evaluable_counts": {
+          "openai/gpt-4.1-mini": 3,
+          "openai/gpt-5.6-luna": 3,
+          "google/gemini-2.5-flash": 3,
+          "google/gemini-3.8-flash": 3,
+          "anthropic/claude-haiku-5.5": 3,
+          "anthropic/claude-sonnet-5.5": 3
+        },
+        "per_judge_error_counts": {
+          "openai/gpt-4.1-mini": 0,
+          "openai/gpt-5.6-luna": 0,
+          "google/gemini-2.5-flash": 0,
+          "google/gemini-3.8-flash": 0,
+          "anthropic/claude-haiku-5.5": 0,
+          "anthropic/claude-sonnet-5.5": 0
+        },
+        "majority_vote_score": 1.0,
+        "majority_supported_count": 3,
+        "majority_evaluable_claim_count": 3
+      },
+      "answer_relevance": {
+        "metric_name": "answer_relevance",
+        "scored": true,
+        "skip_reason": null,
+        "judge_votes": {
+          "openai/gpt-4.1-mini": true,
+          "openai/gpt-5.6-luna": true,
+          "google/gemini-2.5-flash": true,
+          "google/gemini-3.8-flash": true,
+          "anthropic/claude-haiku-5.5": true,
+          "anthropic/claude-sonnet-5.5": true
+        },
+        "judge_errors": {
+          "openai/gpt-4.1-mini": false,
+          "openai/gpt-5.6-luna": false,
+          "google/gemini-2.5-flash": false,
+          "google/gemini-3.8-flash": false,
+          "anthropic/claude-haiku-5.5": false,
+          "anthropic/claude-sonnet-5.5": false
+        },
+        "majority_relevant": true,
+        "majority_evaluable": true
+      }
+    }
+  ],
+  "aggregated_metrics": {
+    "retrieval_precision_proxy": {
+      "mean": 0.1875,
+      "n_scored": 4,
+      "n_skipped": 0,
+      "k": 4,
+      "skip_reason_counts": {}
+    },
+    "faithfulness": {
+      "judge_models": [
+        "openai/gpt-4.1-mini",
+        "openai/gpt-5.6-luna",
+        "google/gemini-2.5-flash",
+        "google/gemini-3.8-flash",
+        "anthropic/claude-haiku-5.5",
+        "anthropic/claude-sonnet-5.5"
+      ],
+      "per_judge_mean": {
+        "openai/gpt-4.1-mini": 1.0,
+        "openai/gpt-5.6-luna": 1.0,
+        "google/gemini-2.5-flash": 1.0,
+        "google/gemini-3.8-flash": 1.0,
+        "anthropic/claude-haiku-5.5": 0.6666666666666666,
+        "anthropic/claude-sonnet-5.5": 0.6666666666666666
+      },
+      "majority_vote_mean": 1.0,
+      "pairwise_raw_agreement": {
+        "openai/gpt-4.1-mini vs openai/gpt-5.6-luna": 1.0,
+        "openai/gpt-4.1-mini vs google/gemini-2.5-flash": 1.0,
+        "openai/gpt-4.1-mini vs google/gemini-3.8-flash": 1.0,
+        "openai/gpt-4.1-mini vs anthropic/claude-haiku-5.5": 0.6666666666666666,
+        "openai/gpt-4.1-mini vs anthropic/claude-sonnet-5.5": 0.6666666666666666,
+        "openai/gpt-5.6-luna vs google/gemini-2.5-flash": 1.0,
+        "openai/gpt-5.6-luna vs google/gemini-3.8-flash": 1.0,
+        "openai/gpt-5.6-luna vs anthropic/claude-haiku-5.5": 0.6666666666666666,
+        "openai/gpt-5.6-luna vs anthropic/claude-sonnet-5.5": 0.6666666666666666,
+        "google/gemini-2.5-flash vs google/gemini-3.8-flash": 1.0,
+        "google/gemini-2.5-flash vs anthropic/claude-haiku-5.5": 0.6666666666666666,
+        "google/gemini-2.5-flash vs anthropic/claude-sonnet-5.5": 0.6666666666666666,
+        "google/gemini-3.8-flash vs anthropic/claude-haiku-5.5": 0.6666666666666666,
+        "google/gemini-3.8-flash vs anthropic/claude-sonnet-5.5": 0.6666666666666666,
+        "anthropic/claude-haiku-5.5 vs anthropic/claude-sonnet-5.5": 1.0
+      },
+      "pairwise_compared_count": {
+        "openai/gpt-4.1-mini vs openai/gpt-5.6-luna": 3,
+        "openai/gpt-4.1-mini vs google/gemini-2.5-flash": 3,
+        "openai/gpt-4.1-mini vs google/gemini-3.8-flash": 3,
+        "openai/gpt-4.1-mini vs anthropic/claude-haiku-5.5": 3,
+        "openai/gpt-4.1-mini vs anthropic/claude-sonnet-5.5": 3,
+        "openai/gpt-5.6-luna vs google/gemini-2.5-flash": 3,
+        "openai/gpt-5.6-luna vs google/gemini-3.8-flash": 3,
+        "openai/gpt-5.6-luna vs anthropic/claude-haiku-5.5": 3,
+        "openai/gpt-5.6-luna vs anthropic/claude-sonnet-5.5": 3,
+        "google/gemini-2.5-flash vs google/gemini-3.8-flash": 3,
+        "google/gemini-2.5-flash vs anthropic/claude-haiku-5.5": 3,
+        "google/gemini-2.5-flash vs anthropic/claude-sonnet-5.5": 3,
+        "google/gemini-3.8-flash vs anthropic/claude-haiku-5.5": 3,
+        "google/gemini-3.8-flash vs anthropic/claude-sonnet-5.5": 3,
+        "anthropic/claude-haiku-5.5 vs anthropic/claude-sonnet-5.5": 3
+      },
+      "n_turns": 1,
+      "n_skipped": 3,
+      "n_claims": 3,
+      "per_judge_error_count": {
+        "openai/gpt-4.1-mini": 0,
+        "openai/gpt-5.6-luna": 0,
+        "google/gemini-2.5-flash": 0,
+        "google/gemini-3.8-flash": 0,
+        "anthropic/claude-haiku-5.5": 0,
+        "anthropic/claude-sonnet-5.5": 0
+      },
+      "skip_reason_counts": {
+        "no_context": 3
+      }
+    },
+    "answer_relevance": {
+      "judge_models": [
+        "openai/gpt-4.1-mini",
+        "openai/gpt-5.6-luna",
+        "google/gemini-2.5-flash",
+        "google/gemini-3.8-flash",
+        "anthropic/claude-haiku-5.5",
+        "anthropic/claude-sonnet-5.5"
+      ],
+      "per_judge_mean": {
+        "openai/gpt-4.1-mini": 1.0,
+        "openai/gpt-5.6-luna": 0.75,
+        "google/gemini-2.5-flash": 1.0,
+        "google/gemini-3.8-flash": 1.0,
+        "anthropic/claude-haiku-5.5": 0.75,
+        "anthropic/claude-sonnet-5.5": 0.75
+      },
+      "majority_vote_mean": 0.75,
+      "pairwise_raw_agreement": {
+        "openai/gpt-4.1-mini vs openai/gpt-5.6-luna": 0.75,
+        "openai/gpt-4.1-mini vs google/gemini-2.5-flash": 1.0,
+        "openai/gpt-4.1-mini vs google/gemini-3.8-flash": 1.0,
+        "openai/gpt-4.1-mini vs anthropic/claude-haiku-5.5": 0.75,
+        "openai/gpt-4.1-mini vs anthropic/claude-sonnet-5.5": 0.75,
+        "openai/gpt-5.6-luna vs google/gemini-2.5-flash": 0.75,
+        "openai/gpt-5.6-luna vs google/gemini-3.8-flash": 0.75,
+        "openai/gpt-5.6-luna vs anthropic/claude-haiku-5.5": 1.0,
+        "openai/gpt-5.6-luna vs anthropic/claude-sonnet-5.5": 1.0,
+        "google/gemini-2.5-flash vs google/gemini-3.8-flash": 1.0,
+        "google/gemini-2.5-flash vs anthropic/claude-haiku-5.5": 0.75,
+        "google/gemini-2.5-flash vs anthropic/claude-sonnet-5.5": 0.75,
+        "google/gemini-3.8-flash vs anthropic/claude-haiku-5.5": 0.75,
+        "google/gemini-3.8-flash vs anthropic/claude-sonnet-5.5": 0.75,
+        "anthropic/claude-haiku-5.5 vs anthropic/claude-sonnet-5.5": 1.0
+      },
+      "pairwise_compared_count": {
+        "openai/gpt-4.1-mini vs openai/gpt-5.6-luna": 4,
+        "openai/gpt-4.1-mini vs google/gemini-2.5-flash": 4,
+        "openai/gpt-4.1-mini vs google/gemini-3.8-flash": 4,
+        "openai/gpt-4.1-mini vs anthropic/claude-haiku-5.5": 4,
+        "openai/gpt-4.1-mini vs anthropic/claude-sonnet-5.5": 4,
+        "openai/gpt-5.6-luna vs google/gemini-2.5-flash": 4,
+        "openai/gpt-5.6-luna vs google/gemini-3.8-flash": 4,
+        "openai/gpt-5.6-luna vs anthropic/claude-haiku-5.5": 4,
+        "openai/gpt-5.6-luna vs anthropic/claude-sonnet-5.5": 4,
+        "google/gemini-2.5-flash vs google/gemini-3.8-flash": 4,
+        "google/gemini-2.5-flash vs anthropic/claude-haiku-5.5": 4,
+        "google/gemini-2.5-flash vs anthropic/claude-sonnet-5.5": 4,
+        "google/gemini-3.8-flash vs anthropic/claude-haiku-5.5": 4,
+        "google/gemini-3.8-flash vs anthropic/claude-sonnet-5.5": 4,
+        "anthropic/claude-haiku-5.5 vs anthropic/claude-sonnet-5.5": 4
+      },
+      "n_turns": 4,
+      "per_judge_error_count": {
+        "openai/gpt-4.1-mini": 0,
+        "openai/gpt-5.6-luna": 0,
+        "google/gemini-2.5-flash": 0,
+        "google/gemini-3.8-flash": 0,
+        "anthropic/claude-haiku-5.5": 0,
+        "anthropic/claude-sonnet-5.5": 0
+      }
+    },
+    "precision_at_k": {
+      "mean": 0.1875,
+      "n": 4
+    }
+  },
+  "replay": {
+    "source_file": "2026-08-10_13-37-12_e9ac8ebb.json",
+    "source_dir": "C:\\dev\\auto-report\\worker_report_generation\\backend\\session_exports",
+    "source_saved_at": "2026-08-11T09:51:40.696817+00:00",
+    "replayed_at": "2026-10-30T10:52:32.032574+00:00",
+    "misaligned_turns": [],
+    "alignment_check": "question sentences, last to first"
+  }
+}

@@ -1,13 +1,16 @@
-"""Tiny standalone test: get one embedding from OpenAI.
+"""Tiny standalone test: get one embedding through the configured provider.
 
-Reads `OPENAI_API_KEY` from the environment automatically. Run with:
+Uses LLM_PROVIDER from backend/.env (see llm_client.py): OpenAI by default,
+or OpenRouter. Run with:
     python openai_embedding.py
 """
-from openai import OpenAI
+from dotenv import load_dotenv
+
+import llm_client
 
 
 def get_embedding(text: str, model: str = "text-embedding-3-large") -> list[float]:
-    client = OpenAI()
+    client = llm_client.make_client()
     resp = client.embeddings.create(input=text, model=model)
     return resp.data[0].embedding
 
@@ -15,7 +18,8 @@ def get_embedding(text: str, model: str = "text-embedding-3-large") -> list[floa
 if __name__ == "__main__":
     import time
 
+    load_dotenv()
     start = time.time()
     vec = get_embedding("which model are you?")
-    print(f"dim={len(vec)}  time={time.time() - start:.2f}s")
+    print(f"provider={llm_client.provider()}  dim={len(vec)}  time={time.time() - start:.2f}s")
     print(vec[:8], "...")

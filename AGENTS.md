@@ -36,7 +36,7 @@ Runtime notes:
 
 - Backend: `http://127.0.0.1:5001`.
 - Frontend dev server: port `3000`, proxying `/api` to backend.
-- Normal chat needs `OPENAI_API_KEY` in `backend/.env`.
+- Normal chat needs `OPENAI_API_KEY` in `backend/.env`, or `LLM_PROVIDER=openrouter` plus `OPENROUTER_API_KEY` to bill chat, relevance judging, and embeddings to OpenRouter (`backend/llm_client.py`).
 - Offline evaluation also needs `OPENROUTER_API_KEY`.
 - First backend start builds `backend/rag_storage/` from PDFs.
 
@@ -72,7 +72,7 @@ Notes:
 
 - `eval_exports.py` rewrites export JSON files in place.
 - `summarize.py` writes `res/study_summary.json` and figures under `res/figures/`.
-- Current judges: `openai/gpt-4.1`, `google/gemini-2.5-flash`, `anthropic/claude-sonnet-4.5`.
+- Current judges (six, two per family): `openai/gpt-4.1-mini`, `openai/gpt-5.6-luna`, `google/gemini-2.5-flash`, `google/gemini-3.8-flash`, `anthropic/claude-haiku-5.5`, `anthropic/claude-sonnet-5.5`. Ties (3-3) count as negative.
 - Faithfulness uses `openai/gpt-4.1-mini` for claim decomposition before judge voting.
 - Do not regenerate exports or `res/` unless the task explicitly asks for it.
 

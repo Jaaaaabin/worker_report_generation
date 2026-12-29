@@ -1,0 +1,556 @@
+{
+  "session_id": "e24e1f0a-ce5e-4eef-a01e-e4495820dc70",
+  "saved_at": "2026-10-30T12:41:24.563988+00:00",
+  "metrics_schema_version": "4.0",
+  "collection_config": {
+    "chat_model": "gpt-4o",
+    "system_prompt_sha256": "380c05a2285d",
+    "retrieval": {
+      "retrieval_relevance_judge_model": "gpt-4o",
+      "embedding_model": "text-embedding-3-large",
+      "dense_top_k": 10,
+      "bm25_top_k": 10,
+      "candidate_pool": 8,
+      "max_results": 4,
+      "context_text": "full_chunk",
+      "snippet_chars": 600
+    }
+  },
+  "evaluation": {
+    "status": "not_run",
+    "evaluated_at": null,
+    "config": null,
+    "turns_evaluated": 0,
+    "artifact_source": null
+  },
+  "evaluation_config": null,
+  "conversation_history": [
+    {
+      "message_id": "ecba49f4-f3d9-4f4f-a649-b299b15006d6",
+      "role": "assistant",
+      "content": "Hi there! I'm your Daily Report Assistant. I'll help you put together today's daily activity report through a quick conversation.\n\nLet's get started. What task or activity did you work on today?",
+      "timestamp": "2026-10-30T12:41:07.284304+00:00",
+      "turn_index": 0,
+      "phase": "initial_prompt"
+    },
+    {
+      "message_id": "ea8b2925-1a1c-4829-b16f-fb16bc21888e",
+      "role": "user",
+      "content": "Lifted framed wall panels in lab, slow start.",
+      "timestamp": "2026-10-30T12:41:07.284304+00:00",
+      "turn_index": 1,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "23149fee-be73-41c0-9ad4-80ce8631afea",
+      "role": "assistant",
+      "content": "Thanks for sharing that. So, you were involved in lifting framed wall panels, and it seems like the progress was a bit slow at the start. Did you manage to complete the task, or is it still ongoing?",
+      "timestamp": "2026-10-30T12:41:10.236939+00:00",
+      "turn_index": 1,
+      "phase": "assistant_response",
+      "source_count": 2
+    },
+    {
+      "message_id": "416e0f87-431f-4e41-a7df-3a67cf6c2a1c",
+      "role": "user",
+      "content": "4 students, 1 TA. We used Clamps, level, impact drivers, temporary braces.",
+      "timestamp": "2026-10-30T12:41:11.282202+00:00",
+      "turn_index": 2,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "cc14dfef-7d45-409a-af7c-7952b15e435a",
+      "role": "assistant",
+      "content": "Great, so there were 4 students and 1 TA working on the task. You used clamps, a level, impact drivers, and temporary braces. \n\nWhat materials did you use for the framed wall panels?",
+      "timestamp": "2026-10-30T12:41:13.715266+00:00",
+      "turn_index": 2,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "eed3af0d-49dc-414a-9985-28f8d7c6ed21",
+      "role": "user",
+      "content": "We were working with preframed wall sections, bottom plates, bracing lumber, and fasteners. Pinch points, panel instability, bad footing during lift. That came up while we were Lifted framed wall panels in lab, slow start. Brief lift plan before raising the wall.",
+      "timestamp": "2026-10-30T12:41:14.684917+00:00",
+      "turn_index": 3,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "18a02748-5043-4f95-b9b7-7dd056dbb43b",
+      "role": "assistant",
+      "content": "Thanks for that information! You used preframed wall sections, bottom plates, bracing lumber, and fasteners. I see there were some safety concerns such as pinch points, panel instability, and bad footing during the lift. It's good to hear there was a brief lift plan before raising the wall.\n\nRemember, it's important to establish a limited access zone when lifting walls to prevent accidents. This should be equal to the height of the wall plus four feet. (Reference: Hazards of Manually Lifting Balloon Framed Walls, U.S. Department of Labor, OSHA)\n\nWith all this information, your report is complete. You can now download the report. If there's anything else you need, just let me know!",
+      "timestamp": "2026-10-30T12:41:17.541400+00:00",
+      "turn_index": 3,
+      "phase": "assistant_response",
+      "source_count": 4
+    },
+    {
+      "message_id": "ac5e5007-b5d3-424a-9bd6-17cfe45a30e6",
+      "role": "user",
+      "content": "Pinch points, panel instability, bad footing during lift. That came up while we were Lifted framed wall panels in lab, slow start. Brief lift plan before raising the wall.",
+      "timestamp": "2026-10-30T12:41:18.533251+00:00",
+      "turn_index": 4,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "63de9f26-0f9b-415c-9a94-1426e7d5e7db",
+      "role": "assistant",
+      "content": "Got it. You've noted pinch points, panel instability, and bad footing as safety hazards during the lift. It's great that you had a brief lift plan in place before starting. \n\nWith that, your report is complete. If you'd like to download it or need anything else, feel free to ask!",
+      "timestamp": "2026-10-30T12:41:23.543144+00:00",
+      "turn_index": 4,
+      "phase": "assistant_response",
+      "source_count": 3
+    }
+  ],
+  "turn_records": [
+    {
+      "round_id": "e24e1f0a-ce5e-4eef-a01e-e4495820dc70-turn-0001",
+      "turn_index": 1,
+      "user_message": "Lifted framed wall panels in lab, slow start.",
+      "user_timestamp": "2026-10-30T12:41:07.284304+00:00",
+      "assistant_response": "Thanks for sharing that. So, you were involved in lifting framed wall panels, and it seems like the progress was a bit slow at the start. Did you manage to complete the task, or is it still ongoing?",
+      "assistant_timestamp": "2026-10-30T12:41:10.236939+00:00",
+      "retrieval": {
+        "query": "Lifted framed wall panels in lab, slow start.",
+        "candidate_count": 8,
+        "accepted_source_count": 2,
+        "source_file_names": [
+          "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+          "3-Hazards of Manually Lifting Balloon Framed Walls.pdf"
+        ],
+        "sources": [
+          {
+            "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+            "page_label": "2",
+            "score": 0.4835,
+            "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+          },
+          {
+            "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+            "page_label": "3",
+            "score": 0.4857,
+            "text": "3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at ..."
+          }
+        ],
+        "evaluation_snapshot": {
+          "context": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmployers may use a combination of the\nfollowing methods to protect employees from the\npotential collapse of balloon framed walls:\nguessing the weight of the wall and estimating the\nnumber of employees necessary to perform the lift.\nAccident Description\nThe accident near the Calumet City Area\nOffice occurred on a site where a contractor was\nbuilding new homes.  The wall involved in the incident\nwas 22 feet, 10 inches in width and 18 feet in height,\nwith a 30-foot chimney chase attached.  The wall\nweighed approximately 2,300 pounds, and 15\nemployees were raising it by hand.\nThe wall was built on the deck (first floor) of\nthe house.  Fifteen carpenters spread out along the top\nplate of the wall and began to lift it.  The carpenters\nlifted the wall to approximately waist height, placed it\non saw horses, and then attached braces.  The\ncarpenters then continued to lift the wall.  Three\ncarpenters dropped back to help push up the wall\nusing the braces.  The additional weight distributed to\nthe remaining carpenters overwhelmed the 12\ncarpenters who remained at the top plate.\nThe carpenters interviewed stated that the wall\nwas at an angle of approximately 30 degrees when it\nfell back onto the workers.  The carpenters attempted\nto \u201cback down\u201d the wall, but it fell onto them.  Several\nemployees were able to step into window openings,\navoiding the falling wall, while several others were\nunable to avoid the falling wall, including two\nemployees who were pinned under the wall.  These\ntwo employees were freed by the other carpenters,\nbut they suffered broken feet and vertebrae.  Six other\ncarpenters were treated at local hospitals and released\nwith strains and sprains of their backs, shoulders and\nnecks.\n/square4Use either forklifts of adequate size and\ncapacity for lifting balloon framed walls or\nrough terrain forklifts (Figure 1) with\nappropriate and approved attachments in\nplacing balloon framed walls;\n               \nFigure 1\n\n---\n\n3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at least a one-inch band nailed\nto the floor joists) located at each end of the\nwall and spaced not more than 6 feet apart\n(Figure 2 ) or other adequate feasible means\nof securing the bottom plate.\n \n          Figure 2\n/square4Use either manual or mechanical/electrical\nwall jacks  (Figures 3 & 4) to assist with the\nlifting and placing balloon framed walls;\n   \n                Figure 4\n/square4If the manual lifting method is chosen and a\ndetermination is made that a method exists\nto safely lift these walls, assure that a\nsufficient number of workers are continually\nassisting while each wall is being raised to\nprevent the wall from falling back onto them\nand to prevent overexertion by workers\nlifting each wall; and\n/square4Require employees to use the proper\nprocedures for engaging load-handling\nattachments onto forklifts or cranes.  Make\nthese safe lifting procedures part of the\ncompany\u2019s safety and health program.\n      \n                            Figure 3",
+          "candidates": [
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": 0.4835,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "1",
+              "score": 0.4204,
+              "text": "U. S. Department of Labor\nOccupational Safety and Health Administration\nDirectorate of Science, Technology & Medicine\nOffice of Science and Technology Assessment\nSHIB 11-17-2005\nSafety and Health Information Bulletin\nHazards of Manually Lifting Balloon Framed Walls\nPurpose\nThis Safety and Health Information Bulletin\nalerts employers and employees that manually raised\nballoon framed walls could become too heavy for\nemployees to hold and could collapse back onto the\nemployees.  From July 1999 through July 2004, 22\nballoon framed wall collapses were reported.  Four of\nthese accidents occurred in ..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "3",
+              "score": 0.4857,
+              "text": "3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at ..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": null,
+              "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "39",
+              "score": 0.4254,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 521\n2308.6.2 Braced wall panels. Braced wall panels shall be\nplaced along braced wall lines  in accordance with Table\n2308.6.1 and Figure 2308.6.1 and as specified in Table\n2308.6.3(1). A braced wall panel  shall be located at each\nend of the braced wall line and at the corners of intersect-\ning braced wall lines  or shall begin within the maximum\ndistance from the end of the braced wall line  in accor-\ndance with Table 2308.6.1. Braced wall panels in a braced\nwall line shall not be offset from each other by more than\n4 feet (1219 mm). Braced wall panels..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "21",
+              "score": null,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 503\n2306.2 Wood-frame diaphragms. Wood-frame diaphragms\nshall be designed and constructed in accordance with AWC\nSDPWS. Where panels are fastened to framing members with\nstaples, requirements and limitations of AWC SDPWS shall\nbe met and the allowable shear values set forth in Table\n2306.2(1) or 2306.2(2) shall be permitted. The allowable\nshear values in Tables 2306.2(1) and 2306.2(2) are permitted\nto be increased 40 percent for wind design.\n2306.2.1 Gypsum board diaphragm ceilings.  Gypsum\nboard diaphragm ceilings shall be in accordance with Sec-\ntion 2..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "45",
+              "score": 0.4138,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 527\nFOR PANEL SPLICE (IF NEEDED) ADJOINING PANEL\nEDGES SHALL MEET OVER AND BE FASTENED TO\nCOMMON FRAMING\n8d COMON OR GALVANIZED BOX NAILS AT 6\u2033 O.C.\nAT PANEL EDGES FOR SINGLE STORY AND AT 4\u2033 O.C.\nAT PANEL EDGES FOR THE FIRST OF 2 STORIES\nANCHOR BOLTS PER SECTION 2308.6.5.1\nHOLD-DOWN PER SECTION\n2308.6.5.1\nSTUDS UNDER HEADER AS\nREQUIRED\n10\u2032-0\u2033 MAX HEIGHT\n2\u2032-8\u2033 MIN PANEL\nLENGTH\nMIN. 2x4 FRAMING. MIN. DOUBLE\nSTUDS REQUIRED\nMIN. \n3/8\u2033 THICK WOOD\nSTRUCTURAL PANEL\nSHEATHING ON ONE FACE\nMINIMUM REINFORCING OF FOUNDATION, ONE\n#4 BAR TOP AND BOTTOM OF FOOTING.\nRE..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "38",
+              "score": null,
+              "text": "WOOD\n520 2018 INTERNATIONAL BUILDING CODE \u00ae\n2308.5.5.2 Openings in interior bearing partitions.\nHeaders shall be provided over each opening in interior\nbearing partitions as required in Section 2308.5.5.1.\nThe spans in Table 2308.4.1.1(2) are permitted to be\nused. Wall studs shall support the ends of the header in\naccordance with Table 2308.4.1.1(1) or 2308.4.1.1(2),\nas applicable.\n2308.5.5.3 Openings in in terior nonbearing parti-\ntions. Openings in nonbearing partitions are permitted\nto be framed with single studs and headers. Each end of\na lintel or header shall have a bearing length of not..."
+            }
+          ],
+          "relevance": [
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 0.2
+    },
+    {
+      "round_id": "e24e1f0a-ce5e-4eef-a01e-e4495820dc70-turn-0002",
+      "turn_index": 2,
+      "user_message": "4 students, 1 TA. We used Clamps, level, impact drivers, temporary braces.",
+      "user_timestamp": "2026-10-30T12:41:11.282202+00:00",
+      "assistant_response": "Great, so there were 4 students and 1 TA working on the task. You used clamps, a level, impact drivers, and temporary braces. \n\nWhat materials did you use for the framed wall panels?",
+      "assistant_timestamp": "2026-10-30T12:41:13.715266+00:00",
+      "retrieval": {
+        "query": "4 students, 1 TA. We used Clamps, level, impact drivers, temporary braces.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": 0.3541,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": null,
+              "text": "SECTION 3308\nTEMPORARY USE OF STREETS, \nALLEYS AND PUBLIC PROPERTY\n3308.1 Storage and handling of materials.  The temporary\nuse of streets or public property for the storage or handling of\nmaterials or of equipment required for construction or demo-\nlition, and the protection provided to the public shall comply\nwith the provisions of the applicable governing authority and\nthis chapter.\n3308.1.1 Obstructions. Construction materials and equip-\nment shall not be placed or stored so as to obstruct access\nto fire hydrants, standpipes, fire or police alarm boxes,\ncatch basins or manholes, nor shall ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "13",
+              "score": 0.3533,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 495\nTABLE 2304.10.1\u2014continued\nFASTENING SCHEDULE\n(continued)\nDESCRIPTION OF BUILDING ELEMENTS NUMBER AND TYPE OF FASTENER SPACING AND LOCATION\nWall\n18. 1\u2033 brace to each stud and plate\n2-8d common (21/2\u2033 \u00d7 0.131\u2033); or \n2-10d box (3\u2033 \u00d7 0.128\u2033); or\n2-3\u2033 \u00d7 0.131\u2033 nails; or\n2-3\u2033 14 gage staples, 7/16\u2033 crown\nFace nail\n19. 1\u2033 \u00d7 6\u2033 sheathing to each bearing 2-8d common (21/2\u2033 \u00d7 0.131\u2033); or \n2-10d box (3\u2033 \u00d7 0.128\u2033) Face nail\n20. 1\u2033 \u00d7 8\u2033 and wider sheathing to each bearing 3-8d common (21/2\u2033 \u00d7 0.131\u2033); or\n3-10d box (3\u2033 \u00d7 0.128\u2033) Face nail\nFloor\n21. Joist to sill, ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "76",
+              "score": null,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n610 2018 INTERNATIONAL BUILDING CODE \u00ae\ntained at all times during construction, demolition, remodel-\ning or alterations and additions to any building.\nException: Existing means of egress need not be main-\ntained where approved temporary means of egress systems\nand facilities are provided.\nSECTION 3311\nSTANDPIPES\n[F] 3311.1 Where required.  In buildings required to have\nstandpipes by Section 905.3.1, not fewer than one standpipe\nshall be provided for use during construction. Such stand-\npipes shall be installed prior to construction exceeding 40 feet\n(12 192 mm) i..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "12",
+              "score": 0.3497,
+              "text": "WOOD\n494 2018 INTERNATIONAL BUILDING CODE \u00ae\nTABLE 2304.10.1\u2014continued\nFASTENING SCHEDULE\n(continued)\nDESCRIPTION OF BUILDING ELEMENTS NUMBER AND TYPE OF FASTENER SPACING AND LOCATION\nWall\n8. Stud to stud (not at braced wall panels)\n16d common (31/2\u2033 \u00d7 0.162\u2033); 24\u2033 o.c. face nail\n10d box (3\u2033 \u00d7 0.128\u2033); or\n3\u2033 \u00d7 0.131\u2033 nails; or\n3-3\u2033 14 gage staples, 7/16\u2033 crown\n16\u2033 o.c. face nail\n9. Stud to stud and abutting studs at intersecting wall \ncorners (at braced wall panels)\n16d common (31/2\u2033 \u00d7 0.162\u2033); or 16\u2033 o.c. face nail\n16d box (31/2\u2033 \u00d7 0.135\u2033); or 12 \u2033 o.c. face nail\n3\u2033 \u00d7 0.131\u2033 nails; or\n3-3\u2033 14 ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "20",
+              "score": null,
+              "text": "Other adjustments\nare applicable except that th e impact load duration shall\nnot apply.\n2306.1.4 Lumber decking.  The capacity of lumber deck-\ning arranged according to the patterns described in Section\n2304.9.2 shall be the lesser of the capacities determined\nfor flexure and deflection according to the formulas in\nTable 2306.1.4.\n\u00ac\n\u00ac\nTABLE 2306.1.4\nALLOWABLE LOADS FOR LUMBER DECKING\nFor SI: 1 inch = 25.4 mm.\na. \u03c3b = Allowable total uniform load limited by bending.\n\u03c3\u0394 = Allowable total uniform load limited by deflection.\nb. d = Actual decking thickness.\nl = Span of decking.\nFb\u2032 = Allowable ben..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "42",
+              "score": 0.3449,
+              "text": "WOOD\n524 2018 INTERNATIONAL BUILDING CODE \u00ae\nWhere the ABW is installed at the first story of two-\nstory buildings, the wood structural panel sheathing\nshall be provided on both faces, three anchor bolts shall\nbe placed at one-quarter points and tie-down device\nuplift capacity shall be not less than 3,000 pounds (13\n344 N).\n2308.6.5.2 Portal frame with hold-downs (PFH).  A\nPFH shall be constructed in accordance with this sec-\ntion and Figure 2308.6.5.2. The adjacent door or win-\ndow opening shall have a full-length header.\nIn one-story buildings, each panel shall have a\nlength of not less than ..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:13",
+              "score": 0.3416,
+              "text": "AMERICAN FOREST & PAPER ASSOCIATION\n13\n110\nGuide to Wood Constru Ction in Hi GH Wind Are As\n110 MPH eXP osure  B W ind  Z one\n4WALLs \nn Stud Continuity. Studs shall be continuous \nbetween horizontal supports, including \nbut not limited to: headers, girders, \nfloor diaphragm assemblies, ceiling \ndiaphragm assemblies, and roof \ndiaphragm assemblies. Studs in \ngable endwalls adjacent to cathedral \nceilings shall be continuous from \nthe uppermost floor to the ceiling \ndiaphragm or to the roof diaphragm. \nn Bracing Gable End Walls. When attic floor \nor ceiling assemblies are used to brace gable \nen..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 0.6
+    },
+    {
+      "round_id": "e24e1f0a-ce5e-4eef-a01e-e4495820dc70-turn-0003",
+      "turn_index": 3,
+      "user_message": "We were working with preframed wall sections, bottom plates, bracing lumber, and fasteners. Pinch points, panel instability, bad footing during lift. That came up while we were Lifted framed wall panels in lab, slow start. Brief lift plan before raising the wall.",
+      "user_timestamp": "2026-10-30T12:41:14.684917+00:00",
+      "assistant_response": "Thanks for that information! You used preframed wall sections, bottom plates, bracing lumber, and fasteners. I see there were some safety concerns such as pinch points, panel instability, and bad footing during the lift. It's good to hear there was a brief lift plan before raising the wall.\n\nRemember, it's important to establish a limited access zone when lifting walls to prevent accidents. This should be equal to the height of the wall plus four feet. (Reference: Hazards of Manually Lifting Balloon Framed Walls, U.S. Department of Labor, OSHA)\n\nWith all this information, your report is complete. You can now download the report. If there's anything else you need, just let me know!",
+      "assistant_timestamp": "2026-10-30T12:41:17.541400+00:00",
+      "retrieval": {
+        "query": "We were working with preframed wall sections, bottom plates, bracing lumber, and fasteners. Pinch points, panel instability, bad footing during lift. That came up while we were Lifted framed wall panels in lab, slow start. Brief lift plan before raising the wall.",
+        "candidate_count": 8,
+        "accepted_source_count": 4,
+        "source_file_names": [
+          "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+          "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+          "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+          "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf"
+        ],
+        "sources": [
+          {
+            "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+            "page_label": "2",
+            "score": 0.6444,
+            "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+          },
+          {
+            "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+            "page_label": "1",
+            "score": 0.5422,
+            "text": "U. S. Department of Labor\nOccupational Safety and Health Administration\nDirectorate of Science, Technology & Medicine\nOffice of Science and Technology Assessment\nSHIB 11-17-2005\nSafety and Health Information Bulletin\nHazards of Manually Lifting Balloon Framed Walls\nPurpose\nThis Safety and Health Information Bulletin\nalerts employers and employees that manually raised\nballoon framed walls could become too heavy for\nemployees to hold and could collapse back onto the\nemployees.  From July 1999 through July 2004, 22\nballoon framed wall collapses were reported.  Four of\nthese accidents occurred in ..."
+          },
+          {
+            "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+            "page_label": "3",
+            "score": 0.6247,
+            "text": "3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at ..."
+          },
+          {
+            "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+            "page_label": "1",
+            "score": 0.5034,
+            "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+          }
+        ],
+        "evaluation_snapshot": {
+          "context": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmployers may use a combination of the\nfollowing methods to protect employees from the\npotential collapse of balloon framed walls:\nguessing the weight of the wall and estimating the\nnumber of employees necessary to perform the lift.\nAccident Description\nThe accident near the Calumet City Area\nOffice occurred on a site where a contractor was\nbuilding new homes.  The wall involved in the incident\nwas 22 feet, 10 inches in width and 18 feet in height,\nwith a 30-foot chimney chase attached.  The wall\nweighed approximately 2,300 pounds, and 15\nemployees were raising it by hand.\nThe wall was built on the deck (first floor) of\nthe house.  Fifteen carpenters spread out along the top\nplate of the wall and began to lift it.  The carpenters\nlifted the wall to approximately waist height, placed it\non saw horses, and then attached braces.  The\ncarpenters then continued to lift the wall.  Three\ncarpenters dropped back to help push up the wall\nusing the braces.  The additional weight distributed to\nthe remaining carpenters overwhelmed the 12\ncarpenters who remained at the top plate.\nThe carpenters interviewed stated that the wall\nwas at an angle of approximately 30 degrees when it\nfell back onto the workers.  The carpenters attempted\nto \u201cback down\u201d the wall, but it fell onto them.  Several\nemployees were able to step into window openings,\navoiding the falling wall, while several others were\nunable to avoid the falling wall, including two\nemployees who were pinned under the wall.  These\ntwo employees were freed by the other carpenters,\nbut they suffered broken feet and vertebrae.  Six other\ncarpenters were treated at local hospitals and released\nwith strains and sprains of their backs, shoulders and\nnecks.\n/square4Use either forklifts of adequate size and\ncapacity for lifting balloon framed walls or\nrough terrain forklifts (Figure 1) with\nappropriate and approved attachments in\nplacing balloon framed walls;\n               \nFigure 1\n\n---\n\nU. S. Department of Labor\nOccupational Safety and Health Administration\nDirectorate of Science, Technology & Medicine\nOffice of Science and Technology Assessment\nSHIB 11-17-2005\nSafety and Health Information Bulletin\nHazards of Manually Lifting Balloon Framed Walls\nPurpose\nThis Safety and Health Information Bulletin\nalerts employers and employees that manually raised\nballoon framed walls could become too heavy for\nemployees to hold and could collapse back onto the\nemployees.  From July 1999 through July 2004, 22\nballoon framed wall collapses were reported.  Four of\nthese accidents occurred in the Chicago area.  In one\nof these accidents, in August 2003, eight employees\nwere sent to local hospitals; two of them suffered\nbroken feet and vertebrae.  Six other employees\nsuffered back, shoulder and neck strains.  This bulletin\nwill summarize:\n\u2022 How balloon framed walls can collapse onto\nthe employees raising them; and\n\u007f Methods to prevent accidental collapse of\nballoon framed walls while they are being\nraised.\nBackground\nThe Occupational Safety and Health\nAdministration\u2019s (OSHA\u2019s) Calumet City Area Office\ninvestigated an accident where the weight of a balloon\nframed wall became too heavy for the employees\nraising the wall, and the wall collapsed back onto the\nemployees.  OSHA \u2019s Integrated Management\nInformation System (IMIS) data from July 1999\nthrough July 2004 recorded 21 additional incidents\ninvolving the collapse of balloon framed walls.  As a\nresult of these 22 incidents, five employees died and\n28 employees were injured, 16 of whom required\nhospitalization.\nBalloon Framing\nBalloon framing involves the placement of\nframed walls (generally over 10 feet in height) that run\nthe entire vertical length from the structure\u2019s floor sill\nplate to the roof.  Balloon framed walls have been\nraised for years using manual labor.  However, over\nthe years framed walls have become heavier due to\ncontemporary construction designs.  Many\ncontractors have developed guidelines for employees\nraising such walls.   However, these guidelines are not\nconsistent and often rely heavily on the foreman\nThis Safety and Health Information Bulletin is not a\nstandard or regulation, and it creates no new legal\nobligations.  The Bulletin is advisory in nature, infor-\nmational in content, and is intended to assist employ-\ners in providing a safe and healthful workplace.\nPursuant to the Occupational Safety and Health\nAct, employers must comply with hazard-specific\nsafety and health standards promulgated by OSHA or\nby a state with an OSHA-approved state plan.  In\naddition, pursuant to  Section 5(a)(1), the General\nDuty Clause of the Act,  employers must provide their\nemployees with a workplace free from recognized\nhazards likely to cause death or serious physical harm.\nEmployers can be cited for violating the General Duty\nClause if there is a recognized hazard and they do not\ntake reasonable steps to prevent or abate the hazard.\nHowever, failure to implement any recommendations\nin this Safety and Health Information Bulletin is not, in\nitself, a violation of the General Duty Clause.  Cita-\ntions can only be based on standards, regulations, and\nthe General Duty Clause.\n\n---\n\n3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at least a one-inch band nailed\nto the floor joists) located at each end of the\nwall and spaced not more than 6 feet apart\n(Figure 2 ) or other adequate feasible means\nof securing the bottom plate.\n \n          Figure 2\n/square4Use either manual or mechanical/electrical\nwall jacks  (Figures 3 & 4) to assist with the\nlifting and placing balloon framed walls;\n   \n                Figure 4\n/square4If the manual lifting method is chosen and a\ndetermination is made that a method exists\nto safely lift these walls, assure that a\nsufficient number of workers are continually\nassisting while each wall is being raised to\nprevent the wall from falling back onto them\nand to prevent overexertion by workers\nlifting each wall; and\n/square4Require employees to use the proper\nprocedures for engaging load-handling\nattachments onto forklifts or cranes.  Make\nthese safe lifting procedures part of the\ncompany\u2019s safety and health program.\n      \n                            Figure 3\n\n---\n\nFactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be trained in the \nprocedures to follow to minimize these hazards. For \nfall protection training requirements, refer to 29 CFR \n1926.503. In all cases, employers must evaluate the \nhazards and take steps to reduce the risk of falls.\nReducing Risks:\nPlanning\nPlanning for the use of fall protection equipment can \nhelp employers protect workers from falls. Before \nbeginning the job, identify fall protection needs. \nOnce appropriate fall protection systems have been \nidentified, have those systems in place before the \nworkers report to the job.\nAssembling Walls\nUsing pre-fabricated wall panels can reduce the \namount of time workers are exposed to fall hazards \nwhile working at heights. Many employers build \nwalls on site, however.  Workers then use the \ninstalled floor of the structure as a work platform to \nframe the wall sections. In either case, employers \nmust determine if fall protection is required and \nthen implement procedures to protect workers.  This \nrequirement applies when erecting both interior \n(e.g., around stairwell openings) and exterior walls.\nReducing Falls during Residential \nConstruction: Erecting Exterior and  \nInterior Walls\nEvery year, residential construction workers experience fatal injuries due to falls. \nErecting walls presents several challenges when it comes to protecting workers from \nfalls. This fact sheet highlights some of the hazards of erecting interior and exterior \nwalls, and details some practical methods that employers can use to protect workers \nwho erect walls. The fall protection methods in this fact sheet may not be suitable in all \nsituations. Employers are responsible for ensuring compliance with applicable OSHA \nrequirements.\nLifting Walls into Place\nEmployers must protect workers from falling \nwhile they are raising walls.  Once a wall segment \nis framed it can be lifted into place using a lifting \ndevice such as a forklift or wall jack. If a lifting device \ncannot be used at a particular worksite, steps can \nbe taken to address the fall hazards, as well as the \nstress and strain hazards that can be present when \nworkers raise walls by hand.\nUsing the Right Equipment\nEmployers generally must ensure that workers \nuse fall protection meeting OSHA requirements \nwhenever they work 6 feet or more above a lower \nlevel (29 CFR 1926.501(b)(13)).  There are guardrail \nsystems and personal fall arrest systems available \nthat can provide workers the flexibility they need \nduring wall construction. Employers also may \nchoose to use scaffolds for wall erection work.  \n(Note: OSHA\u2019s fall protection requirements for \nresidential construction work performed on scaffolds \nare in Subpart L, not in 29 CFR 1926.501(b)(13)).",
+          "candidates": [
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": 0.6444,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "1",
+              "score": 0.5422,
+              "text": "U. S. Department of Labor\nOccupational Safety and Health Administration\nDirectorate of Science, Technology & Medicine\nOffice of Science and Technology Assessment\nSHIB 11-17-2005\nSafety and Health Information Bulletin\nHazards of Manually Lifting Balloon Framed Walls\nPurpose\nThis Safety and Health Information Bulletin\nalerts employers and employees that manually raised\nballoon framed walls could become too heavy for\nemployees to hold and could collapse back onto the\nemployees.  From July 1999 through July 2004, 22\nballoon framed wall collapses were reported.  Four of\nthese accidents occurred in ..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "3",
+              "score": 0.6247,
+              "text": "3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at ..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": 0.5034,
+              "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "42",
+              "score": 0.5043,
+              "text": "WOOD\n524 2018 INTERNATIONAL BUILDING CODE \u00ae\nWhere the ABW is installed at the first story of two-\nstory buildings, the wood structural panel sheathing\nshall be provided on both faces, three anchor bolts shall\nbe placed at one-quarter points and tie-down device\nuplift capacity shall be not less than 3,000 pounds (13\n344 N).\n2308.6.5.2 Portal frame with hold-downs (PFH).  A\nPFH shall be constructed in accordance with this sec-\ntion and Figure 2308.6.5.2. The adjacent door or win-\ndow opening shall have a full-length header.\nIn one-story buildings, each panel shall have a\nlength of not less than ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "46",
+              "score": 0.4971,
+              "text": "WOOD\n528 2018 INTERNATIONAL BUILDING CODE \u00ae\nbar top and bottom. This reinforcement shall be lapped\nnot less than 15 inches (381 mm) with the reinforce-\nment required in the continuous foundation located\ndirectly under the braced wall line.\nWhere a PFH is installed at the first story of two-\nstory buildings, each panel shall have a length of not\nless than 24 inches (610 mm).\n2308.6.6 Cripple wall bracing.  Cripple walls shall be\nbraced in accordance with Section 2308.6.6.1 or\n2308.6.6.2.\n2308.6.6.1 Cripple wall bracing in Seismic Design\nCategories A, B and C.  For the purposes of this sec-\ntion..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "39",
+              "score": 0.5162,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 521\n2308.6.2 Braced wall panels. Braced wall panels shall be\nplaced along braced wall lines  in accordance with Table\n2308.6.1 and Figure 2308.6.1 and as specified in Table\n2308.6.3(1). A braced wall panel  shall be located at each\nend of the braced wall line and at the corners of intersect-\ning braced wall lines  or shall begin within the maximum\ndistance from the end of the braced wall line  in accor-\ndance with Table 2308.6.1. Braced wall panels in a braced\nwall line shall not be offset from each other by more than\n4 feet (1219 mm). Braced wall panels..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": null,
+              "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+            }
+          ],
+          "relevance": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 1.0
+    },
+    {
+      "round_id": "e24e1f0a-ce5e-4eef-a01e-e4495820dc70-turn-0004",
+      "turn_index": 4,
+      "user_message": "Pinch points, panel instability, bad footing during lift. That came up while we were Lifted framed wall panels in lab, slow start. Brief lift plan before raising the wall.",
+      "user_timestamp": "2026-10-30T12:41:18.533251+00:00",
+      "assistant_response": "Got it. You've noted pinch points, panel instability, and bad footing as safety hazards during the lift. It's great that you had a brief lift plan in place before starting. \n\nWith that, your report is complete. If you'd like to download it or need anything else, feel free to ask!",
+      "assistant_timestamp": "2026-10-30T12:41:23.543144+00:00",
+      "retrieval": {
+        "query": "Pinch points, panel instability, bad footing during lift. That came up while we were Lifted framed wall panels in lab, slow start. Brief lift plan before raising the wall.",
+        "candidate_count": 8,
+        "accepted_source_count": 3,
+        "source_file_names": [
+          "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+          "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+          "3-Hazards of Manually Lifting Balloon Framed Walls.pdf"
+        ],
+        "sources": [
+          {
+            "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+            "page_label": "2",
+            "score": 0.5892,
+            "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+          },
+          {
+            "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+            "page_label": "3",
+            "score": 0.586,
+            "text": "3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at ..."
+          },
+          {
+            "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+            "page_label": "1",
+            "score": 0.5156,
+            "text": "U. S. Department of Labor\nOccupational Safety and Health Administration\nDirectorate of Science, Technology & Medicine\nOffice of Science and Technology Assessment\nSHIB 11-17-2005\nSafety and Health Information Bulletin\nHazards of Manually Lifting Balloon Framed Walls\nPurpose\nThis Safety and Health Information Bulletin\nalerts employers and employees that manually raised\nballoon framed walls could become too heavy for\nemployees to hold and could collapse back onto the\nemployees.  From July 1999 through July 2004, 22\nballoon framed wall collapses were reported.  Four of\nthese accidents occurred in ..."
+          }
+        ],
+        "evaluation_snapshot": {
+          "context": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmployers may use a combination of the\nfollowing methods to protect employees from the\npotential collapse of balloon framed walls:\nguessing the weight of the wall and estimating the\nnumber of employees necessary to perform the lift.\nAccident Description\nThe accident near the Calumet City Area\nOffice occurred on a site where a contractor was\nbuilding new homes.  The wall involved in the incident\nwas 22 feet, 10 inches in width and 18 feet in height,\nwith a 30-foot chimney chase attached.  The wall\nweighed approximately 2,300 pounds, and 15\nemployees were raising it by hand.\nThe wall was built on the deck (first floor) of\nthe house.  Fifteen carpenters spread out along the top\nplate of the wall and began to lift it.  The carpenters\nlifted the wall to approximately waist height, placed it\non saw horses, and then attached braces.  The\ncarpenters then continued to lift the wall.  Three\ncarpenters dropped back to help push up the wall\nusing the braces.  The additional weight distributed to\nthe remaining carpenters overwhelmed the 12\ncarpenters who remained at the top plate.\nThe carpenters interviewed stated that the wall\nwas at an angle of approximately 30 degrees when it\nfell back onto the workers.  The carpenters attempted\nto \u201cback down\u201d the wall, but it fell onto them.  Several\nemployees were able to step into window openings,\navoiding the falling wall, while several others were\nunable to avoid the falling wall, including two\nemployees who were pinned under the wall.  These\ntwo employees were freed by the other carpenters,\nbut they suffered broken feet and vertebrae.  Six other\ncarpenters were treated at local hospitals and released\nwith strains and sprains of their backs, shoulders and\nnecks.\n/square4Use either forklifts of adequate size and\ncapacity for lifting balloon framed walls or\nrough terrain forklifts (Figure 1) with\nappropriate and approved attachments in\nplacing balloon framed walls;\n               \nFigure 1\n\n---\n\n3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at least a one-inch band nailed\nto the floor joists) located at each end of the\nwall and spaced not more than 6 feet apart\n(Figure 2 ) or other adequate feasible means\nof securing the bottom plate.\n \n          Figure 2\n/square4Use either manual or mechanical/electrical\nwall jacks  (Figures 3 & 4) to assist with the\nlifting and placing balloon framed walls;\n   \n                Figure 4\n/square4If the manual lifting method is chosen and a\ndetermination is made that a method exists\nto safely lift these walls, assure that a\nsufficient number of workers are continually\nassisting while each wall is being raised to\nprevent the wall from falling back onto them\nand to prevent overexertion by workers\nlifting each wall; and\n/square4Require employees to use the proper\nprocedures for engaging load-handling\nattachments onto forklifts or cranes.  Make\nthese safe lifting procedures part of the\ncompany\u2019s safety and health program.\n      \n                            Figure 3\n\n---\n\nU. S. Department of Labor\nOccupational Safety and Health Administration\nDirectorate of Science, Technology & Medicine\nOffice of Science and Technology Assessment\nSHIB 11-17-2005\nSafety and Health Information Bulletin\nHazards of Manually Lifting Balloon Framed Walls\nPurpose\nThis Safety and Health Information Bulletin\nalerts employers and employees that manually raised\nballoon framed walls could become too heavy for\nemployees to hold and could collapse back onto the\nemployees.  From July 1999 through July 2004, 22\nballoon framed wall collapses were reported.  Four of\nthese accidents occurred in the Chicago area.  In one\nof these accidents, in August 2003, eight employees\nwere sent to local hospitals; two of them suffered\nbroken feet and vertebrae.  Six other employees\nsuffered back, shoulder and neck strains.  This bulletin\nwill summarize:\n\u2022 How balloon framed walls can collapse onto\nthe employees raising them; and\n\u007f Methods to prevent accidental collapse of\nballoon framed walls while they are being\nraised.\nBackground\nThe Occupational Safety and Health\nAdministration\u2019s (OSHA\u2019s) Calumet City Area Office\ninvestigated an accident where the weight of a balloon\nframed wall became too heavy for the employees\nraising the wall, and the wall collapsed back onto the\nemployees.  OSHA \u2019s Integrated Management\nInformation System (IMIS) data from July 1999\nthrough July 2004 recorded 21 additional incidents\ninvolving the collapse of balloon framed walls.  As a\nresult of these 22 incidents, five employees died and\n28 employees were injured, 16 of whom required\nhospitalization.\nBalloon Framing\nBalloon framing involves the placement of\nframed walls (generally over 10 feet in height) that run\nthe entire vertical length from the structure\u2019s floor sill\nplate to the roof.  Balloon framed walls have been\nraised for years using manual labor.  However, over\nthe years framed walls have become heavier due to\ncontemporary construction designs.  Many\ncontractors have developed guidelines for employees\nraising such walls.   However, these guidelines are not\nconsistent and often rely heavily on the foreman\nThis Safety and Health Information Bulletin is not a\nstandard or regulation, and it creates no new legal\nobligations.  The Bulletin is advisory in nature, infor-\nmational in content, and is intended to assist employ-\ners in providing a safe and healthful workplace.\nPursuant to the Occupational Safety and Health\nAct, employers must comply with hazard-specific\nsafety and health standards promulgated by OSHA or\nby a state with an OSHA-approved state plan.  In\naddition, pursuant to  Section 5(a)(1), the General\nDuty Clause of the Act,  employers must provide their\nemployees with a workplace free from recognized\nhazards likely to cause death or serious physical harm.\nEmployers can be cited for violating the General Duty\nClause if there is a recognized hazard and they do not\ntake reasonable steps to prevent or abate the hazard.\nHowever, failure to implement any recommendations\nin this Safety and Health Information Bulletin is not, in\nitself, a violation of the General Duty Clause.  Cita-\ntions can only be based on standards, regulations, and\nthe General Duty Clause.",
+          "candidates": [
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": 0.5892,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "3",
+              "score": 0.586,
+              "text": "3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at ..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": 0.4617,
+              "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "1",
+              "score": 0.5156,
+              "text": "U. S. Department of Labor\nOccupational Safety and Health Administration\nDirectorate of Science, Technology & Medicine\nOffice of Science and Technology Assessment\nSHIB 11-17-2005\nSafety and Health Information Bulletin\nHazards of Manually Lifting Balloon Framed Walls\nPurpose\nThis Safety and Health Information Bulletin\nalerts employers and employees that manually raised\nballoon framed walls could become too heavy for\nemployees to hold and could collapse back onto the\nemployees.  From July 1999 through July 2004, 22\nballoon framed wall collapses were reported.  Four of\nthese accidents occurred in ..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": 0.438,
+              "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "42",
+              "score": 0.4235,
+              "text": "WOOD\n524 2018 INTERNATIONAL BUILDING CODE \u00ae\nWhere the ABW is installed at the first story of two-\nstory buildings, the wood structural panel sheathing\nshall be provided on both faces, three anchor bolts shall\nbe placed at one-quarter points and tie-down device\nuplift capacity shall be not less than 3,000 pounds (13\n344 N).\n2308.6.5.2 Portal frame with hold-downs (PFH).  A\nPFH shall be constructed in accordance with this sec-\ntion and Figure 2308.6.5.2. The adjacent door or win-\ndow opening shall have a full-length header.\nIn one-story buildings, each panel shall have a\nlength of not less than ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "39",
+              "score": 0.4423,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 521\n2308.6.2 Braced wall panels. Braced wall panels shall be\nplaced along braced wall lines  in accordance with Table\n2308.6.1 and Figure 2308.6.1 and as specified in Table\n2308.6.3(1). A braced wall panel  shall be located at each\nend of the braced wall line and at the corners of intersect-\ning braced wall lines  or shall begin within the maximum\ndistance from the end of the braced wall line  in accor-\ndance with Table 2308.6.1. Braced wall panels in a braced\nwall line shall not be offset from each other by more than\n4 feet (1219 mm). Braced wall panels..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "45",
+              "score": 0.4392,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 527\nFOR PANEL SPLICE (IF NEEDED) ADJOINING PANEL\nEDGES SHALL MEET OVER AND BE FASTENED TO\nCOMMON FRAMING\n8d COMON OR GALVANIZED BOX NAILS AT 6\u2033 O.C.\nAT PANEL EDGES FOR SINGLE STORY AND AT 4\u2033 O.C.\nAT PANEL EDGES FOR THE FIRST OF 2 STORIES\nANCHOR BOLTS PER SECTION 2308.6.5.1\nHOLD-DOWN PER SECTION\n2308.6.5.1\nSTUDS UNDER HEADER AS\nREQUIRED\n10\u2032-0\u2033 MAX HEIGHT\n2\u2032-8\u2033 MIN PANEL\nLENGTH\nMIN. 2x4 FRAMING. MIN. DOUBLE\nSTUDS REQUIRED\nMIN. \n3/8\u2033 THICK WOOD\nSTRUCTURAL PANEL\nSHEATHING ON ONE FACE\nMINIMUM REINFORCING OF FOUNDATION, ONE\n#4 BAR TOP AND BOTTOM OF FOOTING.\nRE..."
+            }
+          ],
+          "relevance": [
+            true,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 1.0
+    }
+  ],
+  "report_data": {
+    "activity": {
+      "task_type": {
+        "label": "Task Type",
+        "value": "Lifted framed wall panels in lab, slow start.",
+        "filled": true
+      },
+      "workforce": {
+        "label": "Workforce",
+        "value": "4 students, 1 TA",
+        "filled": true
+      },
+      "materials": {
+        "label": "Materials",
+        "value": "Preframed wall sections, bottom plates, bracing lumber, fasteners",
+        "filled": true
+      },
+      "equipment_and_tools": {
+        "label": "Equipment & Tools",
+        "value": "Clamps, level, impact drivers, temporary braces",
+        "filled": true
+      }
+    },
+    "safety": {
+      "hazard": {
+        "label": "Hazard",
+        "value": "Pinch points, panel instability, bad footing during lift",
+        "filled": true
+      }
+    }
+  },
+  "completion": 1.0,
+  "metrics_history": [],
+  "aggregated_metrics": {},
+  "replay": {
+    "source_file": "2026-08-10_15-46-01_e24e1f0a.json",
+    "source_dir": "C:\\dev\\auto-report\\worker_report_generation\\backend\\session_exports",
+    "source_saved_at": "2026-08-11T10:03:22.188143+00:00",
+    "replayed_at": "2026-10-30T12:41:24.563988+00:00",
+    "misaligned_turns": [
+      {
+        "turn_index": 2,
+        "old_asked": "workforce",
+        "new_asked": "task_type",
+        "user_message": "4 students, 1 TA. We used Clamps, level, impact drivers, temporary braces."
+      }
+    ]
+  }
+}

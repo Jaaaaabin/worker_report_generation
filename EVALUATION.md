@@ -20,11 +20,21 @@ The three evaluation metrics are:
 - Faithfulness
 - Answer Relevance
 
-Faithfulness and Answer Relevance use a three-model judge panel through OpenRouter:
+Faithfulness and Answer Relevance use a six-model judge panel through OpenRouter,
+two models per family:
 
-- `openai/gpt-4.1`
-- `google/gemini-2.5-flash`
-- `anthropic/claude-sonnet-4.5`
+- `openai/gpt-4.1-mini`, `openai/gpt-5.6-luna`
+- `google/gemini-2.5-flash`, `google/gemini-3.8-flash`
+- `anthropic/claude-haiku-5.5`, `anthropic/claude-sonnet-5.5`
+
+Each judge runs at the lowest reasoning setting it allows
+(`JUDGE_CALL_OVERRIDES` in `backend/evaluator.py`). Reasoning that uses up the
+4-token answer cap returns an empty answer, so `gpt-5.6-luna` and
+`claude-haiku-5.5` run with reasoning off, and `gemini-3.8-flash` and
+`claude-sonnet-5.5`, where reasoning cannot be turned off, run at low effort
+with a 1000-token budget. Results from the earlier three-judge panel
+(`gpt-4.1`, `gemini-2.5-flash`, `claude-sonnet-4.5`) remain in the exports they
+were computed for.
 
 Faithfulness first decomposes assistant responses into factual claims with
 `openai/gpt-4.1-mini`, then asks each judge whether each claim is supported by
@@ -153,8 +163,8 @@ If the exports have not been evaluated yet, the summarizer will still run, but i
 | Metric | What it measures | Notes |
 |---|---|---|
 | Retrieval Precision Proxy@4 | How many top retrieved candidates are judged relevant near the top of the ranking | Proxy metric, not a human-labeled benchmark |
-| Faithfulness | Whether factual claims in the assistant response are supported by the saved retrieved context | Claim-level three-judge panel, reported with per-judge means, majority-vote mean, pairwise raw agreement, skipped-turn counts, and judge error counts |
-| Answer Relevance | Whether the assistant responds appropriately to the user's immediately preceding message | Turn-level three-judge panel, reported with per-judge means, majority-vote mean, pairwise raw agreement, and judge error counts |
+| Faithfulness | Whether factual claims in the assistant response are supported by the saved retrieved context | Claim-level six-judge panel, reported with per-judge means, majority-vote mean, pairwise raw agreement, skipped-turn counts, and judge error counts |
+| Answer Relevance | Whether the assistant responds appropriately to the user's immediately preceding message | Turn-level six-judge panel, reported with per-judge means, majority-vote mean, pairwise raw agreement, and judge error counts |
 
 ## How majority vote is calculated
 
@@ -164,9 +174,11 @@ half of the usable judge votes are `yes`; otherwise it is `false`. If all judges
 fail for an item, the majority result is `null` and that item is excluded from
 majority-mean calculations.
 
+With six judges a 3-3 tie is not a majority, so it counts as `false`.
+
 For Answer Relevance, each user-assistant turn gets one panel vote. For example,
-`yes, yes, no` becomes majority relevant, while `yes, no, no` becomes not
-majority relevant. The reported majority-vote mean is the fraction of evaluated
+four or more `yes` votes out of six make the turn majority relevant, while a
+3-3 split does not. The reported majority-vote mean is the fraction of evaluated
 turns whose majority result is relevant.
 
 For Faithfulness, majority vote is applied separately to each extracted factual

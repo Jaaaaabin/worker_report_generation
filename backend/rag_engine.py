@@ -14,6 +14,8 @@ from llama_index.embeddings.openai import OpenAIEmbedding
 from openai import OpenAI
 from tenacity import retry, stop_after_attempt, wait_random_exponential
 
+import llm_client
+
 LLM_MODEL = "gpt-4o"
 EMBEDDING_MODEL = "text-embedding-3-large"
 
@@ -142,7 +144,7 @@ def init_rag():
     """Initialize the RAG retriever from PDF documents."""
     print("Initializing RAG engine...")
 
-    Settings.embed_model = OpenAIEmbedding(model=EMBEDDING_MODEL)
+    Settings.embed_model = OpenAIEmbedding(**llm_client.embedding_kwargs(EMBEDDING_MODEL))
     Settings.llm = None
 
     index_exists = os.path.exists(os.path.join(STORAGE_DIR, "docstore.json"))
@@ -173,6 +175,7 @@ DENSE_TOP_K = 10      # Candidates pulled from the vector retriever
 BM25_TOP_K = 10       # Candidates pulled from the BM25 keyword retriever
 CANDIDATE_POOL = 8    # Fused candidates handed to the LLM relevance judge
 MAX_RESULTS = 4       # Max sources to return after judging
+SNIPPET_CHARS = 600   # Source-card snippet length (UI only; the judge and chat context see full chunks)
 
 RELEVANCE_PROMPT = """\
 You are a relevance judge. Given a user query and a document chunk, decide \
@@ -193,7 +196,7 @@ _judge_client: OpenAI | None = None
 def _get_judge_client() -> OpenAI:
     global _judge_client
     if _judge_client is None:
-        _judge_client = OpenAI()
+        _judge_client = llm_client.make_client()
     return _judge_client
 
 
@@ -206,6 +209,8 @@ def get_retrieval_config() -> dict:
         "bm25_top_k": BM25_TOP_K,
         "candidate_pool": CANDIDATE_POOL,
         "max_results": MAX_RESULTS,
+        "context_text": "full_chunk",
+        "snippet_chars": SNIPPET_CHARS,
     }
 
 
@@ -214,7 +219,7 @@ def _judge_relevance(query: str, chunk: str) -> bool:
     """Ask the LLM whether a chunk is relevant to the query."""
     client = _get_judge_client()
     response = client.chat.completions.create(
-        model=LLM_MODEL,
+        **llm_client.chat_kwargs(LLM_MODEL),
         messages=[
             {
                 "role": "user",
@@ -236,13 +241,15 @@ def query_rag(retriever, query: str) -> dict:
     3. Returns only the chunks the LLM deems relevant.
 
     Returns a dict with:
-      - context: concatenated text for the LLM system prompt
-      - sources: list of dicts with file_name, page_label, text, score
+      - context: concatenated full chunk text for the LLM system prompt
+      - sources: list of dicts with file_name, page_label, text (snippet), score
+      - source_texts: full chunk text index-aligned to sources
       - candidates: full judged pool (ranking order), for evaluation metrics
       - relevance: bool list index-aligned to candidates, for evaluation metrics
     """
+    empty = {"context": "", "sources": [], "source_texts": [], "candidates": [], "relevance": []}
     if retriever is None:
-        return {"context": "", "sources": [], "candidates": [], "relevance": []}
+        return empty
 
     # Hybrid retrieval: dense (semantic) + BM25 (keyword), fused with RRF.
     # Falls back gracefully to plain vector retrieval for older retrievers.
@@ -255,13 +262,16 @@ def query_rag(retriever, query: str) -> dict:
         nodes = retriever.retrieve(query)
 
     if not nodes:
-        return {"context": "", "sources": [], "candidates": [], "relevance": []}
+        return empty
 
-    # Prepare candidate data
+    # Prepare candidate data. Snippets are for source cards only; the judge
+    # and the chat context use the full chunk text.
     candidates = []
+    full_texts = []
     for node in nodes:
         full_text = _sanitize_text(node.get_content())
-        text = full_text[:600] + "..." if len(full_text) > 600 else full_text
+        full_texts.append(full_text)
+        text = full_text[:SNIPPET_CHARS] + "..." if len(full_text) > SNIPPET_CHARS else full_text
 
         metadata = node.metadata if hasattr(node, "metadata") else {}
         if not metadata and hasattr(node, "node") and hasattr(node.node, "metadata"):
@@ -280,7 +290,7 @@ def query_rag(retriever, query: str) -> dict:
     relevance = [False] * len(candidates)
 
     def judge_one(idx: int) -> tuple[int, bool]:
-        return idx, _judge_relevance(query, candidates[idx]["text"])
+        return idx, _judge_relevance(query, full_texts[idx])
 
     with ThreadPoolExecutor(max_workers=len(candidates)) as pool:
         futures = {pool.submit(judge_one, i): i for i in range(len(candidates))}
@@ -300,7 +310,13 @@ def query_rag(retriever, query: str) -> dict:
         if len(sources) >= MAX_RESULTS:
             break
         sources.append(cand)
-        chunks.append(cand["text"])
+        chunks.append(full_texts[i])
 
     context = "\n\n---\n\n".join(chunks) if chunks else ""
-    return {"context": context, "sources": sources, "candidates": candidates, "relevance": relevance}
+    return {
+        "context": context,
+        "sources": sources,
+        "source_texts": chunks,
+        "candidates": candidates,
+        "relevance": relevance,
+    }

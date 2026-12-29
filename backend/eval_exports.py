@@ -142,6 +142,7 @@ def _evaluate_turn_record(
     retriever,
     *,
     allow_rebuild_missing_snapshots: bool,
+    user_messages: list[str] | None = None,
 ) -> tuple[dict, str]:
     """Return one metric payload plus the artifact source used."""
     rag_result = _rag_result_from_snapshot(turn_record)
@@ -169,6 +170,7 @@ def _evaluate_turn_record(
             "user_timestamp": turn_record.get("user_timestamp"),
             "assistant_timestamp": turn_record.get("assistant_timestamp"),
         },
+        user_messages,
     )
     return metrics, artifact_source
 
@@ -195,11 +197,14 @@ def _evaluate_payload(
 
     metrics_history = []
     artifact_sources = []
+    user_messages_so_far = []
     for turn_record in turn_records:
+        user_messages_so_far.append(turn_record.get("user_message", ""))
         metrics, artifact_source = _evaluate_turn_record(
             turn_record,
             retriever,
             allow_rebuild_missing_snapshots=allow_rebuild_missing_snapshots,
+            user_messages=list(user_messages_so_far),
         )
         artifact_sources.append(artifact_source)
         turn_record["metrics"] = metrics

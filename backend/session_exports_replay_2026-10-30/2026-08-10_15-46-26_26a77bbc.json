@@ -1,0 +1,1153 @@
+{
+  "session_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d",
+  "saved_at": "2026-10-30T10:57:26.797628+00:00",
+  "metrics_schema_version": "4.0",
+  "collection_config": {
+    "chat_model": "gpt-4o",
+    "system_prompt_sha256": "380c05a2285d",
+    "retrieval": {
+      "retrieval_relevance_judge_model": "gpt-4o",
+      "embedding_model": "text-embedding-3-large",
+      "dense_top_k": 10,
+      "bm25_top_k": 10,
+      "candidate_pool": 8,
+      "max_results": 4,
+      "context_text": "full_chunk",
+      "snippet_chars": 600
+    }
+  },
+  "evaluation": {
+    "status": "complete",
+    "evaluated_at": "2026-10-30T11:01:48.346333+00:00",
+    "config": {
+      "claim_decomposition_model": "openai/gpt-4.1-mini",
+      "claim_extraction_mode": "with_user_turns",
+      "judge_models": [
+        "openai/gpt-4.1",
+        "google/gemini-2.5-flash",
+        "anthropic/claude-sonnet-4.5"
+      ],
+      "openrouter_base_url": "https://openrouter.ai/api/v1",
+      "retrieval_precision_k": 4,
+      "executor_max_workers": 4,
+      "verify_pool_max_workers": 6
+    },
+    "turns_evaluated": 4,
+    "artifact_source": "saved_turn_snapshot"
+  },
+  "evaluation_config": {
+    "claim_decomposition_model": "openai/gpt-4.1-mini",
+    "claim_extraction_mode": "with_user_turns",
+    "judge_models": [
+      "openai/gpt-4.1",
+      "google/gemini-2.5-flash",
+      "anthropic/claude-sonnet-4.5"
+    ],
+    "openrouter_base_url": "https://openrouter.ai/api/v1",
+    "retrieval_precision_k": 4,
+    "executor_max_workers": 4,
+    "verify_pool_max_workers": 6
+  },
+  "conversation_history": [
+    {
+      "message_id": "03c34e76-e382-4da0-8edc-d3647769293f",
+      "role": "assistant",
+      "content": "Hi there! I'm your Daily Report Assistant. I'll help you put together today's daily activity report through a quick conversation.\n\nLet's get started. What task or activity did you work on today?",
+      "timestamp": "2026-10-30T10:57:12.762987+00:00",
+      "turn_index": 0,
+      "phase": "initial_prompt"
+    },
+    {
+      "message_id": "3137604d-3a96-4dc9-a0b1-b3173c186a00",
+      "role": "user",
+      "content": "We got most of the cuts made and finished the layout for the next partition run before the end of the day.",
+      "timestamp": "2026-10-30T10:57:12.762987+00:00",
+      "turn_index": 1,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "d694817d-a5b9-42ab-9d15-4295768e6082",
+      "role": "assistant",
+      "content": "Great progress on the cuts and layout for the partition run! Now, let's talk about the team. How many people were involved in today's work, and what roles did they have?",
+      "timestamp": "2026-10-30T10:57:15.048440+00:00",
+      "turn_index": 1,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "32c30423-da55-44a0-880b-da11f4d452d1",
+      "role": "user",
+      "content": "3 stdts, 1 TA. We used miter saw, circ saw, tape, sqr, chalk ln.",
+      "timestamp": "2026-10-30T10:57:15.910170+00:00",
+      "turn_index": 2,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "3c62c570-14bc-42d4-a9f5-9ed5317156ac",
+      "role": "assistant",
+      "content": "Got it! So you had three students and one TA working together. For the equipment and tools, you used a miter saw, circular saw, tape measure, square, and chalk line. \n\nWhat materials did you use for the task today?",
+      "timestamp": "2026-10-30T10:57:18.130494+00:00",
+      "turn_index": 2,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "933c0aac-e58f-4e3d-83c3-9484a673d90c",
+      "role": "user",
+      "content": "We used 2x4 studs, blocking pieces, and layout lumber for the openings. blade cntct risk, kickbk, chips/flyng dust. That came up while we were cut stds + blkg for int partitions, also laid out a few openings. Keep hands clear of the cut path.",
+      "timestamp": "2026-10-30T10:57:19.313647+00:00",
+      "turn_index": 3,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "6036fb0e-7362-4a6f-b8b0-b0494c2064ec",
+      "role": "assistant",
+      "content": "Thanks for the details! You used 2x4 studs, blocking pieces, and layout lumber for the openings. Regarding safety, you mentioned blade contact risk, kickback, and flying dust and chips as hazards. It's important that you kept hands clear of the cut path during these tasks.\n\nWith all that information, your report is now complete. You can download the report whenever you're ready. Is there anything else you need help with today?",
+      "timestamp": "2026-10-30T10:57:22.184366+00:00",
+      "turn_index": 3,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "0b3f2df7-fa3d-4783-b083-b34713203ae4",
+      "role": "user",
+      "content": "blade cntct risk, kickbk, chips/flyng dust. That came up while we were cut stds + blkg for int partitions, also laid out a few openings. Keep hands clear of the cut path.",
+      "timestamp": "2026-10-30T10:57:23.411536+00:00",
+      "turn_index": 4,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "6257acbd-d681-491c-b95a-fd1d4dba5cc8",
+      "role": "assistant",
+      "content": "Thanks for sharing the safety details again. It's great to hear that you were vigilant about the blade contact risk, kickback, and flying dust and chips, especially while cutting studs and blocking for the interior partitions. Keeping hands clear of the cut path is definitely crucial for safety.\n\nYour report is complete with all the necessary information. You can download it whenever you're ready. Let me know if there's anything else you need!",
+      "timestamp": "2026-10-30T10:57:25.598883+00:00",
+      "turn_index": 4,
+      "phase": "assistant_response",
+      "source_count": 0
+    }
+  ],
+  "turn_records": [
+    {
+      "round_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d-turn-0001",
+      "turn_index": 1,
+      "user_message": "We got most of the cuts made and finished the layout for the next partition run before the end of the day.",
+      "user_timestamp": "2026-10-30T10:57:12.762987+00:00",
+      "assistant_response": "Great progress on the cuts and layout for the partition run! Now, let's talk about the team. How many people were involved in today's work, and what roles did they have?",
+      "assistant_timestamp": "2026-10-30T10:57:15.048440+00:00",
+      "retrieval": {
+        "query": "We got most of the cuts made and finished the layout for the next partition run before the end of the day.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "38",
+              "score": 0.2808,
+              "text": "WOOD\n520 2018 INTERNATIONAL BUILDING CODE \u00ae\n2308.5.5.2 Openings in interior bearing partitions.\nHeaders shall be provided over each opening in interior\nbearing partitions as required in Section 2308.5.5.1.\nThe spans in Table 2308.4.1.1(2) are permitted to be\nused. Wall studs shall support the ends of the header in\naccordance with Table 2308.4.1.1(1) or 2308.4.1.1(2),\nas applicable.\n2308.5.5.3 Openings in in terior nonbearing parti-\ntions. Openings in nonbearing partitions are permitted\nto be framed with single studs and headers. Each end of\na lintel or header shall have a bearing length of not..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "3",
+              "score": null,
+              "text": "3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "29",
+              "score": 0.2787,
+              "text": "ceiling and \ntwo center-bearing \nfloors\n1-2 \u00d7 6 2-8 2 2-1 2 1-10 2 2-7 2 2-0 2 1-9 2 2-5 2 1-11 2 1-8 2\n1-2 \u00d7 8 3-5 2 2-8 2 2-4 3 3-3 2 2-7 2 2-2 3 3-1 2 2-5 3 2-1 3\n1-2 \u00d7 10 4-0 2 3-2 3 2-9 3 3-10 2 3-1 3 2-7 3 3-8 2 2-11 3 2-5 3\n1-2 \u00d7 12 4-9 3 3-9 3 3-2 4 4-6 3 3-7 3 3-1 4 4-3 3 3-5 3 2-11 4\n2-2 \u00d7 4 2-8 1 2-1 1 1-9 1 2-6 1 2-0 1 1-8 1 2-5 1 1-11 1 1-7 1\n2-2 \u00d7 6 4-0 1 3-2 2 2-8 2 3-9 1 3-0 2 2-7 2 3-7 1 2-10 2 2-5 2\n2-2 \u00d7 8 5-0 2 4-0 2 3-5 2 4-10 2 3-10 2 3-3 2 4-7 2 3-7 2 3-1 2\n2-2 \u00d7 10 6-0 2 4-9 2 4-0 2 5-8 2 4-6 2 3-10 3 5-5 2 4-3 2 3-8 3\n2-2 \u00d7 12 7-0 2 5-7 2 4-9 3 6-8 2 5-4 3 4-6 3 6-4 2 ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "73",
+              "score": null,
+              "text": "2018 INTERNATIONAL BUILDING CODE \u00ae 607\nCHAPTER 33\nSAFEGUARDS DURING CONSTRUCTION\nUser notes:\nAbout this chapter: While the balance of the chapters in this code specify how a building is to be designed and constructed in order to be in\ncompliance with the code, Chapter 33 looks to the actual constr uction process. Parameters are provided for demolition and for p rotecting\nadjacent property during demolition and construc tion. Issues such as how to provide egr ess while the building is growing, the t iming of stand-\npipe and sprinkler installation, and protection of pedestrians are addressed. \nC..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "28",
+              "score": 0.2767,
+              "text": "2\n4-2 \u00d7 12 15-3 1 11-8 1 9-10 2 13-0 1 10-0 2 8-5 2 11-7 1 8-11 2 7-6 2\nRoof, ceiling and \none center-bearing \nfloor\n1-2 \u00d7 6 3-3 1 2-7 2 2-2 2 3-0 2 2-4 2 2-0 2 2-9 2 2-2 2 1-10 2\n1-2 \u00d7 8 4-1 2 3-3 2 2-9 2 3-9 2 3-0 2 2-6 3 3-6 2 2-9 2 2-4 3\n1-2 \u00d7 10 4-11 2 3-10 2 3-3 3 4-6 2 3-6 3 3-0 3 4-1 2 3-3 3 2-9 3\n1-2 \u00d7 12 5-9 2 4-6 3 3-10 3 5-3 2 4-2 3 3-6 3 4-10 3 3-10 3 3-3 4\n2-2 \u00d7 4 3-3 1 2-6 1 2-2 1 3-0 1 2-4 1 2-0 1 2-8 1 2-2 1 1-10 1\n2-2 \u00d7 6 4-10 1 3-9 1 3-3 2 4-5 1 3-6 2 3-0 2 4-1 1 3-3 2 2-9 2\n2-2 \u00d7 8 6-1 1 4-10 2 4-1 2 5-7 2 4-5 2 3-9 2 5-2 2 4-1 2 3-6 2\n2-2 \u00d7 10 7-3 2 5-8 2 4-10 2 6-8 2 5-3 ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": null,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n2018 INTERNATIONAL BUILDING CODE \u00ae 609\ndesigns, the roof and supporting structure of a covered\nwalkway are permitted to be constructed as follows:\n1. Footings shall be continuous 2-inch by 6-inch (51\nmm by 152 mm) members.\n2. Posts not less than 4 inches by 6 inches (102 mm by\n152 mm) shall be provided on both sides of the roof\nand spaced not more than 12 feet (3658 mm) on cen-\nter.\n3. Stringers not less than 4 inches by 12 inches (102\nmm by 305 mm) shall be placed on edge upon the\nposts.\n4. Joists resting on the stringers shall be not less than 2\ninches by 8 inc..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "38",
+              "score": 0.2666,
+              "text": "Bored holes not greater than 60 percent of the\nstud width are permitted in nonbearing partitions or in any\nwall where each bored stud is doubled, provided that not\nmore than two such successive doubled studs are so bored.\nThe edge of a bored hole shall not be nearer than \n5/8 inch\n(15.9 mm) to the edge of the stud. Bored holes shall not be\nlocated at the same section of stud as a cut or notch.\n2308.5.11 Exterior wall sheathing.  Except where stucco\nconstruction that complies with Section 2510 is installed,\nthe outside of exterior walls, including gables, of enclosed\nbuildings shall be sheathed..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:28",
+              "score": 0.2642,
+              "text": "2\u0018\nAMERICAN WOOD COUNCIL\nCHeCKList\n110 MPH eXP osure  B W ind  Z one\n110\nBracing Gable End Walls\n WSP Attic Floor Length ................................................. (Figure 11) ............................... ___ ft.  \u2265 W/3 ____\n Gypsum Ceiling Length ................................................. (Figure 11) ............................. ___ ft.  \u2265 0.9W  ____\n Double Top Plate\n Splice Length ................................................................ (Figure 13) ...........................................___ ft.  ____\n Splice Connection (no. of 16d common nails) .............. (..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "complete",
+      "evaluation_completed_at": "2026-10-30T11:01:41.339948+00:00",
+      "evaluation_failed_reason": null,
+      "metrics": {
+        "turn": {
+          "turn_index": 1,
+          "round_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d-turn-0001",
+          "user_timestamp": "2026-10-30T10:57:12.762987+00:00",
+          "assistant_timestamp": "2026-10-30T10:57:15.048440+00:00",
+          "evaluated_at": "2026-10-30T11:01:41.339948+00:00",
+          "user_message": "We got most of the cuts made and finished the layout for the next partition run before the end of the day.",
+          "assistant_response": "Great progress on the cuts and layout for the partition run! Now, let's talk about the team. How many people were involved in today's work, and what roles did they have?",
+          "candidate_count": 8,
+          "accepted_source_count": 0,
+          "source_refs": []
+        },
+        "retrieval_precision_proxy": {
+          "metric_name": "retrieval_precision_proxy@4",
+          "scored": true,
+          "score": 0.0,
+          "k": 4,
+          "candidate_count": 8,
+          "top_k_count": 4,
+          "relevant_count_in_top_k": 0,
+          "skip_reason": null
+        },
+        "precision_at_k": 0.0,
+        "faithfulness": {
+          "metric_name": "faithfulness",
+          "scored": false,
+          "skip_reason": "no_context",
+          "claims": [],
+          "claim_count": 0,
+          "per_judge_scores": {
+            "openai/gpt-4.1": null,
+            "google/gemini-2.5-flash": null,
+            "anthropic/claude-sonnet-4.5": null
+          },
+          "per_judge_supported_counts": {
+            "openai/gpt-4.1": 0,
+            "google/gemini-2.5-flash": 0,
+            "anthropic/claude-sonnet-4.5": 0
+          },
+          "per_judge_evaluable_counts": {
+            "openai/gpt-4.1": 0,
+            "google/gemini-2.5-flash": 0,
+            "anthropic/claude-sonnet-4.5": 0
+          },
+          "per_judge_error_counts": {
+            "openai/gpt-4.1": 0,
+            "google/gemini-2.5-flash": 0,
+            "anthropic/claude-sonnet-4.5": 0
+          },
+          "majority_vote_score": null,
+          "majority_supported_count": 0,
+          "majority_evaluable_claim_count": 0
+        },
+        "answer_relevance": {
+          "metric_name": "answer_relevance",
+          "scored": true,
+          "skip_reason": null,
+          "judge_votes": {
+            "openai/gpt-4.1": true,
+            "google/gemini-2.5-flash": true,
+            "anthropic/claude-sonnet-4.5": true
+          },
+          "judge_errors": {
+            "openai/gpt-4.1": false,
+            "google/gemini-2.5-flash": false,
+            "anthropic/claude-sonnet-4.5": false
+          },
+          "majority_relevant": true,
+          "majority_evaluable": true
+        }
+      },
+      "report_completion_after_turn": 0.2
+    },
+    {
+      "round_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d-turn-0002",
+      "turn_index": 2,
+      "user_message": "3 stdts, 1 TA. We used miter saw, circ saw, tape, sqr, chalk ln.",
+      "user_timestamp": "2026-10-30T10:57:15.910170+00:00",
+      "assistant_response": "Got it! So you had three students and one TA working together. For the equipment and tools, you used a miter saw, circular saw, tape measure, square, and chalk line. \n\nWhat materials did you use for the task today?",
+      "assistant_timestamp": "2026-10-30T10:57:18.130494+00:00",
+      "retrieval": {
+        "query": "3 stdts, 1 TA. We used miter saw, circ saw, tape, sqr, chalk ln.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": 0.3043,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "16",
+              "score": 0.3123,
+              "text": "\u00ac\nTABLE 2304.11\nMINIMUM DIMENSIONS OF HEAVY TIMBER STRUCTURAL MEMBERS\nFor SI: 1 inch = 25.4 mm. \na. Spaced members shall be permitted to be composed of two or more pieces not less than 3 inches nominal in thickness where bloc ked solidly throughout their\nintervening spaces or where spaces are tightly closed by a continuous wood cover plate of not less than 2 inches nominal in thi ckness secured to the underside\nof the members. Splice plates shall be not less than 3 inches nominal in thickness.\nb. Where protected by approved automatic sprinklers under the roof deck, framing members shall be not..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "29",
+              "score": 0.3109,
+              "text": "ceiling and \ntwo center-bearing \nfloors\n1-2 \u00d7 6 2-8 2 2-1 2 1-10 2 2-7 2 2-0 2 1-9 2 2-5 2 1-11 2 1-8 2\n1-2 \u00d7 8 3-5 2 2-8 2 2-4 3 3-3 2 2-7 2 2-2 3 3-1 2 2-5 3 2-1 3\n1-2 \u00d7 10 4-0 2 3-2 3 2-9 3 3-10 2 3-1 3 2-7 3 3-8 2 2-11 3 2-5 3\n1-2 \u00d7 12 4-9 3 3-9 3 3-2 4 4-6 3 3-7 3 3-1 4 4-3 3 3-5 3 2-11 4\n2-2 \u00d7 4 2-8 1 2-1 1 1-9 1 2-6 1 2-0 1 1-8 1 2-5 1 1-11 1 1-7 1\n2-2 \u00d7 6 4-0 1 3-2 2 2-8 2 3-9 1 3-0 2 2-7 2 3-7 1 2-10 2 2-5 2\n2-2 \u00d7 8 5-0 2 4-0 2 3-5 2 4-10 2 3-10 2 3-3 2 4-7 2 3-7 2 3-1 2\n2-2 \u00d7 10 6-0 2 4-9 2 4-0 2 5-8 2 4-6 2 3-10 3 5-5 2 4-3 2 3-8 3\n2-2 \u00d7 12 7-0 2 5-7 2 4-9 3 6-8 2 5-4 3 4-6 3 6-4 2 ..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:8",
+              "score": null,
+              "text": "\u0018\nAMERICAN WOOD COUNCIL\nFound Ation  A nCH or AG e\n110 MPH eXP osure  B W ind  Z one\n110\n2 Foundation Anchorage\n2.1  GenerAL LoAds\nThe house shall be anchored to the foundation system to resist the loads in Table 3 and the hold down \nrequirement in Section 4.3. For pile and girder foundation systems or pier and beam foundation systems that \nsupport the floor joists on top of the girder or beam, the Stemwall Foundation loads in Table 3 shall be used.  \nWhen the floor joists are hung on the sides of the girder or beam with proprietary joist hangers, the Slab-on-\nGrade loads in Table 3 shall be u..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "28",
+              "score": 0.3049,
+              "text": "2\n4-2 \u00d7 12 15-3 1 11-8 1 9-10 2 13-0 1 10-0 2 8-5 2 11-7 1 8-11 2 7-6 2\nRoof, ceiling and \none center-bearing \nfloor\n1-2 \u00d7 6 3-3 1 2-7 2 2-2 2 3-0 2 2-4 2 2-0 2 2-9 2 2-2 2 1-10 2\n1-2 \u00d7 8 4-1 2 3-3 2 2-9 2 3-9 2 3-0 2 2-6 3 3-6 2 2-9 2 2-4 3\n1-2 \u00d7 10 4-11 2 3-10 2 3-3 3 4-6 2 3-6 3 3-0 3 4-1 2 3-3 3 2-9 3\n1-2 \u00d7 12 5-9 2 4-6 3 3-10 3 5-3 2 4-2 3 3-6 3 4-10 3 3-10 3 3-3 4\n2-2 \u00d7 4 3-3 1 2-6 1 2-2 1 3-0 1 2-4 1 2-0 1 2-8 1 2-2 1 1-10 1\n2-2 \u00d7 6 4-10 1 3-9 1 3-3 2 4-5 1 3-6 2 3-0 2 4-1 1 3-3 2 2-9 2\n2-2 \u00d7 8 6-1 1 4-10 2 4-1 2 5-7 2 4-5 2 3-9 2 5-2 2 4-1 2 3-6 2\n2-2 \u00d7 10 7-3 2 5-8 2 4-10 2 6-8 2 5-3 ..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:17",
+              "score": null,
+              "text": "AMERICAN FOREST & PAPER ASSOCIATION\n1\u0018\n110\nGuide to Wood Constru Ction in Hi GH Wind Are As\n110 MPH eXP osure  B W ind  Z one\n4WALLs \nHeader Span (ft.) Minimum Header \nSize\nRequirements at Each End of Header\nNumber of  \nFull-Height Studs Uplift (lb.) Lateral (lb.)\nHeaders in Non-Loadbearing Walls and Window Sill Plates 1\n2 1 - 2x4 (flat) 1 60 132\n3 1 - 2x4 (flat) 2 90 198\n4 1 - 2x4 (flat) 2 120 264\n5 1 - 2x4 (flat) 3 150 330\n6 1 - 2x6 (flat) 3 180 396\n7 1 - 2x6 (flat) 3 210 462\n8 1 - 2x6 (flat) 3 240 528\n9 2 - 2x6 (flat) 3 270 594\n10 2 - 2x6 (flat) 4 300 660\n11 2 - 2x6 (flat) 4 330 726\n12 2 - ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "15",
+              "score": null,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 497\n2304.11 Heavy timber construction. Where a structure, por-\ntion thereof or individual struct ural elements are required by\nprovisions of this code to be of heavy timber, the building\nelements therein shall comply with the applicable provisions\nof Sections 2304.11.1 through 2304.11.4. Minimum dimen-\nsions of heavy timber shall comply with the applicable\nrequirements in Table 2304.11 based on roofs or floors sup-\nported and the configuration of each structural element, or in\nSections 2304.11.2 through 2304.11.4. Lumber decking shall\nbe in accordance wi..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:13",
+              "score": 0.3033,
+              "text": "AMERICAN FOREST & PAPER ASSOCIATION\n13\n110\nGuide to Wood Constru Ction in Hi GH Wind Are As\n110 MPH eXP osure  B W ind  Z one\n4WALLs \nn Stud Continuity. Studs shall be continuous \nbetween horizontal supports, including \nbut not limited to: headers, girders, \nfloor diaphragm assemblies, ceiling \ndiaphragm assemblies, and roof \ndiaphragm assemblies. Studs in \ngable endwalls adjacent to cathedral \nceilings shall be continuous from \nthe uppermost floor to the ceiling \ndiaphragm or to the roof diaphragm. \nn Bracing Gable End Walls. When attic floor \nor ceiling assemblies are used to brace gable \nen..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "complete",
+      "evaluation_completed_at": "2026-10-30T11:01:43.052556+00:00",
+      "evaluation_failed_reason": null,
+      "metrics": {
+        "turn": {
+          "turn_index": 2,
+          "round_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d-turn-0002",
+          "user_timestamp": "2026-10-30T10:57:15.910170+00:00",
+          "assistant_timestamp": "2026-10-30T10:57:18.130494+00:00",
+          "evaluated_at": "2026-10-30T11:01:43.052556+00:00",
+          "user_message": "3 stdts, 1 TA. We used miter saw, circ saw, tape, sqr, chalk ln.",
+          "assistant_response": "Got it! So you had three students and one TA working together. For the equipment and tools, you used a miter saw, circular saw, tape measure, square, and chalk line. \n\nWhat materials did you use for the task today?",
+          "candidate_count": 8,
+          "accepted_source_count": 0,
+          "source_refs": []
+        },
+        "retrieval_precision_proxy": {
+          "metric_name": "retrieval_precision_proxy@4",
+          "scored": true,
+          "score": 0.0,
+          "k": 4,
+          "candidate_count": 8,
+          "top_k_count": 4,
+          "relevant_count_in_top_k": 0,
+          "skip_reason": null
+        },
+        "precision_at_k": 0.0,
+        "faithfulness": {
+          "metric_name": "faithfulness",
+          "scored": false,
+          "skip_reason": "no_context",
+          "claims": [],
+          "claim_count": 0,
+          "per_judge_scores": {
+            "openai/gpt-4.1": null,
+            "google/gemini-2.5-flash": null,
+            "anthropic/claude-sonnet-4.5": null
+          },
+          "per_judge_supported_counts": {
+            "openai/gpt-4.1": 0,
+            "google/gemini-2.5-flash": 0,
+            "anthropic/claude-sonnet-4.5": 0
+          },
+          "per_judge_evaluable_counts": {
+            "openai/gpt-4.1": 0,
+            "google/gemini-2.5-flash": 0,
+            "anthropic/claude-sonnet-4.5": 0
+          },
+          "per_judge_error_counts": {
+            "openai/gpt-4.1": 0,
+            "google/gemini-2.5-flash": 0,
+            "anthropic/claude-sonnet-4.5": 0
+          },
+          "majority_vote_score": null,
+          "majority_supported_count": 0,
+          "majority_evaluable_claim_count": 0
+        },
+        "answer_relevance": {
+          "metric_name": "answer_relevance",
+          "scored": true,
+          "skip_reason": null,
+          "judge_votes": {
+            "openai/gpt-4.1": true,
+            "google/gemini-2.5-flash": true,
+            "anthropic/claude-sonnet-4.5": true
+          },
+          "judge_errors": {
+            "openai/gpt-4.1": false,
+            "google/gemini-2.5-flash": false,
+            "anthropic/claude-sonnet-4.5": false
+          },
+          "majority_relevant": true,
+          "majority_evaluable": true
+        }
+      },
+      "report_completion_after_turn": 0.6
+    },
+    {
+      "round_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d-turn-0003",
+      "turn_index": 3,
+      "user_message": "We used 2x4 studs, blocking pieces, and layout lumber for the openings. blade cntct risk, kickbk, chips/flyng dust. That came up while we were cut stds + blkg for int partitions, also laid out a few openings. Keep hands clear of the cut path.",
+      "user_timestamp": "2026-10-30T10:57:19.313647+00:00",
+      "assistant_response": "Thanks for the details! You used 2x4 studs, blocking pieces, and layout lumber for the openings. Regarding safety, you mentioned blade contact risk, kickback, and flying dust and chips as hazards. It's important that you kept hands clear of the cut path during these tasks.\n\nWith all that information, your report is now complete. You can download the report whenever you're ready. Is there anything else you need help with today?",
+      "assistant_timestamp": "2026-10-30T10:57:22.184366+00:00",
+      "retrieval": {
+        "query": "We used 2x4 studs, blocking pieces, and layout lumber for the openings. blade cntct risk, kickbk, chips/flyng dust. That came up while we were cut stds + blkg for int partitions, also laid out a few openings. Keep hands clear of the cut path.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "38",
+              "score": 0.5404,
+              "text": "WOOD\n520 2018 INTERNATIONAL BUILDING CODE \u00ae\n2308.5.5.2 Openings in interior bearing partitions.\nHeaders shall be provided over each opening in interior\nbearing partitions as required in Section 2308.5.5.1.\nThe spans in Table 2308.4.1.1(2) are permitted to be\nused. Wall studs shall support the ends of the header in\naccordance with Table 2308.4.1.1(1) or 2308.4.1.1(2),\nas applicable.\n2308.5.5.3 Openings in in terior nonbearing parti-\ntions. Openings in nonbearing partitions are permitted\nto be framed with single studs and headers. Each end of\na lintel or header shall have a bearing length of not..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "37",
+              "score": 0.475,
+              "text": "The top plate shall not be\nrequired over headers that are in the same plane and\nin line with the upper surface of the adjacent top\nplates and are tied to adjacent wall sections as\nrequired for the butt joint splice between adjacent\nsingle top plates.\nWhere bearing studs are spaced at 24-inch (610\nmm) intervals, top plates are less than two 2-inch by 6-\ninch (51 mm by 152 mm) or two 3-inch by 4-inch (76\nmm by 102 mm) members and the floor joists, floor\ntrusses or roof trusses that they support are spaced at\nmore than 16-inch (406 mm) intervals, such joists or\ntrusses shall bear within 5 inches ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "35",
+              "score": 0.5,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 517\n2308.4.4.1 Openings in floor diaphragms in Seismic\nDesign Categories B, C, D and E.  Openings in hori-\nzontal diaphragms in Seismic Design Categories B, C, D\nand E with a dimension that is greater than 4 feet (1219\nmm) shall be constructed with metal ties and blocking in\naccordance with this section and Figure 2308.4.4.1(1).\nMetal ties shall be not less than 0.058 inch [1.47 mm (16\ngalvanized gage)] in thickness by 1\n1/2 inches (38 mm) in\nwidth and shall have a yield stress not less than 33,000\npsi (227 Mpa). Blocking shall extend not less than the\nd..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "5",
+              "score": 0.4828,
+              "text": "Computations to deter-\nmine the required sizes of members shall be based on the net\ndimensions (actual sizes) and not nominal sizes.\n2304.3 Wall framing.  The framing of exterior and interior\nwalls shall be in accordance with  the provisions specified in\nSection 2308 unless a specific design is furnished.\n2304.3.1 Bottom plates. Studs shall have full bearing on a\n2-inch-thick (actual 1\n1/2-inch, 38 mm) or larger plate or sill\nhaving a width not less than equal to the width of the\nstuds.\n2304.3.2 Framing over openings. Headers, double joists,\ntrusses or other approved assemblies that are of ade..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "37",
+              "score": 0.5068,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 519\nStuds shall be continuous from a support at the sole\nplate to a support at the top plate to resist loads perpendic-\nular to the wall. The support shall be a foundation or floor,\nceiling or roof diaphragm or shall be designed in accor-\ndance with accepted engineering practice.\nException: Jack studs, trimmer studs and cripple studs at\nopenings in walls that comply with Table 2308.4.1.1(1)\nor 2308.4.1.1(2).\n2308.5.2 Framing details.  Studs shall be placed with\ntheir wide dimension perpendicular to the wall. Not less\nthan three studs shall be installed a..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": null,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": null,
+              "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "38",
+              "score": 0.4818,
+              "text": "Bored holes not greater than 60 percent of the\nstud width are permitted in nonbearing partitions or in any\nwall where each bored stud is doubled, provided that not\nmore than two such successive doubled studs are so bored.\nThe edge of a bored hole shall not be nearer than \n5/8 inch\n(15.9 mm) to the edge of the stud. Bored holes shall not be\nlocated at the same section of stud as a cut or notch.\n2308.5.11 Exterior wall sheathing.  Except where stucco\nconstruction that complies with Section 2510 is installed,\nthe outside of exterior walls, including gables, of enclosed\nbuildings shall be sheathed..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "complete",
+      "evaluation_completed_at": "2026-10-30T11:01:44.605207+00:00",
+      "evaluation_failed_reason": null,
+      "metrics": {
+        "turn": {
+          "turn_index": 3,
+          "round_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d-turn-0003",
+          "user_timestamp": "2026-10-30T10:57:19.313647+00:00",
+          "assistant_timestamp": "2026-10-30T10:57:22.184366+00:00",
+          "evaluated_at": "2026-10-30T11:01:44.605207+00:00",
+          "user_message": "We used 2x4 studs, blocking pieces, and layout lumber for the openings. blade cntct risk, kickbk, chips/flyng dust. That came up while we were cut stds + blkg for int partitions, also laid out a few openings. Keep hands clear of the cut path.",
+          "assistant_response": "Thanks for the details! You used 2x4 studs, blocking pieces, and layout lumber for the openings. Regarding safety, you mentioned blade contact risk, kickback, and flying dust and chips as hazards. It's important that you kept hands clear of the cut path during these tasks.\n\nWith all that information, your report is now complete. You can download the report whenever you're ready. Is there anything else you need help with today?",
+          "candidate_count": 8,
+          "accepted_source_count": 0,
+          "source_refs": []
+        },
+        "retrieval_precision_proxy": {
+          "metric_name": "retrieval_precision_proxy@4",
+          "scored": true,
+          "score": 0.0,
+          "k": 4,
+          "candidate_count": 8,
+          "top_k_count": 4,
+          "relevant_count_in_top_k": 0,
+          "skip_reason": null
+        },
+        "precision_at_k": 0.0,
+        "faithfulness": {
+          "metric_name": "faithfulness",
+          "scored": false,
+          "skip_reason": "no_context",
+          "claims": [],
+          "claim_count": 0,
+          "per_judge_scores": {
+            "openai/gpt-4.1": null,
+            "google/gemini-2.5-flash": null,
+            "anthropic/claude-sonnet-4.5": null
+          },
+          "per_judge_supported_counts": {
+            "openai/gpt-4.1": 0,
+            "google/gemini-2.5-flash": 0,
+            "anthropic/claude-sonnet-4.5": 0
+          },
+          "per_judge_evaluable_counts": {
+            "openai/gpt-4.1": 0,
+            "google/gemini-2.5-flash": 0,
+            "anthropic/claude-sonnet-4.5": 0
+          },
+          "per_judge_error_counts": {
+            "openai/gpt-4.1": 0,
+            "google/gemini-2.5-flash": 0,
+            "anthropic/claude-sonnet-4.5": 0
+          },
+          "majority_vote_score": null,
+          "majority_supported_count": 0,
+          "majority_evaluable_claim_count": 0
+        },
+        "answer_relevance": {
+          "metric_name": "answer_relevance",
+          "scored": true,
+          "skip_reason": null,
+          "judge_votes": {
+            "openai/gpt-4.1": true,
+            "google/gemini-2.5-flash": true,
+            "anthropic/claude-sonnet-4.5": true
+          },
+          "judge_errors": {
+            "openai/gpt-4.1": false,
+            "google/gemini-2.5-flash": false,
+            "anthropic/claude-sonnet-4.5": false
+          },
+          "majority_relevant": true,
+          "majority_evaluable": true
+        }
+      },
+      "report_completion_after_turn": 1.0
+    },
+    {
+      "round_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d-turn-0004",
+      "turn_index": 4,
+      "user_message": "blade cntct risk, kickbk, chips/flyng dust. That came up while we were cut stds + blkg for int partitions, also laid out a few openings. Keep hands clear of the cut path.",
+      "user_timestamp": "2026-10-30T10:57:23.411536+00:00",
+      "assistant_response": "Thanks for sharing the safety details again. It's great to hear that you were vigilant about the blade contact risk, kickback, and flying dust and chips, especially while cutting studs and blocking for the interior partitions. Keeping hands clear of the cut path is definitely crucial for safety.\n\nYour report is complete with all the necessary information. You can download it whenever you're ready. Let me know if there's anything else you need!",
+      "assistant_timestamp": "2026-10-30T10:57:25.598883+00:00",
+      "retrieval": {
+        "query": "blade cntct risk, kickbk, chips/flyng dust. That came up while we were cut stds + blkg for int partitions, also laid out a few openings. Keep hands clear of the cut path.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": 0.3946,
+              "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": 0.3738,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "1",
+              "score": 0.3835,
+              "text": "U. S. Department of Labor\nOccupational Safety and Health Administration\nDirectorate of Science, Technology & Medicine\nOffice of Science and Technology Assessment\nSHIB 11-17-2005\nSafety and Health Information Bulletin\nHazards of Manually Lifting Balloon Framed Walls\nPurpose\nThis Safety and Health Information Bulletin\nalerts employers and employees that manually raised\nballoon framed walls could become too heavy for\nemployees to hold and could collapse back onto the\nemployees.  From July 1999 through July 2004, 22\nballoon framed wall collapses were reported.  Four of\nthese accidents occurred in ..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": 0.3618,
+              "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "3",
+              "score": 0.3943,
+              "text": "3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "38",
+              "score": null,
+              "text": "WOOD\n520 2018 INTERNATIONAL BUILDING CODE \u00ae\n2308.5.5.2 Openings in interior bearing partitions.\nHeaders shall be provided over each opening in interior\nbearing partitions as required in Section 2308.5.5.1.\nThe spans in Table 2308.4.1.1(2) are permitted to be\nused. Wall studs shall support the ends of the header in\naccordance with Table 2308.4.1.1(1) or 2308.4.1.1(2),\nas applicable.\n2308.5.5.3 Openings in in terior nonbearing parti-\ntions. Openings in nonbearing partitions are permitted\nto be framed with single studs and headers. Each end of\na lintel or header shall have a bearing length of not..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": 0.3905,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n2018 INTERNATIONAL BUILDING CODE \u00ae 609\ndesigns, the roof and supporting structure of a covered\nwalkway are permitted to be constructed as follows:\n1. Footings shall be continuous 2-inch by 6-inch (51\nmm by 152 mm) members.\n2. Posts not less than 4 inches by 6 inches (102 mm by\n152 mm) shall be provided on both sides of the roof\nand spaced not more than 12 feet (3658 mm) on cen-\nter.\n3. Stringers not less than 4 inches by 12 inches (102\nmm by 305 mm) shall be placed on edge upon the\nposts.\n4. Joists resting on the stringers shall be not less than 2\ninches by 8 inc..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "73",
+              "score": null,
+              "text": "Stumps and roots shall be removed\nfrom the soil to a depth of not less than 12 inches (305 mm)\nbelow the surface of the ground in the area to be occupied by\nthe building. Wood forms that have been used in placing con-\ncrete, i\nf within the ground or between foundation sills and the\nground, shall be removed before a building is occupied or\nused for any purpose. Before completion, loose or casual\nwood shall be removed from direct contact with the ground\nunder the building.\n3304.1.1 Slope limits.  Slopes for permanent fill shall be\nnot steeper than one unit vertical in two units horizontal\n(50-pe..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "complete",
+      "evaluation_completed_at": "2026-10-30T11:01:46.460814+00:00",
+      "evaluation_failed_reason": null,
+      "metrics": {
+        "turn": {
+          "turn_index": 4,
+          "round_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d-turn-0004",
+          "user_timestamp": "2026-10-30T10:57:23.411536+00:00",
+          "assistant_timestamp": "2026-10-30T10:57:25.598883+00:00",
+          "evaluated_at": "2026-10-30T11:01:46.460814+00:00",
+          "user_message": "blade cntct risk, kickbk, chips/flyng dust. That came up while we were cut stds + blkg for int partitions, also laid out a few openings. Keep hands clear of the cut path.",
+          "assistant_response": "Thanks for sharing the safety details again. It's great to hear that you were vigilant about the blade contact risk, kickback, and flying dust and chips, especially while cutting studs and blocking for the interior partitions. Keeping hands clear of the cut path is definitely crucial for safety.\n\nYour report is complete with all the necessary information. You can download it whenever you're ready. Let me know if there's anything else you need!",
+          "candidate_count": 8,
+          "accepted_source_count": 0,
+          "source_refs": []
+        },
+        "retrieval_precision_proxy": {
+          "metric_name": "retrieval_precision_proxy@4",
+          "scored": true,
+          "score": 0.0,
+          "k": 4,
+          "candidate_count": 8,
+          "top_k_count": 4,
+          "relevant_count_in_top_k": 0,
+          "skip_reason": null
+        },
+        "precision_at_k": 0.0,
+        "faithfulness": {
+          "metric_name": "faithfulness",
+          "scored": false,
+          "skip_reason": "no_context",
+          "claims": [],
+          "claim_count": 0,
+          "per_judge_scores": {
+            "openai/gpt-4.1": null,
+            "google/gemini-2.5-flash": null,
+            "anthropic/claude-sonnet-4.5": null
+          },
+          "per_judge_supported_counts": {
+            "openai/gpt-4.1": 0,
+            "google/gemini-2.5-flash": 0,
+            "anthropic/claude-sonnet-4.5": 0
+          },
+          "per_judge_evaluable_counts": {
+            "openai/gpt-4.1": 0,
+            "google/gemini-2.5-flash": 0,
+            "anthropic/claude-sonnet-4.5": 0
+          },
+          "per_judge_error_counts": {
+            "openai/gpt-4.1": 0,
+            "google/gemini-2.5-flash": 0,
+            "anthropic/claude-sonnet-4.5": 0
+          },
+          "majority_vote_score": null,
+          "majority_supported_count": 0,
+          "majority_evaluable_claim_count": 0
+        },
+        "answer_relevance": {
+          "metric_name": "answer_relevance",
+          "scored": true,
+          "skip_reason": null,
+          "judge_votes": {
+            "openai/gpt-4.1": true,
+            "google/gemini-2.5-flash": true,
+            "anthropic/claude-sonnet-4.5": true
+          },
+          "judge_errors": {
+            "openai/gpt-4.1": false,
+            "google/gemini-2.5-flash": false,
+            "anthropic/claude-sonnet-4.5": false
+          },
+          "majority_relevant": true,
+          "majority_evaluable": true
+        }
+      },
+      "report_completion_after_turn": 1.0
+    }
+  ],
+  "report_data": {
+    "activity": {
+      "task_type": {
+        "label": "Task Type",
+        "value": "Most of the cuts made and finished the layout for the next partition run.",
+        "filled": true
+      },
+      "workforce": {
+        "label": "Workforce",
+        "value": "3 stdts, 1 TA",
+        "filled": true
+      },
+      "materials": {
+        "label": "Materials",
+        "value": "2x4 studs, blocking pieces, layout lumber for the openings",
+        "filled": true
+      },
+      "equipment_and_tools": {
+        "label": "Equipment & Tools",
+        "value": "miter saw, circular saw, tape measure, square, chalk line",
+        "filled": true
+      }
+    },
+    "safety": {
+      "hazard": {
+        "label": "Hazard",
+        "value": "blade contact risk, kickback, flying dust and chips, keep hands clear of the cut path",
+        "filled": true
+      }
+    }
+  },
+  "completion": 1.0,
+  "metrics_history": [
+    {
+      "turn": {
+        "turn_index": 1,
+        "round_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d-turn-0001",
+        "user_timestamp": "2026-10-30T10:57:12.762987+00:00",
+        "assistant_timestamp": "2026-10-30T10:57:15.048440+00:00",
+        "evaluated_at": "2026-10-30T11:01:41.339948+00:00",
+        "user_message": "We got most of the cuts made and finished the layout for the next partition run before the end of the day.",
+        "assistant_response": "Great progress on the cuts and layout for the partition run! Now, let's talk about the team. How many people were involved in today's work, and what roles did they have?",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_refs": []
+      },
+      "retrieval_precision_proxy": {
+        "metric_name": "retrieval_precision_proxy@4",
+        "scored": true,
+        "score": 0.0,
+        "k": 4,
+        "candidate_count": 8,
+        "top_k_count": 4,
+        "relevant_count_in_top_k": 0,
+        "skip_reason": null
+      },
+      "precision_at_k": 0.0,
+      "faithfulness": {
+        "metric_name": "faithfulness",
+        "scored": false,
+        "skip_reason": "no_context",
+        "claims": [],
+        "claim_count": 0,
+        "per_judge_scores": {
+          "openai/gpt-4.1": null,
+          "google/gemini-2.5-flash": null,
+          "anthropic/claude-sonnet-4.5": null
+        },
+        "per_judge_supported_counts": {
+          "openai/gpt-4.1": 0,
+          "google/gemini-2.5-flash": 0,
+          "anthropic/claude-sonnet-4.5": 0
+        },
+        "per_judge_evaluable_counts": {
+          "openai/gpt-4.1": 0,
+          "google/gemini-2.5-flash": 0,
+          "anthropic/claude-sonnet-4.5": 0
+        },
+        "per_judge_error_counts": {
+          "openai/gpt-4.1": 0,
+          "google/gemini-2.5-flash": 0,
+          "anthropic/claude-sonnet-4.5": 0
+        },
+        "majority_vote_score": null,
+        "majority_supported_count": 0,
+        "majority_evaluable_claim_count": 0
+      },
+      "answer_relevance": {
+        "metric_name": "answer_relevance",
+        "scored": true,
+        "skip_reason": null,
+        "judge_votes": {
+          "openai/gpt-4.1": true,
+          "google/gemini-2.5-flash": true,
+          "anthropic/claude-sonnet-4.5": true
+        },
+        "judge_errors": {
+          "openai/gpt-4.1": false,
+          "google/gemini-2.5-flash": false,
+          "anthropic/claude-sonnet-4.5": false
+        },
+        "majority_relevant": true,
+        "majority_evaluable": true
+      }
+    },
+    {
+      "turn": {
+        "turn_index": 2,
+        "round_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d-turn-0002",
+        "user_timestamp": "2026-10-30T10:57:15.910170+00:00",
+        "assistant_timestamp": "2026-10-30T10:57:18.130494+00:00",
+        "evaluated_at": "2026-10-30T11:01:43.052556+00:00",
+        "user_message": "3 stdts, 1 TA. We used miter saw, circ saw, tape, sqr, chalk ln.",
+        "assistant_response": "Got it! So you had three students and one TA working together. For the equipment and tools, you used a miter saw, circular saw, tape measure, square, and chalk line. \n\nWhat materials did you use for the task today?",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_refs": []
+      },
+      "retrieval_precision_proxy": {
+        "metric_name": "retrieval_precision_proxy@4",
+        "scored": true,
+        "score": 0.0,
+        "k": 4,
+        "candidate_count": 8,
+        "top_k_count": 4,
+        "relevant_count_in_top_k": 0,
+        "skip_reason": null
+      },
+      "precision_at_k": 0.0,
+      "faithfulness": {
+        "metric_name": "faithfulness",
+        "scored": false,
+        "skip_reason": "no_context",
+        "claims": [],
+        "claim_count": 0,
+        "per_judge_scores": {
+          "openai/gpt-4.1": null,
+          "google/gemini-2.5-flash": null,
+          "anthropic/claude-sonnet-4.5": null
+        },
+        "per_judge_supported_counts": {
+          "openai/gpt-4.1": 0,
+          "google/gemini-2.5-flash": 0,
+          "anthropic/claude-sonnet-4.5": 0
+        },
+        "per_judge_evaluable_counts": {
+          "openai/gpt-4.1": 0,
+          "google/gemini-2.5-flash": 0,
+          "anthropic/claude-sonnet-4.5": 0
+        },
+        "per_judge_error_counts": {
+          "openai/gpt-4.1": 0,
+          "google/gemini-2.5-flash": 0,
+          "anthropic/claude-sonnet-4.5": 0
+        },
+        "majority_vote_score": null,
+        "majority_supported_count": 0,
+        "majority_evaluable_claim_count": 0
+      },
+      "answer_relevance": {
+        "metric_name": "answer_relevance",
+        "scored": true,
+        "skip_reason": null,
+        "judge_votes": {
+          "openai/gpt-4.1": true,
+          "google/gemini-2.5-flash": true,
+          "anthropic/claude-sonnet-4.5": true
+        },
+        "judge_errors": {
+          "openai/gpt-4.1": false,
+          "google/gemini-2.5-flash": false,
+          "anthropic/claude-sonnet-4.5": false
+        },
+        "majority_relevant": true,
+        "majority_evaluable": true
+      }
+    },
+    {
+      "turn": {
+        "turn_index": 3,
+        "round_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d-turn-0003",
+        "user_timestamp": "2026-10-30T10:57:19.313647+00:00",
+        "assistant_timestamp": "2026-10-30T10:57:22.184366+00:00",
+        "evaluated_at": "2026-10-30T11:01:44.605207+00:00",
+        "user_message": "We used 2x4 studs, blocking pieces, and layout lumber for the openings. blade cntct risk, kickbk, chips/flyng dust. That came up while we were cut stds + blkg for int partitions, also laid out a few openings. Keep hands clear of the cut path.",
+        "assistant_response": "Thanks for the details! You used 2x4 studs, blocking pieces, and layout lumber for the openings. Regarding safety, you mentioned blade contact risk, kickback, and flying dust and chips as hazards. It's important that you kept hands clear of the cut path during these tasks.\n\nWith all that information, your report is now complete. You can download the report whenever you're ready. Is there anything else you need help with today?",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_refs": []
+      },
+      "retrieval_precision_proxy": {
+        "metric_name": "retrieval_precision_proxy@4",
+        "scored": true,
+        "score": 0.0,
+        "k": 4,
+        "candidate_count": 8,
+        "top_k_count": 4,
+        "relevant_count_in_top_k": 0,
+        "skip_reason": null
+      },
+      "precision_at_k": 0.0,
+      "faithfulness": {
+        "metric_name": "faithfulness",
+        "scored": false,
+        "skip_reason": "no_context",
+        "claims": [],
+        "claim_count": 0,
+        "per_judge_scores": {
+          "openai/gpt-4.1": null,
+          "google/gemini-2.5-flash": null,
+          "anthropic/claude-sonnet-4.5": null
+        },
+        "per_judge_supported_counts": {
+          "openai/gpt-4.1": 0,
+          "google/gemini-2.5-flash": 0,
+          "anthropic/claude-sonnet-4.5": 0
+        },
+        "per_judge_evaluable_counts": {
+          "openai/gpt-4.1": 0,
+          "google/gemini-2.5-flash": 0,
+          "anthropic/claude-sonnet-4.5": 0
+        },
+        "per_judge_error_counts": {
+          "openai/gpt-4.1": 0,
+          "google/gemini-2.5-flash": 0,
+          "anthropic/claude-sonnet-4.5": 0
+        },
+        "majority_vote_score": null,
+        "majority_supported_count": 0,
+        "majority_evaluable_claim_count": 0
+      },
+      "answer_relevance": {
+        "metric_name": "answer_relevance",
+        "scored": true,
+        "skip_reason": null,
+        "judge_votes": {
+          "openai/gpt-4.1": true,
+          "google/gemini-2.5-flash": true,
+          "anthropic/claude-sonnet-4.5": true
+        },
+        "judge_errors": {
+          "openai/gpt-4.1": false,
+          "google/gemini-2.5-flash": false,
+          "anthropic/claude-sonnet-4.5": false
+        },
+        "majority_relevant": true,
+        "majority_evaluable": true
+      }
+    },
+    {
+      "turn": {
+        "turn_index": 4,
+        "round_id": "26a77bbc-1110-48db-bad0-9a9a9f920f5d-turn-0004",
+        "user_timestamp": "2026-10-30T10:57:23.411536+00:00",
+        "assistant_timestamp": "2026-10-30T10:57:25.598883+00:00",
+        "evaluated_at": "2026-10-30T11:01:46.460814+00:00",
+        "user_message": "blade cntct risk, kickbk, chips/flyng dust. That came up while we were cut stds + blkg for int partitions, also laid out a few openings. Keep hands clear of the cut path.",
+        "assistant_response": "Thanks for sharing the safety details again. It's great to hear that you were vigilant about the blade contact risk, kickback, and flying dust and chips, especially while cutting studs and blocking for the interior partitions. Keeping hands clear of the cut path is definitely crucial for safety.\n\nYour report is complete with all the necessary information. You can download it whenever you're ready. Let me know if there's anything else you need!",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_refs": []
+      },
+      "retrieval_precision_proxy": {
+        "metric_name": "retrieval_precision_proxy@4",
+        "scored": true,
+        "score": 0.0,
+        "k": 4,
+        "candidate_count": 8,
+        "top_k_count": 4,
+        "relevant_count_in_top_k": 0,
+        "skip_reason": null
+      },
+      "precision_at_k": 0.0,
+      "faithfulness": {
+        "metric_name": "faithfulness",
+        "scored": false,
+        "skip_reason": "no_context",
+        "claims": [],
+        "claim_count": 0,
+        "per_judge_scores": {
+          "openai/gpt-4.1": null,
+          "google/gemini-2.5-flash": null,
+          "anthropic/claude-sonnet-4.5": null
+        },
+        "per_judge_supported_counts": {
+          "openai/gpt-4.1": 0,
+          "google/gemini-2.5-flash": 0,
+          "anthropic/claude-sonnet-4.5": 0
+        },
+        "per_judge_evaluable_counts": {
+          "openai/gpt-4.1": 0,
+          "google/gemini-2.5-flash": 0,
+          "anthropic/claude-sonnet-4.5": 0
+        },
+        "per_judge_error_counts": {
+          "openai/gpt-4.1": 0,
+          "google/gemini-2.5-flash": 0,
+          "anthropic/claude-sonnet-4.5": 0
+        },
+        "majority_vote_score": null,
+        "majority_supported_count": 0,
+        "majority_evaluable_claim_count": 0
+      },
+      "answer_relevance": {
+        "metric_name": "answer_relevance",
+        "scored": true,
+        "skip_reason": null,
+        "judge_votes": {
+          "openai/gpt-4.1": true,
+          "google/gemini-2.5-flash": true,
+          "anthropic/claude-sonnet-4.5": true
+        },
+        "judge_errors": {
+          "openai/gpt-4.1": false,
+          "google/gemini-2.5-flash": false,
+          "anthropic/claude-sonnet-4.5": false
+        },
+        "majority_relevant": true,
+        "majority_evaluable": true
+      }
+    }
+  ],
+  "aggregated_metrics": {
+    "retrieval_precision_proxy": {
+      "mean": 0.0,
+      "n_scored": 4,
+      "n_skipped": 0,
+      "k": 4,
+      "skip_reason_counts": {}
+    },
+    "faithfulness": {
+      "judge_models": [
+        "openai/gpt-4.1",
+        "google/gemini-2.5-flash",
+        "anthropic/claude-sonnet-4.5"
+      ],
+      "per_judge_mean": {
+        "openai/gpt-4.1": null,
+        "google/gemini-2.5-flash": null,
+        "anthropic/claude-sonnet-4.5": null
+      },
+      "majority_vote_mean": null,
+      "pairwise_raw_agreement": {
+        "openai/gpt-4.1 vs google/gemini-2.5-flash": null,
+        "openai/gpt-4.1 vs anthropic/claude-sonnet-4.5": null,
+        "google/gemini-2.5-flash vs anthropic/claude-sonnet-4.5": null
+      },
+      "pairwise_compared_count": {
+        "openai/gpt-4.1 vs google/gemini-2.5-flash": 0,
+        "openai/gpt-4.1 vs anthropic/claude-sonnet-4.5": 0,
+        "google/gemini-2.5-flash vs anthropic/claude-sonnet-4.5": 0
+      },
+      "n_turns": 0,
+      "n_skipped": 4,
+      "n_claims": 0,
+      "per_judge_error_count": {
+        "openai/gpt-4.1": 0,
+        "google/gemini-2.5-flash": 0,
+        "anthropic/claude-sonnet-4.5": 0
+      },
+      "skip_reason_counts": {
+        "no_context": 4
+      }
+    },
+    "answer_relevance": {
+      "judge_models": [
+        "openai/gpt-4.1",
+        "google/gemini-2.5-flash",
+        "anthropic/claude-sonnet-4.5"
+      ],
+      "per_judge_mean": {
+        "openai/gpt-4.1": 1.0,
+        "google/gemini-2.5-flash": 1.0,
+        "anthropic/claude-sonnet-4.5": 1.0
+      },
+      "majority_vote_mean": 1.0,
+      "pairwise_raw_agreement": {
+        "openai/gpt-4.1 vs google/gemini-2.5-flash": 1.0,
+        "openai/gpt-4.1 vs anthropic/claude-sonnet-4.5": 1.0,
+        "google/gemini-2.5-flash vs anthropic/claude-sonnet-4.5": 1.0
+      },
+      "pairwise_compared_count": {
+        "openai/gpt-4.1 vs google/gemini-2.5-flash": 4,
+        "openai/gpt-4.1 vs anthropic/claude-sonnet-4.5": 4,
+        "google/gemini-2.5-flash vs anthropic/claude-sonnet-4.5": 4
+      },
+      "n_turns": 4,
+      "per_judge_error_count": {
+        "openai/gpt-4.1": 0,
+        "google/gemini-2.5-flash": 0,
+        "anthropic/claude-sonnet-4.5": 0
+      }
+    },
+    "precision_at_k": {
+      "mean": 0.0,
+      "n": 4
+    }
+  },
+  "replay": {
+    "source_file": "2026-08-10_15-46-26_26a77bbc.json",
+    "source_dir": "C:\\dev\\auto-report\\worker_report_generation\\backend\\session_exports",
+    "source_saved_at": "2026-08-11T10:03:51.123432+00:00",
+    "replayed_at": "2026-10-30T10:57:26.797628+00:00",
+    "misaligned_turns": [],
+    "alignment_check": "question sentences, last to first"
+  }
+}

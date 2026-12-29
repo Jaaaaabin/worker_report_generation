@@ -2,9 +2,9 @@
 
 Independent from the chat pipeline: computes a retrieval precision proxy from
 the saved retrieval snapshot, Faithfulness, and Answer Relevance. Faithfulness
-and Answer Relevance are judged by three separate model families routed through
-OpenRouter, then aggregated with majority-vote and pairwise agreement
-statistics.
+and Answer Relevance are judged by a six-model panel (two models from each of
+three families) routed through OpenRouter, then aggregated with majority-vote
+and pairwise agreement statistics.
 
 The normal workflow is offline: eval_exports.py reads saved session exports and
 rewrites them with per-turn metrics plus aggregate summaries. The async helper
@@ -26,15 +26,44 @@ from tenacity import retry, stop_after_attempt, wait_random_exponential
 # instruction following because every Faithfulness turn depends on it.
 CLAIM_DECOMPOSITION_MODEL = "openai/gpt-4.1-mini"
 
+# Key parameter: what the claim decomposer sees.
+# - "with_user_turns": the user's messages so far are shown, so facts the
+#   user stated (and recaps of them) are not counted as claims.
+# - "response_only": legacy behavior; the decomposer sees only the response.
+CLAIM_EXTRACTION_MODE = os.environ.get("EVAL_CLAIM_EXTRACTION_MODE", "with_user_turns")
+if CLAIM_EXTRACTION_MODE not in ("with_user_turns", "response_only"):
+    raise ValueError(f"Unknown EVAL_CLAIM_EXTRACTION_MODE: {CLAIM_EXTRACTION_MODE!r}")
+
 # Judge panel. Use exact OpenRouter slugs so exports and figures match the
 # actual routed models. Keep these on chat-completions-compatible models that
 # return explicit text answers for the binary judge path. Order matters for
-# stable reporting and pair labels.
+# stable reporting and pair labels. Two models per family: one established,
+# one recent.
 JUDGE_MODELS = [
-    "openai/gpt-4.1",
+    "openai/gpt-4.1-mini",
+    "openai/gpt-5.6-luna",
     "google/gemini-2.5-flash",
-    "anthropic/claude-sonnet-4.5",
+    "google/gemini-3.8-flash",
+    "anthropic/claude-haiku-5.5",
+    "anthropic/claude-sonnet-5.5",
 ]
+
+# Per-judge request overrides. Rule: each judge runs at the lowest reasoning
+# setting it allows. Reasoning that spends the 4-token cap returns an empty
+# answer, so models that can turn it off do; models where reasoning is
+# mandatory get low effort and room to finish.
+_REASONING_OFF = {"extra_body": {"reasoning": {"effort": "none"}}}
+_REASONING_LOW = {"max_tokens": 1000, "extra_body": {"reasoning": {"effort": "low"}}}
+JUDGE_CALL_OVERRIDES = {
+    "openai/gpt-5.6-luna": _REASONING_OFF,
+    "google/gemini-3.8-flash": _REASONING_LOW,
+    "anthropic/claude-haiku-5.5": _REASONING_OFF,
+    "anthropic/claude-sonnet-5.5": _REASONING_LOW,
+}
+
+# Majority rule: a claim/turn is positive only with more than half of the
+# available votes. With six judges a 3-3 tie therefore counts as negative.
+MAJORITY_RULE = "strict_majority_ties_negative"
 
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
 
@@ -122,7 +151,10 @@ def get_evaluation_config() -> dict:
     """Expose the active evaluation knobs for export, plotting, and audit."""
     return {
         "claim_decomposition_model": CLAIM_DECOMPOSITION_MODEL,
+        "claim_extraction_mode": CLAIM_EXTRACTION_MODE,
         "judge_models": _judge_models(),
+        "judge_call_overrides": JUDGE_CALL_OVERRIDES,
+        "majority_rule": MAJORITY_RULE,
         "openrouter_base_url": OPENROUTER_BASE_URL,
         "retrieval_precision_k": _resolved_retrieval_k(),
         "executor_max_workers": _EXECUTOR_MAX_WORKERS,
@@ -213,6 +245,26 @@ Return ONLY a JSON array of strings, nothing else.
 Response:
 {response}"""
 
+DECOMPOSE_CLAIMS_WITH_USER_PROMPT = """\
+Extract the factual claims from the assistant response that are presented \
+as facts (e.g. safety guidance, code requirements, technical statements).
+
+Do NOT extract:
+- Questions the assistant is asking the user
+- Facts the user already stated in their messages below, including \
+acknowledgments, restatements, and summaries of what the user reported
+- Greetings, filler, or meta-commentary about the conversation
+
+If the response contains no such factual claims, return an empty array.
+
+Return ONLY a JSON array of strings, nothing else.
+
+User's messages so far:
+{user_messages}
+
+Assistant response:
+{response}"""
+
 VERIFY_CLAIM_PROMPT = """\
 Is this claim supported by the context below?
 
@@ -247,16 +299,18 @@ Reply with ONLY "yes" or "no"."""
 
 
 @retry(wait=wait_random_exponential(min=1, max=30), stop=stop_after_attempt(3))
-def _decompose_claims(response: str) -> list[str]:
+def _decompose_claims(response: str, user_messages: list[str] | None = None) -> list[str]:
     client = _get_openrouter_client()
+    if CLAIM_EXTRACTION_MODE == "with_user_turns":
+        prompt = DECOMPOSE_CLAIMS_WITH_USER_PROMPT.format(
+            user_messages="\n".join(f"- {message}" for message in user_messages or []) or "(none)",
+            response=response,
+        )
+    else:
+        prompt = DECOMPOSE_CLAIMS_PROMPT.format(response=response)
     result = client.chat.completions.create(
         model=CLAIM_DECOMPOSITION_MODEL,
-        messages=[
-            {
-                "role": "user",
-                "content": DECOMPOSE_CLAIMS_PROMPT.format(response=response),
-            }
-        ],
+        messages=[{"role": "user", "content": prompt}],
         temperature=0,
         max_tokens=500,
     )
@@ -266,10 +320,11 @@ def _decompose_claims(response: str) -> list[str]:
         if text.startswith("json"):
             text = text[4:]
         text = text.strip()
-    try:
-        claims = json.loads(text)
-    except json.JSONDecodeError:
-        return []
+    # Unparseable output raises, so it is recorded as judge_error rather than
+    # being mistaken for a response with no claims.
+    claims = json.loads(text)
+    if not isinstance(claims, list):
+        raise ValueError(f"Claim decomposition returned {type(claims).__name__}, not a list")
     return [claim.strip() for claim in claims if isinstance(claim, str) and claim.strip()]
 
 
@@ -294,11 +349,11 @@ def _available_votes(vote_map: dict[str, bool], error_map: dict[str, bool]) -> l
 def _judge_yes_no(model: str, prompt: str) -> bool:
     """Generic binary judge call routed through OpenRouter."""
     client = _get_openrouter_client()
+    request = {"temperature": 0, "max_tokens": 4, **JUDGE_CALL_OVERRIDES.get(model, {})}
     result = client.chat.completions.create(
         model=model,
         messages=[{"role": "user", "content": prompt}],
-        temperature=0,
-        max_tokens=4,
+        **request,
     )
     answer = _message_text(result.choices[0].message.content).strip().lower()
     match = re.match(r"^(yes|no)\b", answer)
@@ -311,7 +366,9 @@ def _judge_yes_no(model: str, prompt: str) -> bool:
     return match.group(1) == "yes"
 
 
-def compute_faithfulness(response: str, context: str) -> dict:
+def compute_faithfulness(
+    response: str, context: str, user_messages: list[str] | None = None
+) -> dict:
     """Claim-level support against retrieved context, judged by a model panel."""
     judge_models = _judge_models()
     base_payload = {
@@ -333,7 +390,7 @@ def compute_faithfulness(response: str, context: str) -> dict:
         return {**base_payload, "skip_reason": "no_context"}
 
     try:
-        claims = _decompose_claims(response)
+        claims = _decompose_claims(response, user_messages)
     except Exception:
         return {**base_payload, "skip_reason": "judge_error"}
 
@@ -460,7 +517,9 @@ def _evaluate_turn(
     response: str,
     rag_result: dict,
     turn_meta: dict | None = None,
+    user_messages: list[str] | None = None,
 ) -> dict:
+    """Score one turn. user_messages: the user's messages up to and including this turn."""
     candidates = rag_result.get("candidates", [])
     relevance = rag_result.get("relevance", [])
     context = rag_result.get("context", "")
@@ -491,7 +550,9 @@ def _evaluate_turn(
         },
         "retrieval_precision_proxy": retrieval_precision_proxy,
         "precision_at_k": retrieval_precision_proxy["score"],
-        "faithfulness": compute_faithfulness(response, context),
+        "faithfulness": compute_faithfulness(
+            response, context, user_messages if user_messages is not None else [user_message]
+        ),
         "answer_relevance": compute_answer_relevance(user_message, response),
     }
 
@@ -677,13 +738,14 @@ def _collect_judge_models(
     faithfulness_entries: list[dict],
     answer_relevance_entries: list[dict],
 ) -> list[str]:
-    """Union of judge models observed in the records, preserving panel order."""
+    """Judge models observed in the records, in the order they were saved.
+
+    Only observed models are listed, so results from an earlier panel are not
+    padded with the current panel's judges. Falls back to the current panel
+    when the records contain no judge votes.
+    """
     observed: set[str] = set()
     ordered: list[str] = []
-
-    for model in _judge_models():
-        ordered.append(model)
-        observed.add(model)
 
     for entry in faithfulness_entries:
         for model in entry.get("per_judge_scores", {}):
@@ -702,7 +764,7 @@ def _collect_judge_models(
                 ordered.append(model)
                 observed.add(model)
 
-    return ordered
+    return ordered or _judge_models()
 
 
 def aggregate(metrics_history: list[dict]) -> dict:

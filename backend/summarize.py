@@ -438,7 +438,7 @@ def _render_figures(summary: dict, sessions: list[dict], figure_dir: str) -> lis
     return figure_paths
 
 
-def summarize(export_dir: str = EXPORT_DIR) -> dict:
+def summarize(export_dir: str = EXPORT_DIR, result_dir: str = RESULT_DIR) -> dict:
     sessions = load_all_sessions(export_dir)
 
     combined_metrics_history = []
@@ -454,8 +454,8 @@ def summarize(export_dir: str = EXPORT_DIR) -> dict:
     ]
     pooled_metrics = evaluator.aggregate(combined_metrics_history)
     evaluation_config = _study_eval_config(sessions)
-    os.makedirs(RESULT_DIR, exist_ok=True)
-    figure_dir = os.path.join(RESULT_DIR, FIGURE_DIRNAME)
+    os.makedirs(result_dir, exist_ok=True)
+    figure_dir = os.path.join(result_dir, FIGURE_DIRNAME)
 
     summary = {
         "n_sessions": len(sessions),
@@ -467,7 +467,7 @@ def summarize(export_dir: str = EXPORT_DIR) -> dict:
         "pooled_metrics": pooled_metrics,
         "evaluation_config": evaluation_config,
         "schema_versions": _count_schema_versions(sessions),
-        "result_dir": RESULT_DIR,
+        "result_dir": result_dir,
         "figure_generation_status": "generated",
         "figure_paths": [],
         "per_session": [
@@ -501,13 +501,20 @@ def main():
         help="Directory of session export JSON files",
     )
     parser.add_argument(
+        "--result-dir",
+        default=RESULT_DIR,
+        help="Directory for figures and the default summary JSON (keeps res/ untouched for other runs)",
+    )
+    parser.add_argument(
         "--out",
-        default=os.path.join(RESULT_DIR, DEFAULT_SUMMARY_FILENAME),
-        help="Path to write the full summary as JSON",
+        default=None,
+        help="Path to write the full summary as JSON (default: <result-dir>/study_summary.json)",
     )
     args = parser.parse_args()
+    if args.out is None:
+        args.out = os.path.join(args.result_dir, DEFAULT_SUMMARY_FILENAME)
 
-    result = summarize(args.dir)
+    result = summarize(args.dir, args.result_dir)
 
     print(f"Sessions found: {result['n_sessions']}")
     print(f"Conversation rounds saved: {result['n_rounds_total']}")

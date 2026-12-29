@@ -1,10 +1,12 @@
 import copy
+import hashlib
 import json
 import uuid
 from datetime import datetime, timezone
 
-from openai import OpenAI
 from tenacity import retry, stop_after_attempt, wait_random_exponential
+
+import llm_client
 
 from rag_engine import get_retrieval_config, query_rag
 
@@ -14,7 +16,10 @@ LLM_MODEL = "gpt-4o"
 def get_collection_config() -> dict:
     """Stable collection-time config saved with each exported session."""
     return {
+        "llm_provider": llm_client.provider(),
         "chat_model": LLM_MODEL,
+        # Short hash so result sets can be traced to the exact chat prompt.
+        "system_prompt_sha256": hashlib.sha256(SYSTEM_PROMPT.encode("utf-8")).hexdigest()[:12],
         "retrieval": get_retrieval_config(),
     }
 
@@ -70,7 +75,8 @@ Your job is to help workers and students create their daily activity report thro
 - Be conversational and natural. Do not list all questions at once.
 - Start by asking about today's main activity/task.
 - Follow up naturally based on their responses, one topic at a time.
-- When safety-related topics come up, weave in relevant educational information from the provided reference documents.
+- When safety-related topics come up and the reference documents below cover them, share one or two relevant points from the documents and name the document.
+- Do not add safety or technical guidance that is not in the reference documents. If they do not cover the topic, acknowledge what the user said and move on.
 - After covering one section, move on to the next unfilled one.
 - Acknowledge their input before asking the next question.
 - If they provide info for multiple fields at once, acknowledge all of it.
@@ -316,7 +322,7 @@ class Session:
 class ConversationManager:
     def __init__(self, rag_retriever):
         self.retriever = rag_retriever
-        self.client = OpenAI()
+        self.client = llm_client.make_client()
         self.sessions = {}
 
     def create_session(self):
@@ -334,9 +340,9 @@ class ConversationManager:
     @retry(wait=wait_random_exponential(min=1, max=60), stop=stop_after_attempt(6))
     def _chat(self, messages, temperature=0.7):
         completion = self.client.chat.completions.create(
-            model=LLM_MODEL,
             messages=messages,
             temperature=temperature,
+            **llm_client.chat_kwargs(LLM_MODEL),
         )
         return completion.choices[0].message.content
 
@@ -465,11 +471,11 @@ class ConversationManager:
         rag_result = query_rag(self.retriever, query)
 
         labeled = []
-        for src in rag_result.get("sources", []):
+        for src, text in zip(rag_result.get("sources", []), rag_result.get("source_texts", [])):
             name = self._clean_source_name(src.get("file_name"))
             page = src.get("page_label")
             header = f"[Source: {name}{', p.' + str(page) if page else ''}]"
-            labeled.append(f"{header}\n{src.get('text', '')}")
+            labeled.append(f"{header}\n{text}")
         rag_context = (
             "\n\n---\n\n".join(labeled) if labeled else "No reference documents found."
         )

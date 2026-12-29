@@ -1,0 +1,487 @@
+{
+  "session_id": "49d19d7b-a316-41c6-bc30-386abb2948b3",
+  "saved_at": "2026-10-30T12:37:34.855616+00:00",
+  "metrics_schema_version": "4.0",
+  "collection_config": {
+    "chat_model": "gpt-4o",
+    "system_prompt_sha256": "380c05a2285d",
+    "retrieval": {
+      "retrieval_relevance_judge_model": "gpt-4o",
+      "embedding_model": "text-embedding-3-large",
+      "dense_top_k": 10,
+      "bm25_top_k": 10,
+      "candidate_pool": 8,
+      "max_results": 4,
+      "context_text": "full_chunk",
+      "snippet_chars": 600
+    }
+  },
+  "evaluation": {
+    "status": "not_run",
+    "evaluated_at": null,
+    "config": null,
+    "turns_evaluated": 0,
+    "artifact_source": null
+  },
+  "evaluation_config": null,
+  "conversation_history": [
+    {
+      "message_id": "9d76d12d-1bdf-4d9b-a91a-6b9f1993f9c2",
+      "role": "assistant",
+      "content": "Hi there! I'm your Daily Report Assistant. I'll help you put together today's daily activity report through a quick conversation.\n\nLet's get started. What task or activity did you work on today?",
+      "timestamp": "2026-10-30T12:37:20.420133+00:00",
+      "turn_index": 0,
+      "phase": "initial_prompt"
+    },
+    {
+      "message_id": "d4f9fbac-bb6a-440e-93b4-5578af0f6aa3",
+      "role": "user",
+      "content": "Cleared the main work area, staged leftover material, and completed most of the cleanup.",
+      "timestamp": "2026-10-30T12:37:20.420133+00:00",
+      "turn_index": 1,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "5e6cc243-bf64-4ab1-a1e7-6af24df40413",
+      "role": "assistant",
+      "content": "Great! It sounds like you were focused on clearing and organizing the workspace. Was this task started today, or was it already in progress? And did you manage to complete the cleanup?",
+      "timestamp": "2026-10-30T12:37:22.756418+00:00",
+      "turn_index": 1,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "11e13e84-9f0c-4df2-a151-111e05476cd5",
+      "role": "user",
+      "content": "Three students and one TA. We used Brooms, carts, and markers.",
+      "timestamp": "2026-10-30T12:37:23.720202+00:00",
+      "turn_index": 2,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "012beac8-1275-4903-b009-262250739fb4",
+      "role": "assistant",
+      "content": "Thanks for that information! So, the workforce today consisted of three students and one TA. And you used brooms, carts, and markers for the cleanup and staging tasks. Were there any materials used today, such as specific types or specifications?",
+      "timestamp": "2026-10-30T12:37:26.398028+00:00",
+      "turn_index": 2,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "e98b1759-266b-4f28-a022-78338bf24be6",
+      "role": "user",
+      "content": "We used Leftover studs and sheathing. Trip hazards, protruding fasteners, safe stacking, gloves used during cleanup, and maintaining clear walk paths. That came up while we were Cleared the main work area, staged leftover material, and completed most of the cleanup. Keep walk paths clear during cleanup.",
+      "timestamp": "2026-10-30T12:37:27.450345+00:00",
+      "turn_index": 3,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "20158555-a594-4bb5-97ce-f8e75d3abaff",
+      "role": "assistant",
+      "content": "Thank you for that comprehensive update! So, you utilized leftover studs and sheathing during your task, which also involved addressing trip hazards, protruding fasteners, and ensuring safe stacking. It's good to hear that gloves were used during the cleanup, and you emphasized maintaining clear walk paths. With all that information, here's a quick summary of your report:\n\n- **Task Type:** Cleared the main work area, staged leftover material, and completed most of the cleanup.\n- **Workforce:** Three students and one TA.\n- **Materials:** Leftover studs and sheathing.\n- **Equipment & Tools:** Brooms, carts, and markers.\n- **Hazard:** Trip hazards, protruding fasteners, safe stacking, gloves used during cleanup, and maintaining clear walk paths.\n\nYou can now download the report if everything looks good!",
+      "timestamp": "2026-10-30T12:37:30.147358+00:00",
+      "turn_index": 3,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "c476be47-f022-42d1-a2ae-3068d39f2197",
+      "role": "user",
+      "content": "Trip hazards, protruding fasteners, safe stacking, gloves used during cleanup, and maintaining clear walk paths. That came up while we were Cleared the main work area, staged leftover material, and completed most of the cleanup. Keep walk paths clear during cleanup.",
+      "timestamp": "2026-10-30T12:37:31.168292+00:00",
+      "turn_index": 4,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "e96ae2c8-95c5-4ffd-838c-83d28789bc07",
+      "role": "assistant",
+      "content": "Thank you for the additional detail. You've addressed the trip hazards, protruding fasteners, and ensured safe stacking during your activities, along with using gloves and maintaining clear walk paths during the cleanup. Here's the updated summary of your report:\n\n- **Task Type:** Cleared the main work area, staged leftover material, and completed most of the cleanup.\n- **Workforce:** Three students and one TA.\n- **Materials:** Leftover studs and sheathing.\n- **Equipment & Tools:** Brooms, carts, and markers.\n- **Hazard:** Trip hazards, protruding fasteners, safe stacking, gloves used during cleanup, and maintaining clear walk paths.\n\nThe report is ready for download whenever you're set!",
+      "timestamp": "2026-10-30T12:37:33.861865+00:00",
+      "turn_index": 4,
+      "phase": "assistant_response",
+      "source_count": 0
+    }
+  ],
+  "turn_records": [
+    {
+      "round_id": "49d19d7b-a316-41c6-bc30-386abb2948b3-turn-0001",
+      "turn_index": 1,
+      "user_message": "Cleared the main work area, staged leftover material, and completed most of the cleanup.",
+      "user_timestamp": "2026-10-30T12:37:20.420133+00:00",
+      "assistant_response": "Great! It sounds like you were focused on clearing and organizing the workspace. Was this task started today, or was it already in progress? And did you manage to complete the cleanup?",
+      "assistant_timestamp": "2026-10-30T12:37:22.756418+00:00",
+      "retrieval": {
+        "query": "Cleared the main work area, staged leftover material, and completed most of the cleanup.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": 0.3198,
+              "text": "SECTION 3308\nTEMPORARY USE OF STREETS, \nALLEYS AND PUBLIC PROPERTY\n3308.1 Storage and handling of materials.  The temporary\nuse of streets or public property for the storage or handling of\nmaterials or of equipment required for construction or demo-\nlition, and the protection provided to the public shall comply\nwith the provisions of the applicable governing authority and\nthis chapter.\n3308.1.1 Obstructions. Construction materials and equip-\nment shall not be placed or stored so as to obstruct access\nto fire hydrants, standpipes, fire or police alarm boxes,\ncatch basins or manholes, nor shall ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "73",
+              "score": 0.2996,
+              "text": "2018 INTERNATIONAL BUILDING CODE \u00ae 607\nCHAPTER 33\nSAFEGUARDS DURING CONSTRUCTION\nUser notes:\nAbout this chapter: While the balance of the chapters in this code specify how a building is to be designed and constructed in order to be in\ncompliance with the code, Chapter 33 looks to the actual constr uction process. Parameters are provided for demolition and for p rotecting\nadjacent property during demolition and construc tion. Issues such as how to provide egr ess while the building is growing, the t iming of stand-\npipe and sprinkler installation, and protection of pedestrians are addressed. \nC..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": 0.2716,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n2018 INTERNATIONAL BUILDING CODE \u00ae 609\ndesigns, the roof and supporting structure of a covered\nwalkway are permitted to be constructed as follows:\n1. Footings shall be continuous 2-inch by 6-inch (51\nmm by 152 mm) members.\n2. Posts not less than 4 inches by 6 inches (102 mm by\n152 mm) shall be provided on both sides of the roof\nand spaced not more than 12 feet (3658 mm) on cen-\nter.\n3. Stringers not less than 4 inches by 12 inches (102\nmm by 305 mm) shall be placed on edge upon the\nposts.\n4. Joists resting on the stringers shall be not less than 2\ninches by 8 inc..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "76",
+              "score": null,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n610 2018 INTERNATIONAL BUILDING CODE \u00ae\ntained at all times during construction, demolition, remodel-\ning or alterations and additions to any building.\nException: Existing means of egress need not be main-\ntained where approved temporary means of egress systems\nand facilities are provided.\nSECTION 3311\nSTANDPIPES\n[F] 3311.1 Where required.  In buildings required to have\nstandpipes by Section 905.3.1, not fewer than one standpipe\nshall be provided for use during construction. Such stand-\npipes shall be installed prior to construction exceeding 40 feet\n(12 192 mm) i..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:28",
+              "score": 0.2736,
+              "text": "2\u0018\nAMERICAN WOOD COUNCIL\nCHeCKList\n110 MPH eXP osure  B W ind  Z one\n110\nBracing Gable End Walls\n WSP Attic Floor Length ................................................. (Figure 11) ............................... ___ ft.  \u2265 W/3 ____\n Gypsum Ceiling Length ................................................. (Figure 11) ............................. ___ ft.  \u2265 0.9W  ____\n Double Top Plate\n Splice Length ................................................................ (Figure 13) ...........................................___ ft.  ____\n Splice Connection (no. of 16d common nails) .............. (..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "74",
+              "score": 0.2578,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n608 2018 INTERNATIONAL BUILDING CODE \u00ae\n3304.1.2 Surcharge.  Fill or other surcharge loads shall\nnot be placed adjacent to any building or structure unless\nsuch building or structure is capable of withstanding the\nadditional loads caused by the fill or surcharge. Existing\nfootings or foundations that can be affected by any exca-\nvation shall be underpinned adequately or otherwise pro-\ntected against settlement and shall be protected against\nlateral movement.\n3304.1.3 Footings on adjacent slopes.  For footings on\nadjacent slopes, see Chapter 18.\n3304.1.4 Fill suppo..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:1",
+              "score": null,
+              "text": "AMERICAN FOREST & PAPER ASSOCIATION\n1Guide to Wood Constru Ction in Hi GH Wind Are As\n110 MPH eXP osure  B W ind  Z one\n110\nIntroduction\nThe purpose of this Guide to Wood Construction in High \nWind Areas: 110 MPH Exposure B Wind Zone (Guide) \nis to simplify the construction and design of wood frame \nbuildings in areas where design wind velocity requirements \ndo not exceed 110 miles per hour Exposure Category B. This \nGuide is in compliance with the building code-referenced \nANSI/AF&PA 2001 Wood Frame Construction Manual \n(WFCM) for One- and Two-Family Dwellings. Accordingly, \nany designs in co..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "28",
+              "score": 0.2564,
+              "text": "2\n4-2 \u00d7 12 15-3 1 11-8 1 9-10 2 13-0 1 10-0 2 8-5 2 11-7 1 8-11 2 7-6 2\nRoof, ceiling and \none center-bearing \nfloor\n1-2 \u00d7 6 3-3 1 2-7 2 2-2 2 3-0 2 2-4 2 2-0 2 2-9 2 2-2 2 1-10 2\n1-2 \u00d7 8 4-1 2 3-3 2 2-9 2 3-9 2 3-0 2 2-6 3 3-6 2 2-9 2 2-4 3\n1-2 \u00d7 10 4-11 2 3-10 2 3-3 3 4-6 2 3-6 3 3-0 3 4-1 2 3-3 3 2-9 3\n1-2 \u00d7 12 5-9 2 4-6 3 3-10 3 5-3 2 4-2 3 3-6 3 4-10 3 3-10 3 3-3 4\n2-2 \u00d7 4 3-3 1 2-6 1 2-2 1 3-0 1 2-4 1 2-0 1 2-8 1 2-2 1 1-10 1\n2-2 \u00d7 6 4-10 1 3-9 1 3-3 2 4-5 1 3-6 2 3-0 2 4-1 1 3-3 2 2-9 2\n2-2 \u00d7 8 6-1 1 4-10 2 4-1 2 5-7 2 4-5 2 3-9 2 5-2 2 4-1 2 3-6 2\n2-2 \u00d7 10 7-3 2 5-8 2 4-10 2 6-8 2 5-3 ..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 0.2
+    },
+    {
+      "round_id": "49d19d7b-a316-41c6-bc30-386abb2948b3-turn-0002",
+      "turn_index": 2,
+      "user_message": "Three students and one TA. We used Brooms, carts, and markers.",
+      "user_timestamp": "2026-10-30T12:37:23.720202+00:00",
+      "assistant_response": "Thanks for that information! So, the workforce today consisted of three students and one TA. And you used brooms, carts, and markers for the cleanup and staging tasks. Were there any materials used today, such as specific types or specifications?",
+      "assistant_timestamp": "2026-10-30T12:37:26.398028+00:00",
+      "retrieval": {
+        "query": "Three students and one TA. We used Brooms, carts, and markers.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": 0.2076,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "10",
+              "score": null,
+              "text": "WOOD\n492 2018 INTERNATIONAL BUILDING CODE \u00ae\nnate supports. Not more than seven intervening courses\nshall be permitted before this pattern is repeated.\n2304.9.5 Three- and four-inch sawn tongue-and-groove\ndecking. Three- and four-inch (76 mm and 102 mm) sawn\ntongue-and-groove decking shall comply with Sections\n2304.9.5.1 through 2304.9.5.3.\n2304.9.5.1 General. Three-inch (76 mm) and four-inch\n(102 mm) decking shall have a maximum moisture\ncontent of 19 percent. Deck ing shall be machined with\na double tongue-and-groove pattern. Decking pieces\nshall be interconnected and nailed to the supports.\n..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "3",
+              "score": 0.2003,
+              "text": "3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "1",
+              "score": null,
+              "text": "2018 INTERNATIONAL BUILDING CODE \u00ae 483\nCHAPTER 23\nWOOD\nUser notes:\nAbout this chapter:  Chapter 23 provides minimum requirements for the design of buildings and structures that use wood and wood-based\nproducts. The chapter is organized around three design methodolog ies: allowable stress design (ASD), load and resistance factor  design\n(LRFD) and conventional light-frame construction. In addition it allows the use of the American Wood Council Wood Frame Construction Man-\nual for a limited range of structures. Included in the chapter ar e references to design and manufacturing standards for var..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": 0.1868,
+              "text": "SECTION 3308\nTEMPORARY USE OF STREETS, \nALLEYS AND PUBLIC PROPERTY\n3308.1 Storage and handling of materials.  The temporary\nuse of streets or public property for the storage or handling of\nmaterials or of equipment required for construction or demo-\nlition, and the protection provided to the public shall comply\nwith the provisions of the applicable governing authority and\nthis chapter.\n3308.1.1 Obstructions. Construction materials and equip-\nment shall not be placed or stored so as to obstruct access\nto fire hydrants, standpipes, fire or police alarm boxes,\ncatch basins or manholes, nor shall ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "48",
+              "score": null,
+              "text": "2308.6.8.3 Stepped footings in Seismic Design Cate-\ngories B, C, D and E. In Seismic Design Categories B,\nC, D and E, where the height of a required braced wall\npanel extending from foundation to floor above varies\nmore than 4 feet (1219 mm), the following construction\nshall be used:\n1. Where the bottom of the footing is stepped and\nthe lowest floor framing rests directly on a sill\nbolted to the footings, the sill shall be anchored\nas required in Section 2308.3. \n2. Where the lowest floor framing rests directly on a\nsill bolted to a footing not less than 8 feet (2438\nmm) in length along a line..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "29",
+              "score": 0.1791,
+              "text": "ceiling and \ntwo center-bearing \nfloors\n1-2 \u00d7 6 2-8 2 2-1 2 1-10 2 2-7 2 2-0 2 1-9 2 2-5 2 1-11 2 1-8 2\n1-2 \u00d7 8 3-5 2 2-8 2 2-4 3 3-3 2 2-7 2 2-2 3 3-1 2 2-5 3 2-1 3\n1-2 \u00d7 10 4-0 2 3-2 3 2-9 3 3-10 2 3-1 3 2-7 3 3-8 2 2-11 3 2-5 3\n1-2 \u00d7 12 4-9 3 3-9 3 3-2 4 4-6 3 3-7 3 3-1 4 4-3 3 3-5 3 2-11 4\n2-2 \u00d7 4 2-8 1 2-1 1 1-9 1 2-6 1 2-0 1 1-8 1 2-5 1 1-11 1 1-7 1\n2-2 \u00d7 6 4-0 1 3-2 2 2-8 2 3-9 1 3-0 2 2-7 2 3-7 1 2-10 2 2-5 2\n2-2 \u00d7 8 5-0 2 4-0 2 3-5 2 4-10 2 3-10 2 3-3 2 4-7 2 3-7 2 3-1 2\n2-2 \u00d7 10 6-0 2 4-9 2 4-0 2 5-8 2 4-6 2 3-10 3 5-5 2 4-3 2 3-8 3\n2-2 \u00d7 12 7-0 2 5-7 2 4-9 3 6-8 2 5-4 3 4-6 3 6-4 2 ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "7",
+              "score": null,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 489\n2304.9.2.1 Simple span pattern.  All pieces shall be\nsupported on their ends (in other words, by two sup-\nports).\n2304.9.2.2 Two-span continuous pattern.  All pieces\nshall be supported by three supports, and all end joints\nshall occur in line on alternating supports. Supporting\nmembers shall be designed  to accommodate the load\nredistribution caused by this pattern.\n2304.9.2.3 Combination simple and two-span con-\ntinuous pattern.  Courses in end spans shall be alter-\nnating simple-span pattern and two-span continuous\npattern. End joints shall be stag..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 0.6
+    },
+    {
+      "round_id": "49d19d7b-a316-41c6-bc30-386abb2948b3-turn-0003",
+      "turn_index": 3,
+      "user_message": "We used Leftover studs and sheathing. Trip hazards, protruding fasteners, safe stacking, gloves used during cleanup, and maintaining clear walk paths. That came up while we were Cleared the main work area, staged leftover material, and completed most of the cleanup. Keep walk paths clear during cleanup.",
+      "user_timestamp": "2026-10-30T12:37:27.450345+00:00",
+      "assistant_response": "Thank you for that comprehensive update! So, you utilized leftover studs and sheathing during your task, which also involved addressing trip hazards, protruding fasteners, and ensuring safe stacking. It's good to hear that gloves were used during the cleanup, and you emphasized maintaining clear walk paths. With all that information, here's a quick summary of your report:\n\n- **Task Type:** Cleared the main work area, staged leftover material, and completed most of the cleanup.\n- **Workforce:** Three students and one TA.\n- **Materials:** Leftover studs and sheathing.\n- **Equipment & Tools:** Brooms, carts, and markers.\n- **Hazard:** Trip hazards, protruding fasteners, safe stacking, gloves used during cleanup, and maintaining clear walk paths.\n\nYou can now download the report if everything looks good!",
+      "assistant_timestamp": "2026-10-30T12:37:30.147358+00:00",
+      "retrieval": {
+        "query": "We used Leftover studs and sheathing. Trip hazards, protruding fasteners, safe stacking, gloves used during cleanup, and maintaining clear walk paths. That came up while we were Cleared the main work area, staged leftover material, and completed most of the cleanup. Keep walk paths clear during cleanup.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "73",
+              "score": 0.4544,
+              "text": "2018 INTERNATIONAL BUILDING CODE \u00ae 607\nCHAPTER 33\nSAFEGUARDS DURING CONSTRUCTION\nUser notes:\nAbout this chapter: While the balance of the chapters in this code specify how a building is to be designed and constructed in order to be in\ncompliance with the code, Chapter 33 looks to the actual constr uction process. Parameters are provided for demolition and for p rotecting\nadjacent property during demolition and construc tion. Issues such as how to provide egr ess while the building is growing, the t iming of stand-\npipe and sprinkler installation, and protection of pedestrians are addressed. \nC..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": 0.4398,
+              "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": 0.4494,
+              "text": "SECTION 3308\nTEMPORARY USE OF STREETS, \nALLEYS AND PUBLIC PROPERTY\n3308.1 Storage and handling of materials.  The temporary\nuse of streets or public property for the storage or handling of\nmaterials or of equipment required for construction or demo-\nlition, and the protection provided to the public shall comply\nwith the provisions of the applicable governing authority and\nthis chapter.\n3308.1.1 Obstructions. Construction materials and equip-\nment shall not be placed or stored so as to obstruct access\nto fire hydrants, standpipes, fire or police alarm boxes,\ncatch basins or manholes, nor shall ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": 0.4934,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n2018 INTERNATIONAL BUILDING CODE \u00ae 609\ndesigns, the roof and supporting structure of a covered\nwalkway are permitted to be constructed as follows:\n1. Footings shall be continuous 2-inch by 6-inch (51\nmm by 152 mm) members.\n2. Posts not less than 4 inches by 6 inches (102 mm by\n152 mm) shall be provided on both sides of the roof\nand spaced not more than 12 feet (3658 mm) on cen-\nter.\n3. Stringers not less than 4 inches by 12 inches (102\nmm by 305 mm) shall be placed on edge upon the\nposts.\n4. Joists resting on the stringers shall be not less than 2\ninches by 8 inc..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": 0.4121,
+              "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "74",
+              "score": 0.4562,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n608 2018 INTERNATIONAL BUILDING CODE \u00ae\n3304.1.2 Surcharge.  Fill or other surcharge loads shall\nnot be placed adjacent to any building or structure unless\nsuch building or structure is capable of withstanding the\nadditional loads caused by the fill or surcharge. Existing\nfootings or foundations that can be affected by any exca-\nvation shall be underpinned adequately or otherwise pro-\ntected against settlement and shall be protected against\nlateral movement.\n3304.1.3 Footings on adjacent slopes.  For footings on\nadjacent slopes, see Chapter 18.\n3304.1.4 Fill suppo..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "76",
+              "score": null,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n610 2018 INTERNATIONAL BUILDING CODE \u00ae\ntained at all times during construction, demolition, remodel-\ning or alterations and additions to any building.\nException: Existing means of egress need not be main-\ntained where approved temporary means of egress systems\nand facilities are provided.\nSECTION 3311\nSTANDPIPES\n[F] 3311.1 Where required.  In buildings required to have\nstandpipes by Section 905.3.1, not fewer than one standpipe\nshall be provided for use during construction. Such stand-\npipes shall be installed prior to construction exceeding 40 feet\n(12 192 mm) i..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "74",
+              "score": 0.4527,
+              "text": "3. Wood structural use panels shall be bonded with an\nadhesive identical to that for exterior wood structural\nuse panels.\n4. Wood structural use panels \n1/4 inch (6.4 mm) or 5/16 inch\n(23.8 mm) in thickness shall have studs spaced not\nmore than 2 feet (610 mm) on center.\n5. Wood structural use panels \n3/8 inch (9.5 mm) or 1/2 inch\n(12.7 mm) in thickness shall have studs spaced not\nmore than 4 feet (1219 mm) on center provided that a\n2-inch by 4-inch (51 mm by 102 mm) stiffener is\nplaced horizontally at mid-height where the stud spac-\ning is greater than 2 feet (610 mm) on center.\n6. Wood struc..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 1.0
+    },
+    {
+      "round_id": "49d19d7b-a316-41c6-bc30-386abb2948b3-turn-0004",
+      "turn_index": 4,
+      "user_message": "Trip hazards, protruding fasteners, safe stacking, gloves used during cleanup, and maintaining clear walk paths. That came up while we were Cleared the main work area, staged leftover material, and completed most of the cleanup. Keep walk paths clear during cleanup.",
+      "user_timestamp": "2026-10-30T12:37:31.168292+00:00",
+      "assistant_response": "Thank you for the additional detail. You've addressed the trip hazards, protruding fasteners, and ensured safe stacking during your activities, along with using gloves and maintaining clear walk paths during the cleanup. Here's the updated summary of your report:\n\n- **Task Type:** Cleared the main work area, staged leftover material, and completed most of the cleanup.\n- **Workforce:** Three students and one TA.\n- **Materials:** Leftover studs and sheathing.\n- **Equipment & Tools:** Brooms, carts, and markers.\n- **Hazard:** Trip hazards, protruding fasteners, safe stacking, gloves used during cleanup, and maintaining clear walk paths.\n\nThe report is ready for download whenever you're set!",
+      "assistant_timestamp": "2026-10-30T12:37:33.861865+00:00",
+      "retrieval": {
+        "query": "Trip hazards, protruding fasteners, safe stacking, gloves used during cleanup, and maintaining clear walk paths. That came up while we were Cleared the main work area, staged leftover material, and completed most of the cleanup. Keep walk paths clear during cleanup.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": 0.4486,
+              "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": 0.4525,
+              "text": "SECTION 3308\nTEMPORARY USE OF STREETS, \nALLEYS AND PUBLIC PROPERTY\n3308.1 Storage and handling of materials.  The temporary\nuse of streets or public property for the storage or handling of\nmaterials or of equipment required for construction or demo-\nlition, and the protection provided to the public shall comply\nwith the provisions of the applicable governing authority and\nthis chapter.\n3308.1.1 Obstructions. Construction materials and equip-\nment shall not be placed or stored so as to obstruct access\nto fire hydrants, standpipes, fire or police alarm boxes,\ncatch basins or manholes, nor shall ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "73",
+              "score": 0.4505,
+              "text": "2018 INTERNATIONAL BUILDING CODE \u00ae 607\nCHAPTER 33\nSAFEGUARDS DURING CONSTRUCTION\nUser notes:\nAbout this chapter: While the balance of the chapters in this code specify how a building is to be designed and constructed in order to be in\ncompliance with the code, Chapter 33 looks to the actual constr uction process. Parameters are provided for demolition and for p rotecting\nadjacent property during demolition and construc tion. Issues such as how to provide egr ess while the building is growing, the t iming of stand-\npipe and sprinkler installation, and protection of pedestrians are addressed. \nC..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": 0.5051,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n2018 INTERNATIONAL BUILDING CODE \u00ae 609\ndesigns, the roof and supporting structure of a covered\nwalkway are permitted to be constructed as follows:\n1. Footings shall be continuous 2-inch by 6-inch (51\nmm by 152 mm) members.\n2. Posts not less than 4 inches by 6 inches (102 mm by\n152 mm) shall be provided on both sides of the roof\nand spaced not more than 12 feet (3658 mm) on cen-\nter.\n3. Stringers not less than 4 inches by 12 inches (102\nmm by 305 mm) shall be placed on edge upon the\nposts.\n4. Joists resting on the stringers shall be not less than 2\ninches by 8 inc..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": 0.4155,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": 0.4316,
+              "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "74",
+              "score": 0.4621,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n608 2018 INTERNATIONAL BUILDING CODE \u00ae\n3304.1.2 Surcharge.  Fill or other surcharge loads shall\nnot be placed adjacent to any building or structure unless\nsuch building or structure is capable of withstanding the\nadditional loads caused by the fill or surcharge. Existing\nfootings or foundations that can be affected by any exca-\nvation shall be underpinned adequately or otherwise pro-\ntected against settlement and shall be protected against\nlateral movement.\n3304.1.3 Footings on adjacent slopes.  For footings on\nadjacent slopes, see Chapter 18.\n3304.1.4 Fill suppo..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "76",
+              "score": null,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n610 2018 INTERNATIONAL BUILDING CODE \u00ae\ntained at all times during construction, demolition, remodel-\ning or alterations and additions to any building.\nException: Existing means of egress need not be main-\ntained where approved temporary means of egress systems\nand facilities are provided.\nSECTION 3311\nSTANDPIPES\n[F] 3311.1 Where required.  In buildings required to have\nstandpipes by Section 905.3.1, not fewer than one standpipe\nshall be provided for use during construction. Such stand-\npipes shall be installed prior to construction exceeding 40 feet\n(12 192 mm) i..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 1.0
+    }
+  ],
+  "report_data": {
+    "activity": {
+      "task_type": {
+        "label": "Task Type",
+        "value": "Cleared the main work area, staged leftover material, and completed most of the cleanup.",
+        "filled": true
+      },
+      "workforce": {
+        "label": "Workforce",
+        "value": "Three students and one TA.",
+        "filled": true
+      },
+      "materials": {
+        "label": "Materials",
+        "value": "Leftover studs and sheathing.",
+        "filled": true
+      },
+      "equipment_and_tools": {
+        "label": "Equipment & Tools",
+        "value": "Brooms, carts, and markers.",
+        "filled": true
+      }
+    },
+    "safety": {
+      "hazard": {
+        "label": "Hazard",
+        "value": "Trip hazards, protruding fasteners, safe stacking, gloves used during cleanup, and maintaining clear walk paths.",
+        "filled": true
+      }
+    }
+  },
+  "completion": 1.0,
+  "metrics_history": [],
+  "aggregated_metrics": {},
+  "replay": {
+    "source_file": "2026-08-10_13-38-15_49d19d7b.json",
+    "source_dir": "C:\\dev\\auto-report\\worker_report_generation\\backend\\session_exports",
+    "source_saved_at": "2026-08-11T09:56:21.300984+00:00",
+    "replayed_at": "2026-10-30T12:37:34.855616+00:00",
+    "misaligned_turns": [
+      {
+        "turn_index": 2,
+        "old_asked": "workforce",
+        "new_asked": "task_progress",
+        "user_message": "Three students and one TA. We used Brooms, carts, and markers."
+      }
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+# CARES Manuscript Revision Plan
+
+Manuscript: `ASCE2027_Conference_JZ_Aria2.docx`
+Reviewer response: `Response to reviewer.docx`
+Evidence checked: `backend/` code, `backend/session_exports/` (22 files), `res/study_summary.json`
+
+This file is a working plan. It does not change the manuscript. Items marked **BLOCKING** must be resolved before any other revision.
+
+---
+
+## 0. Status summary
+
+| Area | Status | Owner |
+|---|---|---|
+| Reported numbers vs. committed results | **BLOCKING**: mismatch | Jiabin + Fan |
+| Method text vs. code | Several mismatches | Fan (text), Jiabin (code check) |
+| Metric validity and reporting | Needs new analysis and reframing | Jiabin |
+| Reviewer items 1-10 | Partly addressed by the items below | Both |
+| Citations and typos | Needs audit | Fan |
+
+---
+
+## 1. BLOCKING: reconcile the numbers
+
+The manuscript's Table 1 does not match `res/study_summary.json`, which is generated from the 22 committed exports (90 turns).
+
+| Metric | Manuscript | Committed results | Action |
+|---|---|---|---|
+| Retrieval Precision Proxy@4 | 0.17 | 0.21 (n = 90) | Regenerate |
+| Faithfulness: judge 1 | 0.77 (GPT-4o-mini) | 0.40 (`openai/gpt-4.1`) | Regenerate |
+| Faithfulness: judge 2 | 0.31 (Gemini 2.5 Flash) | 0.19 (`google/gemini-2.5-flash`) | Regenerate |
+| Faithfulness: judge 3 | 0.77 (Claude 3 Haiku) | 0.31 (`anthropic/claude-sonnet-4.5`) | Regenerate |
+| Faithfulness: majority | 0.74 | 0.31 | Regenerate; revise abstract |
+| Answer Relevance: judges | 0.99 / 0.99 / 1.00 | 1.00 (GPT-4.1) / 0.98 (Gemini) / 0.94 (Claude) | Regenerate |
+| Answer Relevance: majority | 1.00 | 1.00 | Confirm |
+| Participants / sessions | 15 reports | 22 sessions, 90 turns | Explain or correct |
+
+Decisions needed:
+
+- [ ] Which export set and judge configuration is final?
+- [ ] Are the 15 participants a subset of the 22 sessions? Which 7 are excluded, and why?
+- [ ] Which judge models appear in the paper? The code uses `gpt-4.1`, `gemini-2.5-flash`, and `claude-sonnet-4.5` via OpenRouter, not GPT-4o-mini and Claude 3 Haiku.
+
+Once the table is regenerated, update the abstract, Results, Conclusion, and Figure 4 references together.
+
+---
+
+## 2. Method text vs. code
+
+Each item lists the manuscript location, what the code actually does, and the fix.
+
+- [ ] **Judge and claim-extraction models** (Methodology, Faithfulness paragraph)
+  - Paper: claims extracted by GPT-4o-mini; judges GPT-4o-mini, Gemini 2.5 Flash, Claude 3 Haiku.
+  - Code (`backend/evaluator.py`, `backend/models.yaml`): claims extracted by `openai/gpt-4.1-mini`; judges `openai/gpt-4.1`, `google/gemini-2.5-flash`, `anthropic/claude-sonnet-4.5`, all via OpenRouter.
+  - Fix: use the code's model names and state the OpenRouter routing.
+
+- [ ] **Retrieval description** (Methodology, RAG paragraph, line ~75)
+  - Paper: "top-k (k=8) fragments" described as dense-only.
+  - Code (`backend/rag_engine.py:247-253`): dense and BM25 retrieval fused with reciprocal rank fusion; top 8 candidates go to the gate.
+  - Fix: describe hybrid retrieval consistently in both the RAG paragraph and the Retrieval Precision Proxy paragraph. (Reviewer item 1.)
+
+- [ ] **Order of retained chunks** (line ~75)
+  - Paper: "in order of similarity".
+  - Code: kept in fused-rank order, not raw similarity.
+  - Fix: say "in fused-rank order".
+
+- [ ] **Retrieval Precision Proxy interpretation** (Results, line ~128)
+  - Paper: the proxy is computed "before the subsequent relevance filtering stage" and "primarily reflects the quality of the initial ranking".
+  - Code: the relevance labels are the runtime gate's own judgments on the same top-4 candidates. The proxy measures agreement with the gate, not ranking quality.
+  - Fix: rewrite the paragraph. Say the proxy is a self-referential measure of the gate, and interpret the 0.17 or 0.21 value with that caveat.
+
+- [ ] **Gate failures are not logged separately** (Methodology, line ~98)
+  - Paper: "evaluation failures were logged separately from negative judgments".
+  - Code (`backend/rag_engine.py:291-292`): exceptions in the runtime gate are caught and treated as "not relevant", with no record. This is true only for the judge panel, which records `judge_errors`.
+  - Fix: either narrow the claim to the panel, or add logging for gate failures and report counts. Gate failures bias the proxy downward.
+
+- [ ] **Extraction "re-derives" the report** (Methodology, line ~71; Discussion, line ~140)
+  - Paper: the snapshot is re-derived fresh each turn, avoiding accumulated errors.
+  - Code (`backend/conversation_manager.py:372-376`): a field is overwritten only when the new extraction is non-empty, so stale values persist. Parse errors are silently ignored. Only five fields are extracted automatically.
+  - Fix: describe the actual merge rule and its limits. Remove "avoids the accumulation of extraction errors" unless it is tested.
+
+- [ ] **Narrative summary and Analysis & Recommendations** (Methodology, line ~79; reviewer item 5)
+  - Paper: the summary is generated by a backbone call. The Analysis section is not described.
+  - Code (`backend/conversation_manager.py:434-514`, `backend/app.py:83-84`): the summary is an ungrounded LLM call. The analysis runs RAG on the filled fields and passes the retrieved sources to the LLM, so it is retrieval-grounded. Neither is evaluated.
+  - Fix: add a short paragraph describing both, and state that they are not part of the metrics.
+
+- [ ] **Retries** (Methodology, line ~72)
+  - Code: retries are present on the chat call (`conversation_manager.py:334`) and on the judge and gate calls. The claim is accurate.
+  - Fix: none needed. Verify when the text is edited.
+
+---
+
+## 3. Metric validity and reporting
+
+- [ ] **Eligible-turn counts** (reviewer item 2)
+  - Faithfulness: 26 of 90 turns are eligible. 52 were skipped for `no_context` and 12 for `no_claims`. 97 claims were judged.
+  - Answer Relevance: all 90 turns are eligible.
+  - Fix: add these counts to Table 1 and the Results text.
+
+- [ ] **Inter-judge agreement, chance-corrected** (reviewer item 2)
+  - Raw agreement alone can mislead when most votes share one value. Computed from the saved votes:
+
+  | Metric | Pair | Raw agreement | Cohen's κ |
+  |---|---|---|---|
+  | Faithfulness (97 claims) | GPT-4.1 vs Gemini 2.5 Flash | 0.83 | 0.53 |
+  | Faithfulness | GPT-4.1 vs Claude Sonnet 4.5 | 0.90 | 0.75 |
+  | Faithfulness | Gemini 2.5 Flash vs Claude Sonnet 4.5 | 0.91 | 0.70 |
+  | Answer Relevance (90 turns) | GPT-4.1 vs Gemini 2.5 Flash | 0.98 | 0.00 |
+  | Answer Relevance | GPT-4.1 vs Claude Sonnet 4.5 | 0.94 | 0.00 |
+  | Answer Relevance | Gemini 2.5 Flash vs Claude Sonnet 4.5 | 0.92 | −0.03 |
+
+  - Fix: report κ alongside raw agreement. Discuss Gemini's divergence on Faithfulness, which is the reviewer's concern.
+
+- [ ] **Answer Relevance ceiling effect**
+  - Judges say "yes" on 94-100% of turns, about 7 "no" votes in 270. κ is about zero. The 1.00 headline does not discriminate between systems.
+  - The prompt explicitly exempts the assistant's trailing field-pivot questions, so the metric is lenient by design.
+  - Fix: remove the 1.00 headline from the abstract. Describe the metric as a responsiveness check, and state the ceiling effect and the prompt's leniency in Limitations.
+
+- [ ] **Faithfulness measures support, not safety correctness** (reviewer items 7 and 8)
+  - A claim can be supported by the retrieved context and still be unsafe advice, or be unsupported by the context while being correct.
+  - Fix: state this directly. Do not present Faithfulness or Answer Relevance as evidence that the safety advice is correct.
+
+- [ ] **Sensitivity to judge choice**
+  - Committed majority Faithfulness is 0.31, with judge means from 0.19 to 0.40. The manuscript's claim that the result is "sensitive to the evaluator model" is supported, but the spread is larger than the paper reports.
+  - Fix: report all three judge means and the majority, with κ, in Table 1.
+
+---
+
+## 4. Reviewer response matrix
+
+| # | Reviewer comment | Required change | Where | Status |
+|---|---|---|---|---|
+| 1 | Dense-only vs. fusion inconsistent | Describe hybrid RRF retrieval in all places | Methodology | Open |
+| 2 | Report eligible counts and agreement | Add 26/90, 97 claims, κ | Table 1, Results | Open; blocked by §1 |
+| 3 | Report accuracy and completeness not evaluated | Either evaluate field accuracy or state it as a limitation | Methodology, Limitations | Open |
+| 4a | Figure 3 misidentified as example report | Change Results line ~102 to Figure 4 | Results | Open; easy |
+| 4b | In-text citations omit co-authors | Citation audit (see §6) | References | Open |
+| 5 | Analysis & Recommendations not explained | Describe generation and evidence sources | Methodology | Open |
+| 6 | Small sample | Distinguish participants (15 or 22) from turns (90) and claims (97) | Limitations | Open; blocked by §1 |
+| 7 | Faithfulness ~0.7 insufficient for safety | Concede; reframe as decision support; report the majority value honestly | Abstract, Discussion | Open; blocked by §1 |
+| 8 | Unclear if answers address safety concerns | State that correctness is not measured; propose expert review as future work | Limitations, Conclusion | Open |
+| 9 | How can novices use it if faithfulness is uncertain? | Describe human-in-the-loop use and the verification step | Discussion | Open |
+| 10 | Practical implications and tradeoffs | Add value, limitations, and conditions for adoption; do not claim zero-error operation | Discussion, Conclusion | Open |
+
+Draft response wording should follow the code facts in §2 and the κ table in §3. Do not claim fixes that are not made.
+
+---
+
+## 5. Abstract and framing
+
+- [ ] Replace the Answer Relevance 1.00 headline with the faithfulness and retrieval results, including their limits.
+- [ ] Remove "faithfulness score of 0.74" unless §1 confirms it.
+- [ ] State the sample as 22 sessions or 15 participants, consistent with §1.
+- [ ] Remove "overall faithfulness" if the majority value is reported instead.
+- [ ] Conclusion: "showing reliable conversational relevance and generally grounded responses" overstates the evidence given §3. Soften it.
+
+---
+
+## 6. Citations and references
+
+- [ ] Add co-authors to in-text citations: "Zhang 2017" → Zhang & El-Gohary 2017; "Wang 2023" → Wang & El-Gohary 2023; "Wang 2021" → Wang et al. 2021; "Liao 2025" → Liao et al. 2025; "Eastman 2011" → Eastman et al. 2011; check "Li 2022" and "Li 2026".
+- [ ] Verify support for specific claims:
+  - Lingard et al. 2015 is about mental models of OHS. Check that it supports "time pressure and cognitive load".
+  - Wang et al. 2021 is about psychological contracts and safety. Check that it supports "maintaining consistent regulatory compliance remains challenging".
+- [ ] Check the OpenAI 2024 reference, "Accessed August 11, 2026", against the date the manuscript is submitted.
+- [ ] Verify all DOIs and the "Es et al. 2024" RAGAS reference.
+
+---
+
+## 7. Writing and typos
+
+- [ ] "appraoches" → "approaches" (Background, line ~54)
+- [ ] "page-level the provenance" → "page-level provenance" (Methodology, line ~75)
+- [ ] Figure 3 / Figure 4 cross-reference (Results, line ~102)
+- [ ] Check every figure and table is cited in order.
+- [ ] Acknowledgement discloses ChatGPT for language editing. Add gpt-4o as the system's own LLM in Limitations.
+
+---
+
+## 8. Suggested order of work
+
+1. **Resolve §1** (which result set is final; participants vs. sessions). Regenerate Table 1.
+2. **Fix §2** method mismatches, starting with judge models and retrieval.
+3. **Add §3** analysis: eligible counts, κ, the Answer Relevance ceiling, and the proxy caveat.
+4. **Update §5** abstract and conclusion to match the revised numbers.
+5. **Work through §4** reviewer matrix and draft the response letter.
+6. **Complete §6 and §7** citation and writing cleanup.
+
+## 9. Open questions for the authors
+
+- Which export set and judge configuration should the paper report?
+- Should Figure 4 be evaluated for field accuracy (reviewer item 3), or should that be a stated limitation?
+- Is an expert safety review feasible before resubmission (reviewer item 8)?
+- Should gate failures be logged and reported, given that they currently bias the proxy?

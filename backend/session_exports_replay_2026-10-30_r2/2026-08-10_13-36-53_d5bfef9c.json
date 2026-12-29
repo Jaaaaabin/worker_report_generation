@@ -1,0 +1,487 @@
+{
+  "session_id": "d5bfef9c-bc0c-4a52-9706-a4afc06cb7bf",
+  "saved_at": "2026-10-30T12:36:03.634938+00:00",
+  "metrics_schema_version": "4.0",
+  "collection_config": {
+    "chat_model": "gpt-4o",
+    "system_prompt_sha256": "380c05a2285d",
+    "retrieval": {
+      "retrieval_relevance_judge_model": "gpt-4o",
+      "embedding_model": "text-embedding-3-large",
+      "dense_top_k": 10,
+      "bm25_top_k": 10,
+      "candidate_pool": 8,
+      "max_results": 4,
+      "context_text": "full_chunk",
+      "snippet_chars": 600
+    }
+  },
+  "evaluation": {
+    "status": "not_run",
+    "evaluated_at": null,
+    "config": null,
+    "turns_evaluated": 0,
+    "artifact_source": null
+  },
+  "evaluation_config": null,
+  "conversation_history": [
+    {
+      "message_id": "3441ccd3-3d9a-44ad-b9b6-412ad756957b",
+      "role": "assistant",
+      "content": "Hi there! I'm your Daily Report Assistant. I'll help you put together today's daily activity report through a quick conversation.\n\nLet's get started. What task or activity did you work on today?",
+      "timestamp": "2026-10-30T12:35:47.639299+00:00",
+      "turn_index": 0,
+      "phase": "initial_prompt"
+    },
+    {
+      "message_id": "782f2e15-2ab5-4c23-a518-19eb8be12f92",
+      "role": "user",
+      "content": "We got most of the cuts made and finished the layout for the next partition run before the end of the day.",
+      "timestamp": "2026-10-30T12:35:47.639299+00:00",
+      "turn_index": 1,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "e46bad3d-1346-4046-9c97-b7f7cf0194d1",
+      "role": "assistant",
+      "content": "Great! It sounds like you were working on cutting and layout tasks for a partition. Was this task started today, or was it ongoing from a previous day?",
+      "timestamp": "2026-10-30T12:35:49.949697+00:00",
+      "turn_index": 1,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "0794a5a8-cc69-4746-b9dd-158486975329",
+      "role": "user",
+      "content": "Four students and one TA. We used Miter saw, circular saw, tape measures, square.",
+      "timestamp": "2026-10-30T12:35:50.845294+00:00",
+      "turn_index": 2,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "fec343a2-e70c-469a-bc14-88e5d78fc86d",
+      "role": "assistant",
+      "content": "Thanks for sharing that. So, four students and one TA were involved in the task today. You also used a miter saw, circular saw, tape measures, and a square. \n\nNow, could you let me know what materials you used for the partition work?",
+      "timestamp": "2026-10-30T12:35:53.559240+00:00",
+      "turn_index": 2,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "53e5024a-eca8-4d22-873e-4ffc13557e79",
+      "role": "user",
+      "content": "We used 2x4 studs, blocking pieces, and layout lumber for the openings. Blade contact risk, kickback, flying chips; PPE: eye protection, hearing protection. That came up while we were Cut studs and blocking for interior partitions. Keep hands clear of the cut path.",
+      "timestamp": "2026-10-30T12:35:54.649645+00:00",
+      "turn_index": 3,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "fccb6d25-1e0d-4d17-8b93-025d127a3ffd",
+      "role": "assistant",
+      "content": "Thanks for the detailed information. You used 2x4 studs, blocking pieces, and layout lumber for the openings. Regarding safety, you observed hazards such as blade contact risk, kickback, and flying chips, and you were using PPE like eye and hearing protection. It's also important that you kept your hands clear of the cut path during these tasks. \n\nLet me summarize your report: \n- **Task Type:** Most of the cuts were made and the layout for the next partition run was completed.\n- **Workforce:** Four students and one TA.\n- **Materials:** 2x4 studs, blocking pieces, layout lumber for openings.\n- **Equipment & Tools:** Miter saw, circular saw, tape measures, square.\n- **Hazard:** Blade contact risk, kickback, flying chips; PPE used included eye and hearing protection, and hands were kept clear of the cut path.\n\nYou can now download your complete report. Let me know if there's anything else you need!",
+      "timestamp": "2026-10-30T12:35:57.635850+00:00",
+      "turn_index": 3,
+      "phase": "assistant_response",
+      "source_count": 0
+    },
+    {
+      "message_id": "c0a8b2e2-9566-4f73-ba28-fbfe659e69a4",
+      "role": "user",
+      "content": "Blade contact risk, kickback, flying chips; PPE: eye protection, hearing protection. That came up while we were Cut studs and blocking for interior partitions. Keep hands clear of the cut path.",
+      "timestamp": "2026-10-30T12:35:59.164541+00:00",
+      "turn_index": 4,
+      "phase": "user_message"
+    },
+    {
+      "message_id": "423768e6-303e-4e84-bbf0-9c6d5ef85207",
+      "role": "assistant",
+      "content": "I've noted that while cutting studs and blocking for interior partitions, you observed hazards like blade contact risk, kickback, and flying chips. You used PPE such as eye and hearing protection and made sure to keep your hands clear of the cut path.\n\nYour report is all set with this information:\n\n- **Task Type:** Most of the cuts were made and the layout for the next partition run was completed.\n- **Workforce:** Four students and one TA.\n- **Materials:** 2x4 studs, blocking pieces, layout lumber for openings.\n- **Equipment & Tools:** Miter saw, circular saw, tape measures, square.\n- **Hazard:** Blade contact risk, kickback, flying chips; PPE used included eye and hearing protection, and hands were kept clear of the cut path.\n\nFeel free to download your complete report now. Let me know if you need any more help!",
+      "timestamp": "2026-10-30T12:36:02.118563+00:00",
+      "turn_index": 4,
+      "phase": "assistant_response",
+      "source_count": 0
+    }
+  ],
+  "turn_records": [
+    {
+      "round_id": "d5bfef9c-bc0c-4a52-9706-a4afc06cb7bf-turn-0001",
+      "turn_index": 1,
+      "user_message": "We got most of the cuts made and finished the layout for the next partition run before the end of the day.",
+      "user_timestamp": "2026-10-30T12:35:47.639299+00:00",
+      "assistant_response": "Great! It sounds like you were working on cutting and layout tasks for a partition. Was this task started today, or was it ongoing from a previous day?",
+      "assistant_timestamp": "2026-10-30T12:35:49.949697+00:00",
+      "retrieval": {
+        "query": "We got most of the cuts made and finished the layout for the next partition run before the end of the day.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "38",
+              "score": 0.2808,
+              "text": "WOOD\n520 2018 INTERNATIONAL BUILDING CODE \u00ae\n2308.5.5.2 Openings in interior bearing partitions.\nHeaders shall be provided over each opening in interior\nbearing partitions as required in Section 2308.5.5.1.\nThe spans in Table 2308.4.1.1(2) are permitted to be\nused. Wall studs shall support the ends of the header in\naccordance with Table 2308.4.1.1(1) or 2308.4.1.1(2),\nas applicable.\n2308.5.5.3 Openings in in terior nonbearing parti-\ntions. Openings in nonbearing partitions are permitted\nto be framed with single studs and headers. Each end of\na lintel or header shall have a bearing length of not..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "3",
+              "score": null,
+              "text": "3\n/square4Prior to the lifting of the wall, establish a\nlimited access zone whenever a balloon\nframed wall is being raised;\nThe limited access zone should be equal to\nthe height of the wall plus four feet and\nshould run the entire length of the wall;\nThe limited access zone should be restricted\nto entry by employees actively engaged in\nlifting the wall and no other workers be\nallowed to enter the zone;\nThe limited access zone should remain in\nplace until the wall is adequately supported\nand braced to prevent accidental collapse;\n/square4Secure bottom plates with adequate sized\nmetal bands (at ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "29",
+              "score": 0.2787,
+              "text": "ceiling and \ntwo center-bearing \nfloors\n1-2 \u00d7 6 2-8 2 2-1 2 1-10 2 2-7 2 2-0 2 1-9 2 2-5 2 1-11 2 1-8 2\n1-2 \u00d7 8 3-5 2 2-8 2 2-4 3 3-3 2 2-7 2 2-2 3 3-1 2 2-5 3 2-1 3\n1-2 \u00d7 10 4-0 2 3-2 3 2-9 3 3-10 2 3-1 3 2-7 3 3-8 2 2-11 3 2-5 3\n1-2 \u00d7 12 4-9 3 3-9 3 3-2 4 4-6 3 3-7 3 3-1 4 4-3 3 3-5 3 2-11 4\n2-2 \u00d7 4 2-8 1 2-1 1 1-9 1 2-6 1 2-0 1 1-8 1 2-5 1 1-11 1 1-7 1\n2-2 \u00d7 6 4-0 1 3-2 2 2-8 2 3-9 1 3-0 2 2-7 2 3-7 1 2-10 2 2-5 2\n2-2 \u00d7 8 5-0 2 4-0 2 3-5 2 4-10 2 3-10 2 3-3 2 4-7 2 3-7 2 3-1 2\n2-2 \u00d7 10 6-0 2 4-9 2 4-0 2 5-8 2 4-6 2 3-10 3 5-5 2 4-3 2 3-8 3\n2-2 \u00d7 12 7-0 2 5-7 2 4-9 3 6-8 2 5-4 3 4-6 3 6-4 2 ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "73",
+              "score": null,
+              "text": "2018 INTERNATIONAL BUILDING CODE \u00ae 607\nCHAPTER 33\nSAFEGUARDS DURING CONSTRUCTION\nUser notes:\nAbout this chapter: While the balance of the chapters in this code specify how a building is to be designed and constructed in order to be in\ncompliance with the code, Chapter 33 looks to the actual constr uction process. Parameters are provided for demolition and for p rotecting\nadjacent property during demolition and construc tion. Issues such as how to provide egr ess while the building is growing, the t iming of stand-\npipe and sprinkler installation, and protection of pedestrians are addressed. \nC..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "28",
+              "score": 0.2767,
+              "text": "2\n4-2 \u00d7 12 15-3 1 11-8 1 9-10 2 13-0 1 10-0 2 8-5 2 11-7 1 8-11 2 7-6 2\nRoof, ceiling and \none center-bearing \nfloor\n1-2 \u00d7 6 3-3 1 2-7 2 2-2 2 3-0 2 2-4 2 2-0 2 2-9 2 2-2 2 1-10 2\n1-2 \u00d7 8 4-1 2 3-3 2 2-9 2 3-9 2 3-0 2 2-6 3 3-6 2 2-9 2 2-4 3\n1-2 \u00d7 10 4-11 2 3-10 2 3-3 3 4-6 2 3-6 3 3-0 3 4-1 2 3-3 3 2-9 3\n1-2 \u00d7 12 5-9 2 4-6 3 3-10 3 5-3 2 4-2 3 3-6 3 4-10 3 3-10 3 3-3 4\n2-2 \u00d7 4 3-3 1 2-6 1 2-2 1 3-0 1 2-4 1 2-0 1 2-8 1 2-2 1 1-10 1\n2-2 \u00d7 6 4-10 1 3-9 1 3-3 2 4-5 1 3-6 2 3-0 2 4-1 1 3-3 2 2-9 2\n2-2 \u00d7 8 6-1 1 4-10 2 4-1 2 5-7 2 4-5 2 3-9 2 5-2 2 4-1 2 3-6 2\n2-2 \u00d7 10 7-3 2 5-8 2 4-10 2 6-8 2 5-3 ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": null,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n2018 INTERNATIONAL BUILDING CODE \u00ae 609\ndesigns, the roof and supporting structure of a covered\nwalkway are permitted to be constructed as follows:\n1. Footings shall be continuous 2-inch by 6-inch (51\nmm by 152 mm) members.\n2. Posts not less than 4 inches by 6 inches (102 mm by\n152 mm) shall be provided on both sides of the roof\nand spaced not more than 12 feet (3658 mm) on cen-\nter.\n3. Stringers not less than 4 inches by 12 inches (102\nmm by 305 mm) shall be placed on edge upon the\nposts.\n4. Joists resting on the stringers shall be not less than 2\ninches by 8 inc..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "38",
+              "score": 0.2666,
+              "text": "Bored holes not greater than 60 percent of the\nstud width are permitted in nonbearing partitions or in any\nwall where each bored stud is doubled, provided that not\nmore than two such successive doubled studs are so bored.\nThe edge of a bored hole shall not be nearer than \n5/8 inch\n(15.9 mm) to the edge of the stud. Bored holes shall not be\nlocated at the same section of stud as a cut or notch.\n2308.5.11 Exterior wall sheathing.  Except where stucco\nconstruction that complies with Section 2510 is installed,\nthe outside of exterior walls, including gables, of enclosed\nbuildings shall be sheathed..."
+            },
+            {
+              "file_name": "4-WFCM-Version2013.pdf",
+              "page_label": "Sec2:28",
+              "score": 0.2641,
+              "text": "2\u0018\nAMERICAN WOOD COUNCIL\nCHeCKList\n110 MPH eXP osure  B W ind  Z one\n110\nBracing Gable End Walls\n WSP Attic Floor Length ................................................. (Figure 11) ............................... ___ ft.  \u2265 W/3 ____\n Gypsum Ceiling Length ................................................. (Figure 11) ............................. ___ ft.  \u2265 0.9W  ____\n Double Top Plate\n Splice Length ................................................................ (Figure 13) ...........................................___ ft.  ____\n Splice Connection (no. of 16d common nails) .............. (..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 0.2
+    },
+    {
+      "round_id": "d5bfef9c-bc0c-4a52-9706-a4afc06cb7bf-turn-0002",
+      "turn_index": 2,
+      "user_message": "Four students and one TA. We used Miter saw, circular saw, tape measures, square.",
+      "user_timestamp": "2026-10-30T12:35:50.845294+00:00",
+      "assistant_response": "Thanks for sharing that. So, four students and one TA were involved in the task today. You also used a miter saw, circular saw, tape measures, and a square. \n\nNow, could you let me know what materials you used for the partition work?",
+      "assistant_timestamp": "2026-10-30T12:35:53.559240+00:00",
+      "retrieval": {
+        "query": "Four students and one TA. We used Miter saw, circular saw, tape measures, square.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": 0.2935,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "16",
+              "score": 0.3022,
+              "text": "\u00ac\nTABLE 2304.11\nMINIMUM DIMENSIONS OF HEAVY TIMBER STRUCTURAL MEMBERS\nFor SI: 1 inch = 25.4 mm. \na. Spaced members shall be permitted to be composed of two or more pieces not less than 3 inches nominal in thickness where bloc ked solidly throughout their\nintervening spaces or where spaces are tightly closed by a continuous wood cover plate of not less than 2 inches nominal in thi ckness secured to the underside\nof the members. Splice plates shall be not less than 3 inches nominal in thickness.\nb. Where protected by approved automatic sprinklers under the roof deck, framing members shall be not..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "28",
+              "score": 0.294,
+              "text": "2\n4-2 \u00d7 12 15-3 1 11-8 1 9-10 2 13-0 1 10-0 2 8-5 2 11-7 1 8-11 2 7-6 2\nRoof, ceiling and \none center-bearing \nfloor\n1-2 \u00d7 6 3-3 1 2-7 2 2-2 2 3-0 2 2-4 2 2-0 2 2-9 2 2-2 2 1-10 2\n1-2 \u00d7 8 4-1 2 3-3 2 2-9 2 3-9 2 3-0 2 2-6 3 3-6 2 2-9 2 2-4 3\n1-2 \u00d7 10 4-11 2 3-10 2 3-3 3 4-6 2 3-6 3 3-0 3 4-1 2 3-3 3 2-9 3\n1-2 \u00d7 12 5-9 2 4-6 3 3-10 3 5-3 2 4-2 3 3-6 3 4-10 3 3-10 3 3-3 4\n2-2 \u00d7 4 3-3 1 2-6 1 2-2 1 3-0 1 2-4 1 2-0 1 2-8 1 2-2 1 1-10 1\n2-2 \u00d7 6 4-10 1 3-9 1 3-3 2 4-5 1 3-6 2 3-0 2 4-1 1 3-3 2 2-9 2\n2-2 \u00d7 8 6-1 1 4-10 2 4-1 2 5-7 2 4-5 2 3-9 2 5-2 2 4-1 2 3-6 2\n2-2 \u00d7 10 7-3 2 5-8 2 4-10 2 6-8 2 5-3 ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "10",
+              "score": null,
+              "text": "WOOD\n492 2018 INTERNATIONAL BUILDING CODE \u00ae\nnate supports. Not more than seven intervening courses\nshall be permitted before this pattern is repeated.\n2304.9.5 Three- and four-inch sawn tongue-and-groove\ndecking. Three- and four-inch (76 mm and 102 mm) sawn\ntongue-and-groove decking shall comply with Sections\n2304.9.5.1 through 2304.9.5.3.\n2304.9.5.1 General. Three-inch (76 mm) and four-inch\n(102 mm) decking shall have a maximum moisture\ncontent of 19 percent. Deck ing shall be machined with\na double tongue-and-groove pattern. Decking pieces\nshall be interconnected and nailed to the supports.\n..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "9",
+              "score": null,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 491\n2304.9.4.2 Nailing. Each piece of decking shall be toe-\nnailed at each support with one 16d common nail\nthrough the tongue and face-nailed with one 16d com-\nmon nail.\n2304.9.4.3 Controlled random pattern. There shall be\na minimum distance of 24 inches (610 mm) between end\njoints in adjacent courses. The pieces in the first and sec-\nond courses shall bear on not fewer than two supports\nwith end joints in these two courses occurring on alter-\nTABLE 2304.8(5)\nALLOWABLE LOAD (PSF) FOR WOOD STRUCTU RAL PANEL ROOF SHEATHING CONTINUOUS \nOVER TWO OR MORE SPA..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "29",
+              "score": 0.2918,
+              "text": "ceiling and \ntwo center-bearing \nfloors\n1-2 \u00d7 6 2-8 2 2-1 2 1-10 2 2-7 2 2-0 2 1-9 2 2-5 2 1-11 2 1-8 2\n1-2 \u00d7 8 3-5 2 2-8 2 2-4 3 3-3 2 2-7 2 2-2 3 3-1 2 2-5 3 2-1 3\n1-2 \u00d7 10 4-0 2 3-2 3 2-9 3 3-10 2 3-1 3 2-7 3 3-8 2 2-11 3 2-5 3\n1-2 \u00d7 12 4-9 3 3-9 3 3-2 4 4-6 3 3-7 3 3-1 4 4-3 3 3-5 3 2-11 4\n2-2 \u00d7 4 2-8 1 2-1 1 1-9 1 2-6 1 2-0 1 1-8 1 2-5 1 1-11 1 1-7 1\n2-2 \u00d7 6 4-0 1 3-2 2 2-8 2 3-9 1 3-0 2 2-7 2 3-7 1 2-10 2 2-5 2\n2-2 \u00d7 8 5-0 2 4-0 2 3-5 2 4-10 2 3-10 2 3-3 2 4-7 2 3-7 2 3-1 2\n2-2 \u00d7 10 6-0 2 4-9 2 4-0 2 5-8 2 4-6 2 3-10 3 5-5 2 4-3 2 3-8 3\n2-2 \u00d7 12 7-0 2 5-7 2 4-9 3 6-8 2 5-4 3 4-6 3 6-4 2 ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "44",
+              "score": null,
+              "text": "WOOD\n526 2018 INTERNATIONAL BUILDING CODE \u00ae\nTABLE 2308.6.3(3)\nWOOD STRUCTURAL PANEL WALL SHEATHING b \n(Not exposed to the weather, strength axis parallel or perpendicular to studs except as Indicated)\nFor SI: 1 inch = 25.4 mm.\na. Plywood shall consist of four or more plies.\nb. Blocking of horizontal joints shall not be required except as specified in Section 2308.6.4. \nMINIMUM\nTHICKNESS\n(inch)\nPANEL SPAN\nRATING\nSTUD SPACING (inches)\nSiding nailed\nto studs\nNailable sheathing\nSheathing\nparallel to studs\nSheathing\nperpendicular to studs\n3/8,15/32,1/2\n16/0, 20/0, 24/0, 32/16\nWall\u201424\u2033 o.c. 24 16 24..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "67",
+              "score": 0.289,
+              "text": "11-2 14-8 18-9 22-10 7-1 11-2 14-8 18-9 22-4\nS p r u c e - P i n e - F i r # 1 6 - 1 1 1 0 - 1 1 1 4 - 31 7 - 52 0 - 26 - 1 11 0 - 51 3 - 21 6 - 11 8 - 8\nS p r u c e - P i n e - F i r # 2 6 - 1 1 1 0 - 1 1 1 4 - 31 7 - 52 0 - 26 - 1 11 0 - 51 3 - 21 6 - 11 8 - 8\nSpruce-Pine-Fir #3 5-10 8-6 10-9 13-2 15-3 5-5 7-10 10-0 12-2 14-1\n16\nDouglas Fir-Larch SS 7-0 11-0 14-5 18-5 22-5 7-0 11-0 14-5 17-11 20-10\nDouglas Fir-Larch #1 6-9 10-5 13-2 16-1 18-8 6-7 9-8 12-2 14-11 17-3\nDouglas Fir-Larch #2 6-7 9-9 12-4 15-1 17-6 6-2 9-0 11-5 13-11 16-2\nDouglas Fir-Larch #3 5-0 7-4 9-4 11-5 13-2 4-8 6-10 8-8 10-..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 0.6
+    },
+    {
+      "round_id": "d5bfef9c-bc0c-4a52-9706-a4afc06cb7bf-turn-0003",
+      "turn_index": 3,
+      "user_message": "We used 2x4 studs, blocking pieces, and layout lumber for the openings. Blade contact risk, kickback, flying chips; PPE: eye protection, hearing protection. That came up while we were Cut studs and blocking for interior partitions. Keep hands clear of the cut path.",
+      "user_timestamp": "2026-10-30T12:35:54.649645+00:00",
+      "assistant_response": "Thanks for the detailed information. You used 2x4 studs, blocking pieces, and layout lumber for the openings. Regarding safety, you observed hazards such as blade contact risk, kickback, and flying chips, and you were using PPE like eye and hearing protection. It's also important that you kept your hands clear of the cut path during these tasks. \n\nLet me summarize your report: \n- **Task Type:** Most of the cuts were made and the layout for the next partition run was completed.\n- **Workforce:** Four students and one TA.\n- **Materials:** 2x4 studs, blocking pieces, layout lumber for openings.\n- **Equipment & Tools:** Miter saw, circular saw, tape measures, square.\n- **Hazard:** Blade contact risk, kickback, flying chips; PPE used included eye and hearing protection, and hands were kept clear of the cut path.\n\nYou can now download your complete report. Let me know if there's anything else you need!",
+      "assistant_timestamp": "2026-10-30T12:35:57.635850+00:00",
+      "retrieval": {
+        "query": "We used 2x4 studs, blocking pieces, and layout lumber for the openings. Blade contact risk, kickback, flying chips; PPE: eye protection, hearing protection. That came up while we were Cut studs and blocking for interior partitions. Keep hands clear of the cut path.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "38",
+              "score": 0.5307,
+              "text": "WOOD\n520 2018 INTERNATIONAL BUILDING CODE \u00ae\n2308.5.5.2 Openings in interior bearing partitions.\nHeaders shall be provided over each opening in interior\nbearing partitions as required in Section 2308.5.5.1.\nThe spans in Table 2308.4.1.1(2) are permitted to be\nused. Wall studs shall support the ends of the header in\naccordance with Table 2308.4.1.1(1) or 2308.4.1.1(2),\nas applicable.\n2308.5.5.3 Openings in in terior nonbearing parti-\ntions. Openings in nonbearing partitions are permitted\nto be framed with single studs and headers. Each end of\na lintel or header shall have a bearing length of not..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "37",
+              "score": 0.456,
+              "text": "The top plate shall not be\nrequired over headers that are in the same plane and\nin line with the upper surface of the adjacent top\nplates and are tied to adjacent wall sections as\nrequired for the butt joint splice between adjacent\nsingle top plates.\nWhere bearing studs are spaced at 24-inch (610\nmm) intervals, top plates are less than two 2-inch by 6-\ninch (51 mm by 152 mm) or two 3-inch by 4-inch (76\nmm by 102 mm) members and the floor joists, floor\ntrusses or roof trusses that they support are spaced at\nmore than 16-inch (406 mm) intervals, such joists or\ntrusses shall bear within 5 inches ..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "37",
+              "score": 0.5081,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 519\nStuds shall be continuous from a support at the sole\nplate to a support at the top plate to resist loads perpendic-\nular to the wall. The support shall be a foundation or floor,\nceiling or roof diaphragm or shall be designed in accor-\ndance with accepted engineering practice.\nException: Jack studs, trimmer studs and cripple studs at\nopenings in walls that comply with Table 2308.4.1.1(1)\nor 2308.4.1.1(2).\n2308.5.2 Framing details.  Studs shall be placed with\ntheir wide dimension perpendicular to the wall. Not less\nthan three studs shall be installed a..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": null,
+              "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "35",
+              "score": 0.4775,
+              "text": "WOOD\n2018 INTERNATIONAL BUILDING CODE \u00ae 517\n2308.4.4.1 Openings in floor diaphragms in Seismic\nDesign Categories B, C, D and E.  Openings in hori-\nzontal diaphragms in Seismic Design Categories B, C, D\nand E with a dimension that is greater than 4 feet (1219\nmm) shall be constructed with metal ties and blocking in\naccordance with this section and Figure 2308.4.4.1(1).\nMetal ties shall be not less than 0.058 inch [1.47 mm (16\ngalvanized gage)] in thickness by 1\n1/2 inches (38 mm) in\nwidth and shall have a yield stress not less than 33,000\npsi (227 Mpa). Blocking shall extend not less than the\nd..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "38",
+              "score": 0.469,
+              "text": "Bored holes not greater than 60 percent of the\nstud width are permitted in nonbearing partitions or in any\nwall where each bored stud is doubled, provided that not\nmore than two such successive doubled studs are so bored.\nThe edge of a bored hole shall not be nearer than \n5/8 inch\n(15.9 mm) to the edge of the stud. Bored holes shall not be\nlocated at the same section of stud as a cut or notch.\n2308.5.11 Exterior wall sheathing.  Except where stucco\nconstruction that complies with Section 2510 is installed,\nthe outside of exterior walls, including gables, of enclosed\nbuildings shall be sheathed..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "73",
+              "score": null,
+              "text": "2018 INTERNATIONAL BUILDING CODE \u00ae 607\nCHAPTER 33\nSAFEGUARDS DURING CONSTRUCTION\nUser notes:\nAbout this chapter: While the balance of the chapters in this code specify how a building is to be designed and constructed in order to be in\ncompliance with the code, Chapter 33 looks to the actual constr uction process. Parameters are provided for demolition and for p rotecting\nadjacent property during demolition and construc tion. Issues such as how to provide egr ess while the building is growing, the t iming of stand-\npipe and sprinkler installation, and protection of pedestrians are addressed. \nC..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "5",
+              "score": 0.4633,
+              "text": "Computations to deter-\nmine the required sizes of members shall be based on the net\ndimensions (actual sizes) and not nominal sizes.\n2304.3 Wall framing.  The framing of exterior and interior\nwalls shall be in accordance with  the provisions specified in\nSection 2308 unless a specific design is furnished.\n2304.3.1 Bottom plates. Studs shall have full bearing on a\n2-inch-thick (actual 1\n1/2-inch, 38 mm) or larger plate or sill\nhaving a width not less than equal to the width of the\nstuds.\n2304.3.2 Framing over openings. Headers, double joists,\ntrusses or other approved assemblies that are of ade..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 1.0
+    },
+    {
+      "round_id": "d5bfef9c-bc0c-4a52-9706-a4afc06cb7bf-turn-0004",
+      "turn_index": 4,
+      "user_message": "Blade contact risk, kickback, flying chips; PPE: eye protection, hearing protection. That came up while we were Cut studs and blocking for interior partitions. Keep hands clear of the cut path.",
+      "user_timestamp": "2026-10-30T12:35:59.164541+00:00",
+      "assistant_response": "I've noted that while cutting studs and blocking for interior partitions, you observed hazards like blade contact risk, kickback, and flying chips. You used PPE such as eye and hearing protection and made sure to keep your hands clear of the cut path.\n\nYour report is all set with this information:\n\n- **Task Type:** Most of the cuts were made and the layout for the next partition run was completed.\n- **Workforce:** Four students and one TA.\n- **Materials:** 2x4 studs, blocking pieces, layout lumber for openings.\n- **Equipment & Tools:** Miter saw, circular saw, tape measures, square.\n- **Hazard:** Blade contact risk, kickback, flying chips; PPE used included eye and hearing protection, and hands were kept clear of the cut path.\n\nFeel free to download your complete report now. Let me know if you need any more help!",
+      "assistant_timestamp": "2026-10-30T12:36:02.118563+00:00",
+      "retrieval": {
+        "query": "Blade contact risk, kickback, flying chips; PPE: eye protection, hearing protection. That came up while we were Cut studs and blocking for interior partitions. Keep hands clear of the cut path.",
+        "candidate_count": 8,
+        "accepted_source_count": 0,
+        "source_file_names": [],
+        "sources": [],
+        "evaluation_snapshot": {
+          "context": "",
+          "candidates": [
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "1",
+              "score": 0.4368,
+              "text": "FactSheet\nRisks While Erecting Exterior and  \nInterior Walls\nWorkers can be exposed to serious fall hazards \nwhile framing and erecting walls \u2013 particularly if the \nstructure being built has multiple stories. Openings \nin walls (such as windows and doors) and floor \nopenings present potential hazards, as workers can \nfall through them.  The use of effective fall protection \ncan prevent a serious fall. \nThe employer must provide a training program for \neach worker who might be exposed to fall hazards. \nThe program must enable each worker to recognize \nfall hazards and each worker must be traine..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "38",
+              "score": 0.4003,
+              "text": "WOOD\n520 2018 INTERNATIONAL BUILDING CODE \u00ae\n2308.5.5.2 Openings in interior bearing partitions.\nHeaders shall be provided over each opening in interior\nbearing partitions as required in Section 2308.5.5.1.\nThe spans in Table 2308.4.1.1(2) are permitted to be\nused. Wall studs shall support the ends of the header in\naccordance with Table 2308.4.1.1(1) or 2308.4.1.1(2),\nas applicable.\n2308.5.5.3 Openings in in terior nonbearing parti-\ntions. Openings in nonbearing partitions are permitted\nto be framed with single studs and headers. Each end of\na lintel or header shall have a bearing length of not..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "73",
+              "score": 0.3969,
+              "text": "2018 INTERNATIONAL BUILDING CODE \u00ae 607\nCHAPTER 33\nSAFEGUARDS DURING CONSTRUCTION\nUser notes:\nAbout this chapter: While the balance of the chapters in this code specify how a building is to be designed and constructed in order to be in\ncompliance with the code, Chapter 33 looks to the actual constr uction process. Parameters are provided for demolition and for p rotecting\nadjacent property during demolition and construc tion. Issues such as how to provide egr ess while the building is growing, the t iming of stand-\npipe and sprinkler installation, and protection of pedestrians are addressed. \nC..."
+            },
+            {
+              "file_name": "2-OSHAFactSheet - Reducing Falls during Residential Construction Erecting Exterior and Interior Walls.pdf",
+              "page_label": "2",
+              "score": 0.4119,
+              "text": "Guardrails\nGuardrail systems can protect workers framing \nwalls around the perimeter and at floor openings. \nFramed exterior walls typically include openings for \nwindows and doors.  Workers can apply sheathing \nto the frame, and install guardrails across window \nand door openings, before raising wall sections so \nthat the openings are protected when the walls are \nset into place.\nOSHA generally requires the top rail height to be \n42 inches + 3 inches above the walking/working \nlevel. A midrail is also required between the top \nrail and the walking/working surface when there \nis no wall or par..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "38",
+              "score": 0.3897,
+              "text": "Bored holes not greater than 60 percent of the\nstud width are permitted in nonbearing partitions or in any\nwall where each bored stud is doubled, provided that not\nmore than two such successive doubled studs are so bored.\nThe edge of a bored hole shall not be nearer than \n5/8 inch\n(15.9 mm) to the edge of the stud. Bored holes shall not be\nlocated at the same section of stud as a cut or notch.\n2308.5.11 Exterior wall sheathing.  Except where stucco\nconstruction that complies with Section 2510 is installed,\nthe outside of exterior walls, including gables, of enclosed\nbuildings shall be sheathed..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "75",
+              "score": 0.3982,
+              "text": "SAFEGUARDS DURING CONSTRUCTION\n2018 INTERNATIONAL BUILDING CODE \u00ae 609\ndesigns, the roof and supporting structure of a covered\nwalkway are permitted to be constructed as follows:\n1. Footings shall be continuous 2-inch by 6-inch (51\nmm by 152 mm) members.\n2. Posts not less than 4 inches by 6 inches (102 mm by\n152 mm) shall be provided on both sides of the roof\nand spaced not more than 12 feet (3658 mm) on cen-\nter.\n3. Stringers not less than 4 inches by 12 inches (102\nmm by 305 mm) shall be placed on edge upon the\nposts.\n4. Joists resting on the stringers shall be not less than 2\ninches by 8 inc..."
+            },
+            {
+              "file_name": "5-2018IBC-International Building Code_Chapter23-33.pdf",
+              "page_label": "73",
+              "score": null,
+              "text": "Stumps and roots shall be removed\nfrom the soil to a depth of not less than 12 inches (305 mm)\nbelow the surface of the ground in the area to be occupied by\nthe building. Wood forms that have been used in placing con-\ncrete, i\nf within the ground or between foundation sills and the\nground, shall be removed before a building is occupied or\nused for any purpose. Before completion, loose or casual\nwood shall be removed from direct contact with the ground\nunder the building.\n3304.1.1 Slope limits.  Slopes for permanent fill shall be\nnot steeper than one unit vertical in two units horizontal\n(50-pe..."
+            },
+            {
+              "file_name": "3-Hazards of Manually Lifting Balloon Framed Walls.pdf",
+              "page_label": "2",
+              "score": null,
+              "text": "2\n/square4Pre-plan the job;\n/square4Determine the weight of the walls;\n/square4Conduct \u201cpre-lift\u201d meetings to discuss the\nsafest methods for raising these walls;\n/square4Use a competent person to consider and\nsupervise all aspects of the lifting operation;\n/square4Use cranes with appropriate and approved\nattachments to assist in raising and placing\nballoon framed walls;\nExample of carpenters manually raising a balloon framed wall\nwith a chimney chase attached.  As the photo depicts, more\nthan 10 workers are exposed to being struck by the wall if it\ncollapses onto them.\nSafe Lifting Methods\nEmp..."
+            }
+          ],
+          "relevance": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "evaluation_status": "not_run",
+      "evaluation_completed_at": null,
+      "evaluation_failed_reason": null,
+      "metrics": null,
+      "report_completion_after_turn": 1.0
+    }
+  ],
+  "report_data": {
+    "activity": {
+      "task_type": {
+        "label": "Task Type",
+        "value": "Most of the cuts were made and the layout for the next partition run was completed.",
+        "filled": true
+      },
+      "workforce": {
+        "label": "Workforce",
+        "value": "Four students and one TA.",
+        "filled": true
+      },
+      "materials": {
+        "label": "Materials",
+        "value": "2x4 studs, blocking pieces, layout lumber for openings.",
+        "filled": true
+      },
+      "equipment_and_tools": {
+        "label": "Equipment & Tools",
+        "value": "Miter saw, circular saw, tape measures, square.",
+        "filled": true
+      }
+    },
+    "safety": {
+      "hazard": {
+        "label": "Hazard",
+        "value": "Blade contact risk, kickback, flying chips; PPE used included eye and hearing protection, and hands were kept clear of the cut path.",
+        "filled": true
+      }
+    }
+  },
+  "completion": 1.0,
+  "metrics_history": [],
+  "aggregated_metrics": {},
+  "replay": {
+    "source_file": "2026-08-10_13-36-53_d5bfef9c.json",
+    "source_dir": "C:\\dev\\auto-report\\worker_report_generation\\backend\\session_exports",
+    "source_saved_at": "2026-08-11T09:51:24.838585+00:00",
+    "replayed_at": "2026-10-30T12:36:03.634938+00:00",
+    "misaligned_turns": [
+      {
+        "turn_index": 2,
+        "old_asked": "workforce",
+        "new_asked": "task_progress",
+        "user_message": "Four students and one TA. We used Miter saw, circular saw, tape measures, square."
+      }
+    ]
+  }
+}

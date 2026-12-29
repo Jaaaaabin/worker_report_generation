@@ -12,41 +12,55 @@ rag:
     purpose: Drives the chat conversation and report field extraction.
 
   retrieval_relevance_judge:
-    model: gpt-4o
-    file: backend/rag_engine.py
-    constant: LLM_MODEL
-    purpose: Judges whether each retrieved chunk is relevant before it's included in chat context.
-
-  embedding:
-    model: text-embedding-3-large
-    file: backend/rag_engine.py
-    constant: EMBEDDING_MODEL
-    purpose: Embeds documents and queries for the vector index.
-
-judge:
-  openai:
-    model: openai/gpt-4.1
+  # Six-judge panel, two per family. Majority rule: more than half of the
+  # available votes; a 3-3 tie counts as negative (MAJORITY_RULE).
+  openai_established:
+    model: openai/gpt-4.1-mini
     file: backend/evaluator.py
     constant: JUDGE_MODELS[0]
     provider: OpenRouter
     auth: OPENROUTER_API_KEY
-    purpose: OpenAI-family judge for Faithfulness and Answer Relevance, routed through OpenRouter as part of the three-judge panel.
+    purpose: OpenAI-family judge (established). Judges Faithfulness and Answer Relevance.
 
-  google:
-    model: google/gemini-2.5-flash
+  openai_recent:
+    model: openai/gpt-5.6-luna
     file: backend/evaluator.py
     constant: JUDGE_MODELS[1]
     provider: OpenRouter
     auth: OPENROUTER_API_KEY
-    purpose: Google-family judge for Faithfulness and Answer Relevance, routed through OpenRouter for cross-model comparison. Uses a flash-tier model because it returns explicit text answers cleanly on the binary chat-completions judge path.
+    purpose: OpenAI-family judge (recent, low cost). Runs with reasoning off (JUDGE_CALL_OVERRIDES). Judges Faithfulness and Answer Relevance.
 
-  anthropic:
-    model: anthropic/claude-sonnet-4.5
+  google_established:
+    model: google/gemini-2.5-flash
     file: backend/evaluator.py
     constant: JUDGE_MODELS[2]
     provider: OpenRouter
     auth: OPENROUTER_API_KEY
-    purpose: Anthropic-family judge for Faithfulness and Answer Relevance, routed through OpenRouter as the third panel member.
+    purpose: Google-family judge (established); returns plain yes/no within the 4-token cap. Judges Faithfulness and Answer Relevance.
+
+  google_recent:
+    model: google/gemini-3.8-flash
+    file: backend/evaluator.py
+    constant: JUDGE_MODELS[3]
+    provider: OpenRouter
+    auth: OPENROUTER_API_KEY
+    purpose: Google-family judge (recent). Reasoning cannot be disabled, so it uses JUDGE_CALL_OVERRIDES (max_tokens 1000, reasoning effort low). Judges Faithfulness and Answer Relevance.
+
+  anthropic_established:
+    model: anthropic/claude-haiku-5.5
+    file: backend/evaluator.py
+    constant: JUDGE_MODELS[4]
+    provider: OpenRouter
+    auth: OPENROUTER_API_KEY
+    purpose: Anthropic-family judge (small, low cost). Runs with reasoning off (JUDGE_CALL_OVERRIDES). Judges Faithfulness and Answer Relevance.
+
+  anthropic_recent:
+    model: anthropic/claude-sonnet-5.5
+    file: backend/evaluator.py
+    constant: JUDGE_MODELS[5]
+    provider: OpenRouter
+    auth: OPENROUTER_API_KEY
+    purpose: Anthropic-family judge (larger). Reasoning cannot be disabled, so it uses JUDGE_CALL_OVERRIDES (max_tokens 1000, reasoning effort low). Judges Faithfulness and Answer Relevance.
 
   claim_decomposition:
     model: openai/gpt-4.1-mini
@@ -54,4 +68,4 @@ judge:
     constant: CLAIM_DECOMPOSITION_MODEL
     provider: OpenRouter
     auth: OPENROUTER_API_KEY
-    purpose: Shared claim decomposition model used before the three judges verify support claim-by-claim.
+    purpose: Shared claim decomposition model used before the six judges verify support claim-by-claim.

@@ -31,6 +31,10 @@ model defaults to `gpt-4o` and embeddings to `text-embedding-3-large`; both
 are hard-coded in `backend/conversation_manager.py` and
 `backend/rag_engine.py` if you want to change them.
 
+To bill these calls to OpenRouter instead of OpenAI, set `LLM_PROVIDER=openrouter`
+and `OPENROUTER_API_KEY` in `backend/.env` (see `backend/llm_client.py`). The same
+OpenAI models are used, with chat pinned to OpenAI's endpoint on OpenRouter.
+
 If you also want to run the offline evaluation workflow later, add
 `OPENROUTER_API_KEY` in `backend/.env` and see [EVALUATION.md](EVALUATION.md).
 

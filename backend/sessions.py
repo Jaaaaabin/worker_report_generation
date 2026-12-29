@@ -9,10 +9,8 @@ EXPORT_DIR = os.path.join(os.path.dirname(__file__), "session_exports")
 METRICS_SCHEMA_VERSION = "4.0"
 
 
-def save_session(session, collection_config: dict | None = None) -> str:
-    """Write one session snapshot to EXPORT_DIR and return the file path."""
-    os.makedirs(EXPORT_DIR, exist_ok=True)
-    now_utc = datetime.now(timezone.utc)
+def build_session_payload(session, collection_config: dict | None = None) -> dict:
+    """Return the schema-4.0 export payload for one session."""
     metrics_history = list(getattr(session, "metrics_history", []))
     aggregated_metrics = (
         session.get_aggregated_metrics() if hasattr(session, "get_aggregated_metrics") else {}
@@ -28,9 +26,9 @@ def save_session(session, collection_config: dict | None = None) -> str:
             "artifact_source": None,
         }
     )
-    payload = {
+    return {
         "session_id": session.id,
-        "saved_at": now_utc.isoformat(),
+        "saved_at": datetime.now(timezone.utc).isoformat(),
         "metrics_schema_version": METRICS_SCHEMA_VERSION,
         "collection_config": collection_config or {},
         "evaluation": evaluation_state,
@@ -42,6 +40,13 @@ def save_session(session, collection_config: dict | None = None) -> str:
         "metrics_history": metrics_history,
         "aggregated_metrics": aggregated_metrics,
     }
+
+
+def save_session(session, collection_config: dict | None = None) -> str:
+    """Write one session snapshot to EXPORT_DIR and return the file path."""
+    os.makedirs(EXPORT_DIR, exist_ok=True)
+    payload = build_session_payload(session, collection_config)
+    now_utc = datetime.fromisoformat(payload["saved_at"])
 
     timestamp = now_utc.astimezone().strftime("%Y-%m-%d_%H-%M-%S")
     short_id = session.id[:8]
